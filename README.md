@@ -86,6 +86,18 @@ app/src/main/
 
 ---
 
+## Download Latest APK
+
+Every push to `main` / `master` (or manual run from the **Actions** tab) automatically runs tests, builds the latest APK, and uploads it to the repository's **Releases** page:
+
+1. Open the **Releases** section in the right-hand sidebar of this GitHub repository.
+2. Select **Daily Carmel Prayers (Latest Build)** (or a versioned tag release).
+3. Download **`daily-carmel-prayers-latest-debug.apk`** under **Assets** and install it on your Android device.
+
+> **Optional Signed Release APKs:** By default, the GitHub workflow builds a ready-to-install debug APK with zero extra configuration. If you also want GitHub Actions to publish a signed release APK (`daily-carmel-prayers-latest-release.apk`), add `KEYSTORE_BASE64`, `STORE_PASSWORD`, and `KEY_PASSWORD` under **Settings → Secrets and variables → Actions**.
+
+---
+
 ## Building & Running
 
 ### Requirements
