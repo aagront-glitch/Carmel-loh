@@ -1,0 +1,48 @@
+[
+  {
+    "id": "appendix_deceased_members",
+    "month": 0,
+    "day": 0,
+    "isAppendix": true,
+    "dateLabel": "Appendix",
+    "title": "OFFICE FOR DECEASED MEMBERS OF OUR ORDER",
+    "subtitle": "Proper Prayer",
+    "rankCode": "appendix",
+    "rankLabel": "Appendix",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Proper Prayer from the Appendix of the Discalced Carmelite Proper Offices in the Liturgy of the Hours (p. 256).",
+    "commonRef": "All as in the Breviary except for the following:",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "prayer",
+        "title": "Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "All as in the Breviary except for the following:"
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord,",
+              "you are the glory of those who serve you.",
+              "Look lovingly on our departed brother (sister) N.",
+              "The waters of baptism and the bonds of Carmel",
+              "unite us with him (her) in following Christ and his Mother.",
+              "In your mercy grant him (her) everlasting sight of you,",
+              "his (her) Creator and Redeemer.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

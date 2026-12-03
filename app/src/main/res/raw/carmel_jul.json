@@ -1,0 +1,1851 @@
+[
+  {
+    "id": "jul_13_teresa_of_los_andes",
+    "month": 7,
+    "day": 13,
+    "isAppendix": false,
+    "dateLabel": "July 13",
+    "title": "SAINT TERESA OF JESUS OF LOS ANDES",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Juanita Fernández Solar was born at Santiago, Chile, on July 13, 1900. From her adolescence she was devoted to Christ. She entered the monastery of the Discalced Carmelite Nuns at Los Andes on May 7, 1919, where she was given the name of Teresa of Jesus. She died on April 12 of the following year after having made her religious profession. She was beatified by John Paul II on April 3, 1987, at Santiago, Chile, and proposed as a model for young people. She is the first Chilean and the first member of the Teresian Carmel in Latin America to be canonized.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the spiritual writings of Saint Teresa of Jesus of Los Andes",
+            "citation": "(Diario y cartas (Los Andes, 1983), 373, 359, 376)",
+            "theme": "He is my unending wealth, my bliss, my heaven.",
+            "paragraphs": [
+              "Jesus alone is beautiful; he is my only joy. I call for him, I cry after him, I search for him within my heart. I long for Jesus to grind me interiorly so that I may become a pure host where he can find his rest. I want to be athirst with love so that other souls may possess this love. I would die to creatures and to myself, so that he may live in me.",
+              "Is there anything good, beautiful or true that we can think of that would not be in Jesus? Wisdom, from which nothing would be secret. Power, for which nothing would be impossible. Justice, which made him take on flesh in order to make satisfaction for sin. Providence, which always watches over and sustains us. Mercy, which never ceases to pardon. Goodness, which forgets the offenses of his creatures. Love, which unites all the tendernesses of a mother, of a brother, of a spouse, and which, drawing him out of the abyss of his greatness, binds him closely to his creatures. Beauty which enraptures... what can you think of that would not be found in this Man-God?",
+              "Are you perhaps afraid that the abyss of the greatness of God and that of your nothingness cannot be united? There is love in him. His passionate love made him take flesh in order that by seeing a Man-God, we would not be afraid to draw near him. This passionate love made him become bread in order to assimilate our nothingness and make it disappear into his infinite being. This passionate love made him give his life by dying on the cross. Are you perhaps afraid to draw near him? Look at him, surrounded by little children. He caresses them, he presses them to his heart. Look at him in the midst of his faithful flock, bearing the faithless lamb on his shoulders. Look at him at the tomb of Lazarus. And listen to what he says of the Magdalene: Much has been forgiven her, because she has loved much. What do you discover in these flashes from the Gospel except a heart that is good, gentle, tender, compassionate; in other words, the heart of a God?",
+              "He is my unending wealth, my bliss, my heaven."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "I have come to rate all as loss in the light of the surpassing\nknowledge of my Lord Jesus Christ: I am racing to grasp the prize\n—since I have been grasped by Christ Jesus.",
+              "I give no thought to what lies behind but push on to what lies\nahead as I run toward the prize to which God calls me on high\n—since I have been grasped by Christ Jesus."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God of mercy, joy of the saints,",
+              "you set the youthful heart of Saint Teresa",
+              "ablaze with the fire of virginal love",
+              "for Christ and for his Church;",
+              "and even in suffering you made her",
+              "a cheerful witness to charity.",
+              "Through her intercession,",
+              "fill us with the delights of your Spirit,",
+              "so that we may proclaim by word and deed",
+              "the joyful message of your love to the world.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_16_our_lady_of_mount_carmel",
+    "month": 7,
+    "day": 16,
+    "isAppendix": false,
+    "dateLabel": "July 16",
+    "title": "OUR LADY OF MOUNT CARMEL",
+    "subtitle": "Solemn Commemoration",
+    "rankCode": "S",
+    "rankLabel": "Solemnity",
+    "transferRule": "The solemnity is observed even when July 16 falls on a Sunday.",
+    "devotionalNotice": null,
+    "biography": "The sacred scriptures speak of the beauty of Mount Carmel where the prophet Elijah defended the faith of Israel in the living God. There, at the beginning of the thirteenth century, under the title of Saint Mary of Mount Carmel, the Order of Carmelites had its formal beginning. From the fourteenth century this title, recalling the countless blessings of its patroness, began to be celebrated solemnly, first in England and then gradually throughout the whole Order. It attained its supreme place from the beginning of the seventeenth century, when the General Chapter declared it to be the principal feast of the Order, and Paul V recognized it as the feast of the Scapular Confraternity.",
+    "commonRef": null,
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "evening_prayer_1",
+        "title": "Evening Prayer I",
+        "blocks": [
+          {
+            "type": "bilingual_hymn",
+            "label": "HYMN",
+            "stanzas": [
+              {
+                "left": "Flos Carmeli\nvitis florigera\nsplendor coeli,\nVirgo puerpera,\n singularis;",
+                "right": "Flower of Carmel,\nTall vine blossom laden;\nSplendor of heaven,\nChild-bearing yet maiden.\n None equals thee."
+              },
+              {
+                "left": "Mater mitis,\nsed viri nescia,\nCarmelitis\nesto propitia,\n Stella maris.",
+                "right": "Mother so tender,\nWho no man didst know,\nOn Carmel’s children\nThy favors bestow.\n Star of the Sea."
+              },
+              {
+                "left": "Radix Jesse,\ngerminans flosculum\nhic adesse,\nme tibi servulum,\n patiaris.",
+                "right": "Strong stem of Jesse,\nWho bore one bright flower,\nBe ever near us\nAnd guard us each hour,\n who serve thee here."
+              },
+              {
+                "left": "Inter spinas\nquae crescis lilium,\nServa puras\nmentes fragilium\n tutelaris.",
+                "right": "Purest of lilies,\nThat flowers among thorns,\nBring help to the true heart\nThat in weakness turns\n and trusts in thee."
+              },
+              {
+                "left": "Armatura\nfortis pugnantium,\nfurunt bella,\ntende praesidium\n Scapularis.",
+                "right": "Strongest of armor,\nWe trust in thy might:\nUnder thy mantle,\nHard press’d in the fight,\n we call to thee."
+              },
+              {
+                "left": "Per incerta,\nprudens consilium,\nPer adversa,\niuge solatium\n largaris.",
+                "right": "Our way uncertain,\nSurrounded by foes,\nUnfailing counsel\nYou give to those\n who turn to thee."
+              },
+              {
+                "left": "Mater dulcis\nCarmeli domina,\nplebem tuam\nreple laetitia\n qua bearis",
+                "right": "O gentle Mother\nWho in Carmel reigns,\nShare with your servants\nThat gladness you gained\n and now enjoy."
+              },
+              {
+                "left": "Paradisi\nclavis et ianua,\nfac nos duci\nquo, Mater, gloria\n coronaris.",
+                "right": "Hail, Gate of Heaven,\nWith glory now crowned,\nBring us to safety\nWhere thy Son is found,\n true joy to see."
+              }
+            ],
+            "meter": "46.46.4",
+            "attribution": "Flos Carmeli"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "The glory of Lebanon is given to her, the beauty of Carmel and Sharon."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from the common of the Blessed Virgin Mary, v. 3, p. 1608 (CP., p. 1368)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "You are the glory of Jerusalem, the joy of Israel; you are the fairest honor of our race."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "You will rejoice in your children, for they shall be blessed through you, and they shall be gathered together in the Lord."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "",
+            "theme": "",
+            "paragraphs": [
+              "Then God’s temple in heaven opened and in the temple could be seen the ark of his covenant. A great sign appeared in the sky, a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "How fair you are, O Virgin Mary.\n—How fair you are, O Virgin Mary.",
+              "Your face is resplendent with grace,\n—O Virgin Mary.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—How fair you are, O Virgin Mary."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Bounteous Mother of God, Glory of Mount Carmel, we are members of your family; endow us with your own virtues; have pity and protect us from every danger."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Let us praise our heavenly Father, who gives us the joy of celebrating this solemn feast of the Virgin Mary of Mount Carmel, as we pray:",
+            "responseCue": "May Mary, Mother and Beauty of Carmel, intercede for us.",
+            "petitions": [
+              {
+                "lead": "Lord, in your plan the Daughter of Zion was foreshadowed by the prophets and made the heir of all your promises;",
+                "reply": "—by imitating Mary, who is the image of the Church, may your Church on earth be more and more the sacrament of the world’s salvation."
+              },
+              {
+                "lead": "You have honored the family of Carmel with the title and patronage of the Virgin Mary;",
+                "reply": "—may all Carmelites live with her in unswerving allegiance to Jesus Christ."
+              },
+              {
+                "lead": "You have entrusted the whole of mankind, the brothers and sisters of your Son, to the care of Mary’s maternal heart;",
+                "reply": "—may the world see her image in us as we strive to live in your presence and to give ourselves for the salvation of all."
+              },
+              {
+                "lead": "You call the humble family of Carmel, living in the cloister and in the world, to be especially dedicated to the Virgin Mary;",
+                "reply": "—may all who are called to Carmel be of one mind and one heart as they join together in prayer with Mary, the Mother of Jesus."
+              },
+              {
+                "lead": "You promise a crown of glory to those who persevere in your love till the end;",
+                "reply": "—may our departed brothers and sisters, who shared Mary’s love for you, rejoice with you forever in heaven."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you willed that the Order of Carmel",
+              "should be named in honor of the Blessed Virgin Mary,",
+              "Mother of your Son.",
+              "Through her prayers, as we honor her today,",
+              "bring us to your holy Mountain, Christ our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "Or:",
+            "isAlternative": true,
+            "lines": [
+              "Father,",
+              "may the prayers of the Blessed Virgin Mary,",
+              "Mother and Queen of Carmel,",
+              "protect us, and bring us",
+              "to your holy Mountain, Christ our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invitatory",
+        "title": "Invitatory",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "Invitatory",
+            "label": "Ant.",
+            "text": "Let us give thanks for the favors we have received from Mary, Mother of Carmel, and let us rejoice in the Lord."
+          },
+          {
+            "type": "rubric",
+            "text": "Invitatory psalm, as in the Ordinary, v.3, p. 649"
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Virgin Mary of Mount Carmel\nWhom in ancient prophecy\nGod revealed to Saint Elijah\nBy an Oriental sea,\nRise again on God’s creation,\nBring to bloom this arid place\nWith the white cloud of your beauty\nAnd the rainfall of your grace.",
+              "Mother fair above all mothers,\nBy the Scapular we wear,\nBy your own Sign of Salvation,\nWhich our willing shoulders bear,\nShield us from the foes of darkness,\nWe are prey they seek to win.\nGuard us as thy loving children\nFrom the tragedy of sin.",
+              "Lady of the mystic mountain\nWhere the Lord has set his throne,\nUp its steep ways of the spirit\nNone can walk save love alone.\nGrant us grace to climb Mount Carmel\nAnd to learn that love is loss;\nGuide us till our ways outdistance\nAll earth’s treasures save the Cross.",
+              "Blessed cloud of God’s protection\nAnd his luminous abode,\nLight the pathway of your pilgrims\nTo the Promised Land of God.\nOn the mount of contemplation\nBe our surety and stay,\nIn the night a pillar glowing\nAnd a cloud of love by day.",
+              "Virgin of the Incarnation,\nIn the mysteries of grace\nGod has made his habitation\nIn our soul’s most secret place.\nToward that bright and inner kingdom\nAll our words and ways compel,\nFor the Father, Son and Spirit\nIn its sacred silence dwell.",
+              "Queen and beauty of Mount Carmel,\nVirgin of the solitude,\nIn the wilderness of Carmel\nLies the world’s eternal good.\nDraw us to its deep seclusion\nAnd make God alone our goal\nIn the mystical Mount Carmel\nThat lies hidden in the soul."
+            ],
+            "meter": "87.87.D.",
+            "attribution": "Sr. Miriam, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "Who shall climb the mountain of the Lord? Who shall stand in his holy place? The one with clean hands and a pure heart."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms from the common of the Blessed Virgin Mary, v. 3, p. 1616."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "I will bring them to my holy mountain, and make them joyful in my house of prayer."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "Glorious things are said of you, O city of God, established on his holy mountain."
+          },
+          {
+            "type": "versicle",
+            "verse": "I have led you into the land of Carmel.",
+            "response": "—To feast on its best and its finest fruits."
+          },
+          {
+            "type": "reading",
+            "label": "FIRST READING",
+            "isAlternative": false,
+            "source": "From the first book of Kings",
+            "citation": "18:36-39; 41-45a",
+            "theme": "Elijah prayed on the summit of Carmel, and heaven granted rain",
+            "paragraphs": [
+              "At the time for offering sacrifice, the prophet Elijah came forward and said, “Lord, God of Abraham, Isaac, and Israel, let it be known this day that you are God in Israel and that I am your servant and have done all these things by your command. Answer me, Lord! Answer me, that this people may know that you, Lord, are God and that you have brought them back to their senses.” The Lord’s fire came down and consumed the holocaust, wood, stones, and dust, and it lapped up the water in the trench. Seeing this, all the people fell prostrate and said, “The Lord is God! The Lord is God!”",
+              "Elijah then said to Ahab, “Go up, eat and drink, for there is the sound of a heavy rain.” So Ahab went up to eat and drink, while Elijah climbed to the top of Carmel, crouched down to the earth, and put his head between his knees. “Climb up and look out to sea,” he directed his servant, who went up and looked, but reported, “There is nothing.” Seven times he said, “Go, look again!” And the seventh time the youth reported, “There is a cloud as small as a man’s hand rising from the sea.” Elijah said, “Go and say to Ahab, ‘Harness up and leave the mountain before the rain stops you.’” In a trice, the sky grew dark with clouds and wind, and a heavy rain fell."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Psalm 65:10, 11, 12",
+            "stanzas": [
+              "You care for the earth, give it water;\nyou fill it with riches;\n—you bless its growth.",
+              "The pastures of the wilderness flow with abundance\nand the hills are girded with joy.\n—you bless its growth."
+            ]
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Mystical Instructions by Michael of Saint Augustine",
+            "citation": "(L. 1, tr. 1, C. 18: ed. Antwerp 1671, pp. 31-32)",
+            "theme": "Through Mary to Jesus",
+            "paragraphs": [
+              "It is my duty, I feel, to recommend to everyone this outstandingly effective means of leading a devout life in Christ: heartfelt devotion, filial love and the tenderest affection toward Mary, the most lovable of mothers. We hail her—do we not?—as Mother of Grace and Mother of Mercy. But both grace and mercy are indispensable if we wish to live devoutly; and who has a better claim to receive our appeals for grace and mercy than the Mother of Grace and Mother of Mercy? For this reason I say with Hebrews: Let us go with confidence to the throne of grace, so that we may obtain mercy, and receive the timely help of grace.",
+              "But if we are to go with confidence to this throne, this Mother of Grace, we must first be worthy of her love. We proudly proclaim ourselves her slaves, her sons and daughters and her brothers and sisters: let us make sure that our lives substantiate this claim by being in conformity with what we profess. We must try to resemble as closely as possible our most holy Lady, our lovable mother, and our gracious sister, by imitating her perfections and making her excellence our own. If indeed you love her as a mother, imitate her humility, her chastity, her poverty and her obedience; imitate her love of God, her love of neighbor, and all her other virtues.",
+              "How can you show her adequate love and honor? Each day, after offering yourself and all you have to the most holy Trinity according to Christ’s intentions and in union with his merits, make a practice of offering yourself especially, and all you have, to this your most lovable mother; and as you do all you have to do in the word of the Lord, do it also in the word—in the name—of Mary.",
+              "Commit yourself to her completely. Have recourse to her as the best of teachers; consult her as the most prudent of virgins; in a word, conduct yourself as befits a good child, and you will learn by experience that she is the mother of fair love and holy hope, in whom you may expect to receive every grace of life and truth, and in whom every hope of life and virtue will shine before you; nor will she ever cease to obtain for you the graces you need to persevere in true devotion. Indeed you will find her a well of living water. At the hour of your death she will not refuse to say she is your sister, indeed your mother, so that then more than ever it may be well with you, and your soul may live by virtue of her grace. If you lead a devout life in her honor and service you will surely deserve to breathe your last confidently, peacefully and devoutly in her love, and be joyfully borne to the haven of salvation in her maternal arms; for to those who love Mary it will go well at the last."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "See Ps 34:12, Is 2:3, Sir 24:30, 34",
+            "stanzas": [
+              "Come, my children, listen to me;\ncome, let us climb the mountain of the Lord.\n—Whoever pays heed to me will not be put to shame.",
+              "I am the mother of fair love and of holy hope;\nin me is all grace of the way and of the truth.\n—Whoever pays heed to me will not be put to shame."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "HYMN, Te Deum.\nPrayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Let us in spirit make our way\nto Carmel’s mountain height;\nour Virgin Mother calls us there\nto gather flowers of light.",
+              "This is indeed a holy place\nwhere God has ever reigned;\nhere hearts are healed in silent prayer,\nand strength of mind attained.",
+              "This is where living water flowed\nto save the thirsting land,\nto clothe the desert with fresh grass,\nwith trees the burning sand.",
+              "Cradle of our religious life\nis Carmel’s height austere;\nwherever Mary turns her gaze\nflow waters springing clear.",
+              "Let us adore the Trinity\nthe Father honors her,\nthe Son embraces her with love,\nthe Spirit reigns in her!"
+            ],
+            "meter": "C.M.",
+            "attribution": "Carmeli ad altos vertices\nTr. unknown"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "Sinless Virgin, let us follow joyfully in your footsteps; draw us after you in the fragrance of your holiness."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from Sunday, Week I, v. 3, p. 688 (CP., p. 707)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Hail Mary, full of grace, the Lord is with you, blessed are you among women."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "Blessed are you, O Virgin Mary: you are the mother of your Maker, yet you remain a virgin forever."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Isaiah 35:1-2",
+            "theme": "",
+            "paragraphs": [
+              "The desert and the parched land will exult;\n the steppe will rejoice and bloom.\nThey will bloom with abundant flowers,\n and rejoice with joyful song.\nThe glory of Lebanon will be given to them,\n the splendor of Carmel and Sharon;\nThey will see the glory of the Lord,\n the splendor of our God."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Under your protection we take refuge, Mother of God most holy.\n—Under your protection we take refuge,\n Mother of God most holy.",
+              "Do not turn away from the prayers that spring from our need,\n—Mother of God most holy.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—Under your protection we take refuge,\n Mother of God most holy."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Jesus said to his mother: Woman, this is your son; then he said to the disciple: This is your mother. And from then onward the disciple took her for his own."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Christ our Savior, the first-born of many brothers, gave us his Mother as our own. On this sacred day let us come to him with thankful hearts and say:",
+            "responseCue": "For the gift of your Mother, we give glory to you, Lord.",
+            "petitions": [
+              {
+                "lead": "Christ our Redeemer, you prepared a worthy dwelling place for yourself in the sinless Virgin Mary;",
+                "reply": "—may we work today in your service and hers, poor in spirit and pure in heart."
+              },
+              {
+                "lead": "Only Word of the Father, uttered in eternal silence and lovingly received in the womb of the Virgin,",
+                "reply": "—may our Carmelite vocation lead us, like Mary, to hear the Word of God and put it into practice."
+              },
+              {
+                "lead": "Christ our Teacher, you offer the Virgin Mary as the model of every virtue to those who seek you;",
+                "reply": "—may we, her children, mirror her life, especially in our charity towards all."
+              },
+              {
+                "lead": "Jesus, Son of Mary, you gave your Mother to the apostle John to take into his own keeping;",
+                "reply": "—in our familiarity with Mary may we experience your ineffable love."
+              },
+              {
+                "lead": "Christ, Spouse of the Church, you sent the fire of the Holy Spirit upon Mary when she was joined with the apostles in prayer;",
+                "reply": "—may the whole family of Carmel remain faithful in prayer with Mary, and so be continually renewed by the Holy Spirit."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you willed that the Order of Carmel",
+              "should be named in honor of the Blessed Virgin Mary,",
+              "Mother of your Son.",
+              "Through her prayers, as we honor her today,",
+              "bring us to your holy Mountain, Christ our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "Or:",
+            "isAlternative": true,
+            "lines": [
+              "Father,",
+              "may the prayers of the Blessed Virgin Mary,",
+              "Mother and Queen of Carmel,",
+              "protect us, and bring us",
+              "to your holy Mountain, Christ our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Complementary psalmody, v.3, p. 1291. If this feast falls on Sunday, then psalms from Sunday, Week I are said: v.3, p. 693."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midmorning",
+            "label": "Ant.",
+            "text": "You are a mother beyond compare, O Mary, worthy to be remembered forever by your children."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Proverbs 8:32-34",
+            "theme": "",
+            "paragraphs": [
+              "So now, O children, listen to me,\n instruction and wisdom do not reject!\nHappy the man who obeys me,\n and happy those who keep my ways,\nHappy the man watching daily at my gates,\n Waiting at my doorposts."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "Whoever finds me finds life,",
+            "response": "—And will receive salvation from the Lord."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midday",
+            "label": "Ant.",
+            "text": "Your souls shall rejoice in his mercy, and his praise will not bring you to shame."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Sirach 24:15-16 (Vulgate)",
+            "theme": "",
+            "paragraphs": [
+              "I was established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem. I took root in an honorable people and in the portion of my God, his inheritance; and my dwelling is in the full assembly of saints."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "My spirit is sweeter than honey.",
+            "response": "—My inheritance sweeter than the honeycomb."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midafternoon",
+            "label": "Ant.",
+            "text": "With the fruit of her hands she planted a vineyard, her children stood up and proclaimed her blessed."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Sirach 24:23-25 (Vulgate)",
+            "theme": "",
+            "paragraphs": [
+              "As the vine I have brought forth a pleasant odor, and my flowers are the fruits of honor and riches. I am the mother of fair love, of fear, of knowledge, and of holy hope. In me is all grace of the way and of the truth, in me is all hope of life and of virtue."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "Look down from heaven and see, and visit this vineyard,",
+            "response": "—Which your right hand has planted."
+          },
+          {
+            "type": "rubric",
+            "text": "Prayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer_2",
+        "title": "Evening Prayer II",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "When thirst broke up the ground stricken at God’s command,\nand crops lay on the long baked ridges of the soil,\nswiftly Elias went where Carmel towered above,\nscaling rough rocks with zeal and toil.",
+              "Great soul in fervent prayer, lifting his hands on high,\nprophet, he pleaded there, turning God’s wrath again.\nHour after hour he strove for those marked down to die\nunless the fields were saved with rain.",
+              "Then, far off, where the sea stretched in a distant plain,\na cloud fine as a hand lit in the deep blue cope;\nand soon thunderclouds came, and after them the rain\ndrumming the dust with rhythms of hope.",
+              "Mary, we are those crops which drought of grace lays low,\nyou are that mystic cloud, that fruitful womb are you.\nYour son, the God you nurse, is new life’s rain to us\nwho grow once more as hope comes true.",
+              "Spare us, great triune God, as we too bend in prayer,\nhelp us scale the high stars, our mother’s worthy sons;\nThere, raised by her, we praise you everlastingly\nand pour forth love’s unending songs."
+            ],
+            "meter": "12.12.12.8.",
+            "attribution": "Bro. John Leonard Davies, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "I am the handmaid of the Lord. Let it be done to me as you have said."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from the common of the Blessed Virgin Mary, v. 3, p. 1635 (CP., p. 1378)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Mary heard the word of God and kept it; she pondered it in her heart."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The apostles were constantly at prayer together, with Mary the Mother of Jesus."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Galatians 4:4-6",
+            "theme": "",
+            "paragraphs": [
+              "When the designated time had come, God sent forth his Son born of a woman, born under the law, to deliver from the law those who were subjected to it, so that we might receive our status as adopted sons. The proof that you are sons is the fact that God has sent forth into our hearts the spirit of his Son which cries out, “Abba!” ( “Father!”)"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "I will cry out with joy to the Lord;\n my soul will rejoice in my God.\n—I will cry out with joy to the Lord,\n my soul will rejoice in my God.",
+              "For he has clothed me with the garment of salvation\n and robed me in the cloak of justice.\n—My soul will rejoice in my God.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—I will cry out with joy to the Lord,\n my soul will rejoice in my God."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Today we received the Virgin Mary as our mother. Today she has taken pity on us. Today all Carmel rejoices in the solemnity of the Blessed Virgin, whose name we bear."
+          },
+          {
+            "type": "intercessions",
+            "intro": "As we honor the holy Mother of God, under whose name and patronage we live, let us pray with confidence to Christ our Lord and say:",
+            "responseCue": "Through the intercession of the Mother of Carmel, hear us, O Lord.",
+            "petitions": [
+              {
+                "lead": "You said, “Blessed are the poor in spirit for theirs is the kingdom of heaven;”",
+                "reply": "—may we stand with Mary among the poor and humble of the Lord, so that you may be our only wealth."
+              },
+              {
+                "lead": "You said, “Blessed are the pure in heart, for they will see God;”",
+                "reply": "—in following the Immaculate Virgin may we come to love that purity of heart which makes us eager to see the Father’s face."
+              },
+              {
+                "lead": "You said, “Blessed are those who have not seen, and yet believe;”",
+                "reply": "—with Mary at our side, may we never cease to trust in the love you have for us as we journey in this night of faith."
+              },
+              {
+                "lead": "You said, “You ought to pray always and never lose heart;”",
+                "reply": "—teach us to pray like Mary, treasuring your word in our hearts and proclaiming it in our lives."
+              },
+              {
+                "lead": "You said, “A new commandment I give you: love one another as I have loved you;”",
+                "reply": "—united in heart and mind, may we be ready to spend our lives for our brothers and sisters and share with Mary in your work of redemption."
+              },
+              {
+                "lead": "Dying on the cross, you said to John, and through him to all disciples, “Behold your Mother;”",
+                "reply": "—may we always please you by living in the intimate company of the Mother of Grace."
+              },
+              {
+                "lead": "You said, “I want those you have given me to be with me where I am:”",
+                "reply": "—may all those who trusted in your everlasting mercy rejoice one day with you and Mary in our Father’s house."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you willed that the Order of Carmel",
+              "should be named in honor of the Blessed Virgin Mary,",
+              "Mother of your Son.",
+              "Through her prayers, as we honor her today,",
+              "bring us to your holy Mountain, Christ our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "Or:",
+            "isAlternative": true,
+            "lines": [
+              "Father,",
+              "may the prayers of the Blessed Virgin Mary,",
+              "Mother and Queen of Carmel,",
+              "protect us, and bring us",
+              "to your holy Mountain, Christ our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_17_teresa_of_st_augustine",
+    "month": 7,
+    "day": 17,
+    "isAppendix": false,
+    "dateLabel": "July 17",
+    "title": "BLESSED TERESA OF SAINT AUGUSTINE AND COMPANIONS",
+    "subtitle": "Virgins and Martyrs",
+    "rankCode": "M",
+    "rankLabel": "Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "As the French Revolution entered its worst days, sixteen Discalced Carmelites from the Monastery of the Incarnation in Compiègne offered their lives as a sacrifice to God, making reparation to him and imploring peace for the Church. On June 24, 1794, they were arrested and thrown into prison. Their happiness and resignation were so evident that those around them were also encouraged to draw strength from God’s love. They were condemned to death for their fidelity to the Church and their religious life and for their devotion to the Sacred Hearts of Jesus and Mary. Singing hymns, and having renewed their vows before the superior, Teresa of St Augustine, they were put to death in Paris on July 17, 1794.",
+    "commonRef": "From the common of martyrs",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Let Carmel echo joyfully\nThe dying hymns that soared above\nWhen Compiègne so gladly gave\nIts greatest witness to God’s love.",
+              "These virgin-martyrs gave their lives.\nFor sin’s atonement, like their Lord;\nThey died to bring a troubled Church\nThe peace of Christ as love’s reward.",
+              "May we like them serve Holy Church\nAnd build it up in unity,\nUntil at last in heav’n’s pure light\nWe gaze on God the Trinity.",
+              "Our Queen and Mother, Carmel’s joy,\nLook down with love on us who sing\nThe praise of those who died for love\nOf Jesus Christ, your Son, our King.",
+              "Bless God the Father, source of love,\nBless God the Word, his only Son,\nBless God the Spirit, Dove of peace,\nOne God, while endless ages run."
+            ],
+            "meter": "L.M.",
+            "attribution": "Fr. James Quinn, S.J."
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Way of Perfection of Saint Teresa of Jesus",
+            "citation": "(Ch. 12, no. 1-3)",
+            "theme": "The life of a good religious and a close friend of God is a long martyrdom",
+            "paragraphs": [
+              "It all seems very hard work, this business of perfection—and so it is: we are waging war on ourselves! But as soon as we get down to it God becomes so active in our souls and showers so many mercies on them that whatever has got to be done in this life seems insignificant. And as we nuns do so much already, giving up our freedom for love of God and subjecting it to someone else, what excuse have we got for holding back when it comes to interior mortification?",
+              "That is where the secret lies of making all the rest so much more meritorious and perfect, not to mention doing it more easily and peacefully. The way to acquire it, as I have said, is to persevere bit by bit in not doing our own will or fancy, even in tiny things, till the body has been mastered by the spirit.",
+              "Let me repeat that it is all—or nearly all—a matter of getting rid of self-interest and our preoccupation with our own comfort. If you have started serving God seriously, the least you can offer him is your life! If you have given him your will, what are you afraid of? If you are a real religious, a real pray-er, and want to enjoy God’s favors, you obviously can’t afford to shy away from wanting to die for him, and undergo martyrdom. Don’t you realize, sisters, that the life of a good religious—a person who wants to be one of God’s really close friends—is one long martyrdom? I say long because in comparison with those whose heads have been chopped off in a trice we can call it long, but all our lives are short, very short in some cases. And we don’t even know whether our own won’t be so short that it will come to an end in an hour, or even a second, after we have made up our mind to serve God fully. That could happen.",
+              "We have just got to take no account of anything that will come to an end, least of all life, for we can’t count on a single day. If we remember that every hour might be our last, is there a single one of us who will feel inclined to shirk?",
+              "Well, there is nothing you can be more certain of, believe me! So we must train ourselves to thwart our own wills in every way; then, if you try hard, as I have said, though you won’t get there all of a sudden, you will gradually arrive, without realizing it, at the peak of perfection."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Rejoice that you share the sufferings of Christ,\n—for when his glory is revealed you will be filled with joy.",
+              "Blessed are you when you are persecuted for Christ’s sake,\n—for when his glory is revealed you will be filled with joy."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Voice of the Bridegroom: now is winter passing,\nRain falls no longer, gardens yield their fragrance,\nSpring blooms appearing, trees resound with birdsong—\nRise, my beloved.",
+              "Go out to meet him, virgins all exulting,\nSee he approaches, crowns you for your nuptials—\nRapture and gladness, when he leads you homeward\nSharing his kingdom.",
+              "Love for the Bridegroom filled your whole horizon,\nMaking you fearless in the face of danger;\nLike him, your Master, life itself you offered,\nSacrificed for him.",
+              "Joyfully faithful to your holy calling,\nNothing could daunt you, or your lamps extinguish;\nShining and glowing you would bear them to him\nThrough cloud and tempest."
+            ],
+            "meter": "11.11.11.5",
+            "attribution": "Sr. Margarita of Jesus, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Prepare your lamps, you wise virgins, for behold, the Bridegroom is coming: go out and meet him."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you called Blessed Teresa of Saint Augustine and her companions",
+              "to go on in the strength of the Holy Spirit",
+              "from the heights of Carmel to receive a martyr’s crown.",
+              "May our love too be so steadfast",
+              "that it will bring us",
+              "to the everlasting vision of your glory.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "HYMN, as at Morning Prayer, p. 74."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "You virgins of the Lord, who have endured the great ordeal, come and rejoice with God forever."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_20_elijah",
+    "month": 7,
+    "day": 20,
+    "isAppendix": false,
+    "dateLabel": "July 20",
+    "title": "SAINT ELIJAH",
+    "subtitle": "Prophet, our Father",
+    "rankCode": "F",
+    "rankLabel": "Feast",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "The prophet Elijah appears in Scripture as a man of God who lived always in his presence and fought zealously for the worship of the one true God. He defended God’s law in a solemn contest on Mount Carmel, and afterwards was given on Mount Horeb an intimate experience of the living God. The inspiration that was found in him from the very beginnings of the Order so pervades its whole history that the prophet may deservedly be called the founder of the Carmelite ideal.",
+    "commonRef": null,
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "invitatory",
+        "title": "Invitatory",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "Invitatory",
+            "label": "Ant.",
+            "text": "Let us worship the living God, who speaks to us through the prophets."
+          },
+          {
+            "type": "rubric",
+            "text": "Invitatory psalm, as in the Ordinary, v.3, p. 649."
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Great Author of all things that are\nTo you we sing in joyful praise\nOf him, the Thesbite, whom you love,\nElijah, seer of ancient days.",
+              "With burning zeal for your blest name\nHe challenged wicked priests of Baal\nAnd conquering, killed them in his might\nTo make your sacred law prevail.",
+              "The victims offered by his prayer\nDrew heaven’s blest consuming flame\nIn vain Baal’s servants scream and rave,\nTheir frenzy brings them only shame.",
+              "Then Jezebel, unholy queen,\nIn fury raves, the prophet flees,\nBeneath the sheltering juniper\nHe sleeps and then an angel sees.",
+              "The angel offers strengthening bread\nWith water pure his thirst to end\nAnd marks a journey he must make\nMount Horeb’s summit to ascend.",
+              "No food but this for forty days\nHe journeys through the desert land\nPrefiguring the royal feast\nPrepared us by the Father’s hand.",
+              "To Father, Word and Paraclete\nAll glory, honor ever be\nO undivided Trinity\nThrough whom creation came to be. Amen."
+            ],
+            "meter": "88.88.",
+            "attribution": "Te magne rerum Conditor"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "Enough, Lord! Take my life, for I am no better than my fathers."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 11",
+            "stanzas": [
+              "In the Lord I have taken my refuge.\nHow can you say to my soul:\n“Fly like a bird to its mountain.",
+              "See the wicked bracing their bow;\nthey are fixing their arrows on the string\nto shoot upright men in the dark.\nFoundations once destroyed, what can the just do?”",
+              "The Lord is in his holy temple,\nthe Lord, whose throne is in heaven.\nHis eyes look down on the world;\nhis gaze tests mortal men.",
+              "The Lord tests the just and the wicked:\nthe lover of violence he hates.\nHe sends fire and brimstone on the wicked;\nhe sends a scorching wind as their lot.",
+              "The Lord is just and loves justice:\nthe upright shall see his face."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Enough, Lord! Take my life, for I am no better than my fathers."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "The angel of the Lord said to Elijah: Rise and eat, or your journey will be too long for you."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 28: 1-3, 6-9",
+            "stanzas": [
+              "To you, O Lord, I call,\nmy rock, hear me.\nIf you do not heed I shall become\nlike those in the grave.",
+              "Hear the voice of my pleading\nas I call for help,\nas I lift up my hands in prayer\nto your holy place.",
+              "Do not drag me away with the wicked,\nwith the evil-doers,\nwho speak words of peace to their neighbors\nbut with evil in their hearts.",
+              "Blessed be the Lord for he has heard\nmy cry, my appeal.\nThe Lord is my strength and my shield;\nin him my heart trusts.\nI was helped, my heart rejoices\nand I praise him with my song.",
+              "The Lord is the strength of his people,\na fortress where his anointed find salvation.\nSave your people; bless Israel your heritage.\nBe their shepherd and carry them forever."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The angel of the Lord said to Elijah: Rise and eat, or your journey will be too long for you."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "Elijah ate and drank, and strengthened by that food walked all the way to the mountain of God."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 30",
+            "stanzas": [
+              "I will praise you, Lord, you have rescued me\nand have not let my enemies rejoice over me.",
+              "O Lord, I cried to you for help\nand you, my God, have healed me.\nO Lord, you have raised my soul from the dead,\nrestored me to life from those who sink into the grave.",
+              "Sing psalms to the Lord, you who love him,\ngive thanks to his holy name.\nHis anger lasts a moment; his favor through life.\nAt night there are tears, but joy comes with dawn.",
+              "I said to myself in my good fortune:\n“Nothing will ever disturb me.”\nYour favor had set me on a mountain fastness,\nthen you hid your face and I was put to confusion.",
+              "To you, Lord, I cried,\nto my God I made appeal:\n“What profit would my death be, my going to the grave?\nCan dust give you praise or proclaim your truth?”",
+              "The Lord listened and had pity.\nThe Lord came to my help.\nFor me you have changed my mourning into dancing,\nyou removed my sackcloth and clothed me with joy.\nSo my soul sings psalms to you unceasingly.\nO Lord my God, I will thank you forever."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Elijah ate and drank, and strengthened by that food walked all the way to the mountain of God."
+          },
+          {
+            "type": "versicle",
+            "verse": "You are a man of God.",
+            "response": "—And the word of God in your mouth is true."
+          },
+          {
+            "type": "reading",
+            "label": "FIRST READING",
+            "isAlternative": false,
+            "source": "From the first book of Kings",
+            "citation": "19:4-9a, 11-14a",
+            "theme": "Elijah walked all the way to the mountain of God",
+            "paragraphs": [
+              "Elijah went a day’s journey into the desert, until he came to a broom tree and sat beneath it. He prayed for death, “This is enough, O Lord! Take my life, for I am no better than my fathers.” He lay down and fell asleep under the broom tree, but then an angel touched him and ordered him to get up and eat. He looked and there at his head was a hearth cake and a jug of water. After he ate and drank, he lay down again, but the angel of the Lord came back a second time, touched him, and ordered, “Get up and eat, else the journey will be too long for you!” He got up, ate and drank; then strengthened by that food, he walked forty days and forty nights to the mountain of God, Horeb. There he came to a cave, where he took shelter.",
+              "Then the Lord said, “Go outside and stand on the mountain before the Lord, the Lord will be passing by.” A strong and heavy wind was rending the mountains and crushing rocks before the Lord—but the Lord was not in the wind. After the wind there was an earthquake—but the Lord was not in the earthquake. After the earthquake there was fire—but the Lord was not in the fire. After the fire there was a tiny whispering sound. When he heard this, Elijah hid his face in his cloak and went and stood at the entrance of the cave. A voice said to him, “Elijah, why are you here?” He replied, “I have been most zealous for the Lord, the God of hosts.”"
+            ]
+          },
+          {
+            "type": "reading",
+            "label": "ALTERNATIVE FIRST READING",
+            "isAlternative": true,
+            "source": "From the book of Sirach",
+            "citation": "48:1-12a",
+            "theme": "How glorious was Elijah in his wondrous deeds",
+            "paragraphs": [
+              "Like a fire there appeared the prophet Elijah\n whose words were as a flaming furnace.\nTheir staff of bread he shattered,\n in his zeal he reduced them to straits.\nBy God’s word he shut up the heavens\n and three times brought down the fire.\nHow awesome are you, Elijah!\n Whose glory is equal to yours?\nYou brought a dead man back to life\n from the nether world, by the will of the Lord.\nYou sent kings down to destruction,\n and nobles, from their beds of sickness.\nYou heard threats at Sinai,\n at Horeb avenging judgments.\nYou anointed kings who should inflict vengeance,\n and a prophet as your successor.\nYou were taken aloft in a whirlwind,\n in a chariot with fiery horses.\nYou are destined, it is written, in time to come\n to put an end to wrath before the day of the Lord,\nTo turn back the hearts of fathers toward their Sons,\n and to re-establish the tribes of Jacob.\nBlessed is he who shall have seen you before he dies,\n O Elijah, enveloped in the whirlwind!"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "1 Kings 17:3-4",
+            "stanzas": [
+              "Leave this place and go eastward, said the Lord to Elijah.\n—And he went and did as the Lord had said.",
+              "Hide yourself by the brook Cherith,\nand there drink from the stream;\nand I have commanded ravens to feed you there.\n—And he went and did as the Lord had said."
+            ]
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From a homily on Ezekiel by Saint Gregory the Great, pope",
+            "citation": "(L. 2, h. 1, no. 17: PL 76, 947-48)",
+            "theme": "The mystical contemplation of God",
+            "paragraphs": [
+              "In divine contemplation the spirit is often abstracted to such a degree that it is already granted the joy of partaking a little, in image as it were, of that eternal freedom which eye has not seen nor ear heard, but then, hampered by the weight of its own mortality, it falls back into the depths and is held captive in penalty for its sins. It has glimpsed the delights of true freedom and longs to escape from its captivity but, since it cannot, it keeps its gaze fixed upon the imprisoning doors. This is why, when the Jews had been freed from slavery to Egypt, each of them stood adoring in the doorway of his tent when God spoke and the pillar of cloud was visible.",
+              "Wherever we direct our mental gaze, there we may be said to stand. That is why Elijah said: The Lord lives, in whose sight I stand. He did indeed stand before God, for his heart was intent on God. That the Jews gazed at the pillar of cloud and stood at the doors of their tents in adoration has this meaning: when the human mind perceives these high and heavenly things—albeit in image— the elevation of its thought has already lifted it free from the limits of its bodily habitation, and although it is denied sight of the divine substance, it humbly adores him whose power it can already see by spiritual illumination.",
+              "This is why Elijah is described as standing at the mouth of his cave and veiling his face when he heard the voice of the Lord speaking to him; for as soon as the voice of heavenly understanding enters the mind through the grace of contemplation, the whole person is no longer within the cave, for the soul is no longer taken up with matters of the flesh: intent on leaving the bounds of mortality; one stands at the cave’s mouth.",
+              "But if we stand at the mouth of the cave and hear the word of God with the heart’s ear, we must veil our face. For when heavenly grace leads us to the understanding of higher things, the rarer the heights to which we are raised, the more we should abase ourselves in our own estimation by humility: we must not try to know more than is fitting; we must know as it befits us to know. Otherwise, through over-familiarity with the invisible, we risk going astray, and we might perhaps look for material light in what is immaterial. For to cover the face while listening with the ear means hearing with our mind the voice of him who is within us, yet averting the eyes of the heart from every bodily appearance. If we do this there will be no risk of our spirit interpreting as something corporeal that which is everywhere in its entirety and everywhere uncircumscribed.",
+              "Beloved, we have already learned through our Redeemer’s death, resurrection and ascension into heaven what the joys of eternity mean, and we know that our fellow-citizens, his angels, have appeared bearing witness to his divinity. Let us therefore long for our King, and for those fellow-citizens we have known. While our feet stand within the walls of his holy Church, let us keep our eyes turned toward the door; let us mentally turn our backs on the corruption of this temporal life, let us keep our hearts facing toward the freedom of our heavenly homeland. We are still encumbered, it is true, by the many cares of this corruptible life. If then we cannot leave the cave completely, let us at least stand at its mouth, and go out whenever we are granted the favor of doing so by the grace of our Redeemer, who lives and reigns with the Father in the unity of the Holy Spirit, God, world without end. Amen."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "See 1 Kings 19:9, 11, 13, 12",
+            "stanzas": [
+              "The word of the Lord came to Elijah:\n—Go out and stand on the mountain in the presence of the Lord.",
+              "And he went out and stood at the mouth of the cave,\nand the Lord passed by in the murmur of a gentle breeze.\n—Go out and stand on the mountain in the presence of the Lord."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "HYMN, Te Deum.\nPrayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Come, blest companions, let our joy resounding\nExtol to Heaven the Leader of our line.\n‘Tis meet the memory of his deeds abounding\nShould waken ceaseless canticles divine.",
+              "He knows the gentle breathing of the Spirit\nClothed in the whistling murmur of the air,\nBy God’s command the chastisements they merit\nProud Jezebel and Ahab justly share.",
+              "The caverns green of Carmel form his dwelling,\nWith leathern tunic is he rudely clad,\nTo impious Ahaziah his foretelling\nGives portent of a dissolution sad.",
+              "Twice at his prayer the fire from Heaven descending\nConsumeth trembling soldiers in its flame,\nThe flowing waters mit with his mantle rending,\nDry shod he passeth safely through the same.",
+              "O Father, let thy help and thy protection\nBe o’er thy children as they humbly plead,\nEntreat the Spirit, by His sweet election,\nTo multiply His graces in their need.",
+              "O unbegotten Father, we adore Thee,\nO Son begotten, reverence be to Thee,\nO glorious Spirit, bow we low before Thee,\nThou simple undivided Trinity."
+            ],
+            "meter": "11.11.11.10.",
+            "attribution": "Pergamus, socii, tollere canticus"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "The Lord lives, in whose presence I stand."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from Sunday, Week I, v. 3, p. 688 (CP., p. 707)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Go out and stand on the mountain in the presence of the Lord, for the Lord is passing by."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "I have been zealous for the Lord, the God of Hosts."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "2 Peter 1:19-21",
+            "theme": "",
+            "paragraphs": [
+              "We possess the prophetic message as something altogether reliable. Keep your attention closely fixed on it, as you would on a lamp shining in a dark place until the first streaks of dawn appear and the morning star rises in your hearts. First you must understand this: there is no prophecy contained in Scripture which is a personal interpretation. Prophecy has never been put forward by man’s willing it. It is rather that men impelled by the Holy Spirit have spoken under God’s influence."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "I shall be content, Lord, when your glory appears.\n—I shall be content, Lord, when your glory appears.",
+              "And in righteousness I shall see your face,\n—when your glory appears.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—I shall be content, Lord, when your glory appears."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Lord, God of Abraham, Isaac and Jacob, let it be known today that you are God of Israel, and I am your servant."
+          },
+          {
+            "type": "intercessions",
+            "intro": "God our Father spoke in former days through the prophets, but today he speaks to us in his Son, through whom he wishes the whole world to be joined to him. Let us humbly pray:",
+            "responseCue": "Lord, draw us to yourself.",
+            "petitions": [
+              {
+                "lead": "Lord, you revealed yourself to the prophet Elijah in silence and solitude;",
+                "reply": "—help us to put aside all that prevents us from hearing your voice, so that we may seek and find you."
+              },
+              {
+                "lead": "When he was thirsty, you gave Elijah refreshing water at the torrent of Cherith;",
+                "reply": "—may we drink at the living springs of love and contemplation."
+              },
+              {
+                "lead": "As he walked to Mount Horeb, you filled Elijah with strength;",
+                "reply": "—may we who are strengthened by the Body and Blood of Christ press on unwearied in our journey to you."
+              },
+              {
+                "lead": "Lord, you revealed yourself to Elijah in the whisper of a gentle breeze;",
+                "reply": "—in attentive silence and with an obedient spirit may we receive every inspiration of the Holy Spirit."
+              },
+              {
+                "lead": "Lord, you raised up Elijah like a fire and made him zealous for your glory;",
+                "reply": "—may we too burn with the fire of your love, to serve the Church and our brethren in all our work."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty, ever-living God,",
+              "your prophet Elijah, our Father,",
+              "lived always in your presence",
+              "and was zealous for the honor due to your name.",
+              "May we, your servants,",
+              "always seek your face",
+              "and bear witness to your love.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms from the current weekday."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midmorning",
+            "label": "Ant.",
+            "text": "Elijah called upon the Lord, and his prayer was heard."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Hebrews 12:1-2",
+            "theme": "",
+            "paragraphs": [
+              "Since we for our part are surrounded by this cloud of witnesses, let us lay aside every encumbrance of sin which clings to us, and persevere in running the race which lies ahead; let us keep our eyes fixed on Jesus, who inspires and perfects our faith. For the sake of the joy which lay before him, he endured the cross, heedless of its shame. He has taken his seat at the right of the throne of God."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "Lord, I have sought your face.",
+            "response": "—Your face I will seek always."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midday",
+            "label": "Ant.",
+            "text": "Elijah, full of zeal for the law, was taken up to heaven."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Hebrews 4:12",
+            "theme": "",
+            "paragraphs": [
+              "God’s word is living and effective, sharper than any two-edged sword. It penetrates and divides soul and spirit, joints and marrow; it judges the reflections and thoughts of the heart."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "I have hidden your sayings in my heart, Lord,",
+            "response": "—So as never to sin against you."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midafternoon",
+            "label": "Ant.",
+            "text": "The fire of the Lord came down, and consumed Elijah’s burnt offering."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Hebrews 12:28-29",
+            "theme": "",
+            "paragraphs": [
+              "We who are receiving the unshakable kingdom should hold fast to God’s grace, through which we may offer worship acceptable to him in reverence and awe. For our God is a consuming fire."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "Lord, your word is a consuming fire.",
+            "response": "—Your servant loves it."
+          },
+          {
+            "type": "rubric",
+            "text": "Prayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "The lofty peaks of Carmel\nWith tuneful praises ring,\nThe anthems of Elias\n‘Tis our delight to sing.",
+              "The glory of our Order,\nOur leader, prop, and stay,\nFrom east to west his offspring\nIncreaseth day by day.",
+              "When sorely pressed the famine,\nA raven served him bread,\nWith meal and cruse unfailing,\nThe widowed hearth was fed.",
+              "The boy from death delivered\nIs to his home restored,\nAnd light so much desired,\nIn radiant flood is poured.",
+              "Behold the Heaven closeth,\nTo open at his voice,\nAnd copious welcome showers\nThe thirsty lands rejoice.",
+              "To Father, Son, and Spirit,\nBe equal power and praise,\nAll glory and dominion\nHenceforth for endless days."
+            ],
+            "meter": "76.76.",
+            "attribution": "Nunc juvat celsi properare ad alta"
+          },
+          {
+            "type": "hymn",
+            "label": "OR:",
+            "isAlternative": true,
+            "stanzas": [
+              "Thou prop of our Order, thou pride of our race,\nLet thy praises resound far and near,\nLet sea and the land and the air give them place,\nRehearsing in gladness thy glory and grace,\nTill the earth and the heav’ns give ear.",
+              "O sun of the heavens, how lovely thy rays!\nWhat power thy wonders unfold,\nHow fruitful in merits the length of thy days,\nCommissioned by God in His manifold ways,\nFor noble endeavors of old!",
+              "To regions celestial, in power and might,\nTriumphant thy chariot speeds;\nUplifted by angels to marvelous height,\nWhile shining in splendor and dazzling with light,\nThou guidest the fiery steeds.",
+              "As witness to men of His Sonship divine,\nWith Jesus thy glory we view;\nThe Father hath called thee on Tabor to shine,\nCompanion to Moses, and with him to sign\nA testament faithful and true.",
+              "Protect us we pray, ‘neath thy powerful shield,\nIncline to our aid from above,\nLet thy fostering guidance be ever revealed\nTo thy children of Carmel, whose bosoms are sealed\nWith the strength of thy fatherly love.",
+              "All power, dominion, all glory and praise,\nBe given to Father and Son,\nTo Thee, Holy Spirit, for numberless days\nOur homage eternal we equally raise\nAll glory to God, Three in One."
+            ],
+            "meter": "11.8.11.11.8.",
+            "attribution": "Audiat miras oriens cadensque"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "Elijah arose like a fire, and his word flamed like a torch."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 111",
+            "stanzas": [
+              "I will thank the Lord with all my heart\nin the meeting of the just and their assembly.\nGreat are the works of the Lord,\nto be pondered by all who love them.",
+              "Majestic and glorious his work,\nhis justice stands firm forever.\nHe makes us remember his wonders.\nThe Lord is compassion and love.",
+              "He gives food to those who fear him;\nkeeps his covenant ever in mind.\nHe has shown his might to his people\nby giving them the lands of the nations.",
+              "His works are justice and truth:\nhis precepts are all of them sure,\nstanding firm forever and ever:\nthey are made in uprightness and truth.",
+              "He has sent deliverance to his people\nand established his covenant forever.\nHoly his name, to be feared.",
+              "To fear the Lord is the first stage of wisdom;\nall who do so prove themselves wise.\nHis praise shall last forever!"
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Elijah arose like a fire, and his word flamed like a torch."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "If the Lord is God, follow him."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 115",
+            "stanzas": [
+              "Not to us, Lord, not to us,\nbut to your name give the glory\nfor the sake of your love and your truth,\nlest the heathen say: “Where is their God?”",
+              "But our God is in the heavens;\nhe does whatever he wills.\nTheir idols are silver and gold,\nthe work of human hands.",
+              "They have mouths but they cannot speak;\nthey have eyes but they cannot see;\nthey have ears but they cannot hear;\nthey have nostrils but they cannot smell.",
+              "With their hands they cannot feel;\nwith their feet they cannot walk.\nNo sound comes from their throats.\nTheir makers will come to be like them\nand so will all who trust in them.",
+              "Sons of Israel, trust in the Lord;\nhe is their help, and their shield.\nSons of Aaron, trust in the Lord;\nhe is their help and their shield.",
+              "You who fear him, trust in the Lord;\nhe is their help and their shield.\nHe remembers us, and he will bless us;\nhe will bless the sons of Israel.\nHe will bless the sons of Aaron.",
+              "May you be blessed by the Lord,\nthe maker of heaven and earth.\nThe heavens belong to the Lord\nbut the earth he has given to men.",
+              "The dead shall not praise the Lord,\nnor those who go down into the silence.\nBut we who live bless the Lord\nnow and forever. Amen."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "If the Lord is God, follow him."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The Lord rewards his prophets."
+          },
+          {
+            "type": "psalm",
+            "title": "Canticle: Revelation 11:17-18; 12:10b-12a",
+            "stanzas": [
+              "We praise you, the Lord God Almighty,\nwho is and who was.\nYou have assumed your great power,\nyou have begun your reign.",
+              "The nations have raged in anger,\nbut then came your day of wrath\nand the moment to judge the dead:\nThe time to reward your servants the prophets\nand the holy ones who revere you,\nthe great and the small alike.",
+              "Now have salvation and power come,\nthe reign of our God and the authority\nof his Anointed One.\nFor the accuser of our brothers is cast out,\nwho night and day accused them before God.",
+              "They defeated him by the blood of the Lamb\nand by the word of their testimony;\nlove for life did not deter them from death.\nSo rejoice, you heavens,\nand you that dwell therein!"
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Lord rewards his prophets."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "James 5:16a-18",
+            "theme": "",
+            "paragraphs": [
+              "The fervent petition of a holy man is powerful indeed. Elijah was only a man like us, yet he prayed earnestly that it would not rain, and no rain fell on the land for three years and six months. When he prayed again, the sky burst forth with rain and the land produced its crop."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Blessed are those who have seen you.\n—Blessed are those who have seen you.",
+              "And have been adorned with your love.\n—who have seen you.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—Blessed are those who have seen you."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "God spoke in times past to our fathers through the prophets; now he has spoken to us through his Son, whom he has made heir to all things."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Let us give joyful praise to the living and true God, who chose the prophet Elijah to proclaim his power and mercy; let us say to him:",
+            "responseCue": "Lord, make us witnesses of your love.",
+            "petitions": [
+              {
+                "lead": "Lord, you accepted the sacrifice of Elijah and consumed it with fire from heaven;",
+                "reply": "—accept our evening sacrifice which we offer for the good of the Church."
+              },
+              {
+                "lead": "When Elijah prayed on the mountain you sent saving rain from heaven;",
+                "reply": "—fill us who have been called to Carmel with a spirit of prayer, so that we may draw a shower of grace to the world."
+              },
+              {
+                "lead": "You gave to the prophet Elijah the ministry of reconciling parents and children;",
+                "reply": "—make us workers for peace, so that the peace of Christ may reign in the world."
+              },
+              {
+                "lead": "You made Elijah the defender of your honor and of true worship;",
+                "reply": "—increase our concern for justice, so that by giving you all that is your due, we may serve our brothers and sisters in the spirit of the Gospel."
+              },
+              {
+                "lead": "You took the prophet Elijah to yourself in a whirlwind of fire;",
+                "reply": "—graciously admit our departed brothers and sisters into the embrace of your glory."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty, ever-living God,",
+              "your prophet Elijah, our Father,",
+              "lived always in your presence",
+              "and was zealous for the honor due to your name.",
+              "May we, your servants,",
+              "always seek your face",
+              "and bear witness to your love",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_23_mother_of_divine_grace",
+    "month": 7,
+    "day": 23,
+    "isAppendix": false,
+    "dateLabel": "July 23",
+    "title": "OUR LADY, MOTHER OF DIVINE GRACE",
+    "subtitle": "",
+    "rankCode": "M",
+    "rankLabel": "Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "The Blessed Virgin Mary was eternally predestined, in the context of the incarnation of the divine Word, to be Mother of God. As decreed by divine Providence, she served on earth as the loving Mother of the divine Redeemer, his associate, uniquely generous, and the Lord’s humble servant. She conceived, bore, and nourished Christ; presented him to the Father in the Temple; and was united with him in his suffering as he died on the cross. In a completely unparalleled way she cooperated, by her obedience, faith, hope and burning charity, with our Savior’s work of restoring supernatural life to souls. For this reason she is Mother to us all in the order of grace (Lumen gentium, 61).",
+    "commonRef": "From the common of the Blessed Virgin Mary",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Christ, in his pity for suffering mankind\nSick unto death from the poisonous food,\nTook on himself the guilt of his people\nCleansed them, begot them anew in his blood.",
+              "River all holy, of all evil purging,\nOcean of mercies, of grace seven-fold\nSource of salvation, of life never-ending\nBoundless and fathomless, treasure untold!",
+              "Who shall distribute these streams of God’s bounty\nGiving to us all that Jesus had won?\nMary, his Mother, is given this honor,\nAnswering graciously: “Let it be done.”",
+              "All that abundance of heavenly riches,\nLimitless store our Redeemer has won,\nMary dispenses in mercy and pity\nSharing with us all the wealth of her Son.",
+              "Praise to the Father, who sent us a Savior,\nPraise to his only Son who set us free,\nPraise to the Spirit, their love-bond eternal\nNow and forever, praise to the Three! Amen."
+            ],
+            "meter": "11.10.11.10",
+            "attribution": "Christus, humani generis misertus"
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the homily preached at the Council of Ephesus by Saint Cyril of Alexandria",
+            "citation": "(Hom. 4: PG 77, 995-96)",
+            "theme": "Our access to the fountainhead of grace is through Mary",
+            "paragraphs": [
+              "Mary, Mother of God, we salute you. Precious vessel, worthy of the whole world’s reverence, you are an ever-shining light, the crown of virginity, the symbol of orthodoxy, an indestructible temple, the place that held him whom no place can contain, mother and virgin. Because of you the holy gospels could say: Blessed is he who comes in the name of the Lord.",
+              "We salute you, for in your holy womb was confined him who is beyond all limitation. Because of you, the holy Trinity is glorified and adored; the cross is called precious and is venerated throughout the world; the heavens exult; the angels and archangels make merry; demons are put to flight; the devil, that tempter, is thrust down from heaven; the fallen race of man is taken up on high; all creatures possessed by the madness of idolatry have attained knowledge of the truth; believers receive holy baptism; the oil of gladness is poured out; the Church is established throughout the world; pagans are brought to repentance.",
+              "What more is there to say? Because of you, the light of the only-begotten Son of God has shone upon those who sat in darkness and in the shadow of death; prophets pronounced the word of God; the apostles preached salvation to the Gentiles; the dead are raised to life, and kings rule by the power of the holy Trinity.",
+              "Who can put Mary’s high honor into words? She is both mother and virgin. I am overwhelmed by the wonder of this miracle. Of course no one could be prevented from living in the house he had built for himself, yet who would invite mockery by asking his own servant to become his mother?",
+              "Behold then the joy of the whole universe. Let the union of God and man in the Son of the Virgin Mary fill us with awe and adoration. Let us fear and worship the undivided Trinity as we sing the praise of the ever-virgin Mary, the holy temple of God, and of God himself, her Son and spotless Bridegroom. To him be glory forever and ever. Amen."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "With confidence let us draw near to the throne of grace,\n—So that we may receive mercy,\n and find grace when we are in need of help.",
+              "To you do we cry, blessed Virgin,\nmourning and weeping in this vale of tears.\n—So that we may receive mercy,\n and find grace when we are in need of help."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "O Mary, you receive with love\nThe prayers all men pour out to you;\nWe beg you in your mercy stay\nForever at our side most true.",
+              "Be near us if the fearful bonds\nOf sin’s allurements hold us fast;\nBreak quickly all entangling chains\nAnd free our hearts from guilt at last.",
+              "Come with your aid; allurements hold,\nDazzl’ing our sight with polished lies.\nLet not our minds, forgetting heav’n,\nStray from the path to God as prize.",
+              "Come with your aid when, in our lives,\nMisfortune threatens, danger nears;\nOur times make peaceful by your pow’r\nUntil eternal day appears.",
+              "To us your children, ever be\nProtectress at our hour of death\nThat with your help we may attain\nEternal life past our last breath.",
+              "O Jesu, of the Virgin born,\nEternal glory be to Thee,\nTo Father and to Paraclete,\nAll glory be eternally. Amen."
+            ],
+            "meter": "88.88.",
+            "attribution": "Maria, quae mortalium"
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "I am the mother of fair love and of holy hope; in me is all grace of the way and of the truth; in me is all hope of life and of strength."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God of eternal wisdom,",
+              "in your providence you willed that the Blessed Virgin Mary",
+              "should bring forth the Author of Grace,",
+              "and take part with him in the mystery of redemption.",
+              "May she obtain for us grace in abundance",
+              "and bring us to the haven of everlasting salvation.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Virgin resplendent in the court of heaven,\nCarmel’s rare beauty and all mankind’s glory,\nhear us, dear mother, as our voices humbly\ntell your love’s story.",
+              "Gifts beyond reckoning you pour out in bounty,\nrich rain of blessing dropped on hill and meadow\nwhere you still shelter your devoted offspring\nin Carmel’s shadow.",
+              "Grant then your favor, quick to heed and answer,\nmay these our fervent prayers win grace like starlight,\nkeen, constant, tracing out a way to heaven\nthrough our profound night.",
+              "Stay with us, Mary, on this holy mountain;\nso may our love refreshed with heavenly showers\nthrive like a garden and provide your altar\nwith wreaths of flowers.",
+              "Ever in kindness strengthen and sustain us,\nlightening our burden with a mother’s blessing,\nthat we may share the Father’s life and splendor\npast dispossessing.",
+              "Praise God who made us,\nGod whose goodness crowned you\nqueen of creation, dear above all other,\nand gave you to us, Lady of Mount Carmel\nand Virgin Mother."
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Bro. John Leonard Davies, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Our salvation is in your hands, O Mother; smile upon us, and we shall be happy in our service of the Lord our King."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_24_maria_mercedes_prat",
+    "month": 7,
+    "day": 24,
+    "isAppendix": false,
+    "dateLabel": "July 24",
+    "title": "BLESSED MARIA MERCEDES PRAT",
+    "subtitle": "Virgin and Martyr",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Mercedes Prat was born on March 6, 1880, in Barcelona, baptized on the following day, and made her First Holy Communion on June 30, 1890. From her childhood she gave herself completely to God, whom she received every day in Communion. She displayed a great love for her neighbor and tried to foster this kind of love in others. During her years in school, she was known for her goodness and her dedication to school work, excelling especially in painting and needlework, which were areas in which she had a natural talent. Entering the novitiate of the Society of Saint Teresa of Jesus in 1904, in Tortosa, she made her temporary profession in 1907. She was a religious according to the heart of God: prudent and truthful, calm and gentle in her reactions, having a natural goodness in all her dealing with others, but firm in character. God was her one love, and her love for God kept growing to the point where she would give her life for Him. In 1920 she was assigned to the motherhouse in Barcelona. From there the path to martyrdom began on July 19, 1936, when the community was forced to give up the school and flee. On July 23, because she was a religious, Sr. Mercedes was arrested and shot; she died in the early morning of July 24.",
+    "commonRef": "From the common of one martyr or the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the writings of Saint Henry de Ossó, priest",
+            "citation": "(Prologue, Escritos 3)",
+            "theme": "Conforming our life to Christ Jesus",
+            "paragraphs": [
+              "If we are looking for an essential occupation, a consuming interest, that can be called Christian before all else, then it is to clothe oneself in Christ: to think as Christ did; to feel as he did; to love as Jesus did; to work as he did; to deal with others as Christ did; to speak as he did—in one word, to make the whole of our life resemble that of Christ Jesus. The word Christian means alter Christus—another Christ—therefore nobody can save us if we have not first of all been conformed to the likeness of Christ. But in order to conform ourselves to the life of Jesus, it is above all necessary to study him, to know him, to meditate upon him. If we are to be totally in perfect union with him, this must not be done superficially. We must enter into the feelings of Jesus, his longings, his desires, his intentions.",
+              "We ought to recollect that, to enter into the Holy of Holies of his heart, is a foolhardiness on our part; but the same Lord Jesus in his goodness, and with his own words, has called us to himself. If he didn’t, how are we to learn his meekness and humility? If we do not know the sentiments of his heart in order to practice them, how are we to place our every action before him, in imitation of him? For Christ lived, ate, slept, spoke, kept quiet, got about, got tired, rested, was hungry and thirsty, worked. To be brief: he suffered and died for our sake.",
+              "When I say Jesus Christ, I imagine a lovely baby, a fine youth, or a mature man, with all the grace and charm that the divinity was able to shower upon a human soul and body. But I also think of him, subject to all of our miseries, except sin, out of love for me. He is our brother, flesh of our flesh, blood of our blood, and bone of our bones. He is my Jesus, truly God and man, alive, personal, who appeared on this earth, and lived and talked with us for thirty-three years. For our sake, being the Eternal Word of the Father, he descended from heaven, was born, suffered, died, rose, ascended into heaven. He remains amongst us until the end of time, to be our companion, our consolation and nourishment in the most blessed Sacrament of the Altar.",
+              "I shall live, eat, sleep, talk, keep silent, work, suffer: I shall do everything, suffer everything in union with Jesus. All that Jesus desires that I suffer or do, this shall I do in union with that divine intention and those sentiments that Jesus had in all that he did or suffered. Whoever does this, will live here on earth a life of heaven, will be transformed into Jesus, and will be able to say with the Apostle: “I live, no longer I, but Christ lives in me.”"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Because of the supreme advantage of knowing Christ Jesus\nmy Lord, I count everything else as loss.\n—For him I have accepted the loss of all other things,\n and look on them all as filth if only I can gain Christ.",
+              "I am alive, yet it is no longer I, but Christ living in me.\n—For him I have accepted the loss of all other things,\n and look on them all as filth if only I can gain Christ."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God of infinite goodness,",
+              "you endowed the virgin Blessed Maria Mercedes Prat",
+              "with the gift of fortitude",
+              "and enabled her to complete her offering of herself",
+              "to you and to the Church through martyrdom.",
+              "Through her intercession grant that",
+              "we may always remain firmly rooted in the love of Christ.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_24_maria_pilar_companions",
+    "month": 7,
+    "day": 24,
+    "isAppendix": false,
+    "dateLabel": "July 24",
+    "title": "BLESSED MARIA PILAR, TERESA AND MARIA ANGELES",
+    "subtitle": "Virgins and Martyrs",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Maria Pilar of Saint Francis Borgia (born at Tarazona on December 30, 1877), Teresa of the Child Jesus and of Saint John of the Cross (born at Mochales on March 5, 1909), and Maria Angeles of Saint Joseph (born at Getafe on March 6, 1905), Discalced Carmelite nuns of the Monastery of Guadalajara, Spain, were martyred on July 24, 1936, after having given witness to their faith in Christ the King and offered their lives for the Church. The first fruits of the countless martyrs of the Spanish Civil War of 1936-1939, they were beatified by John Paul II on March 29, 1987.",
+    "commonRef": "From the common of several martyrs or the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Spiritual Canticle of Saint John of the Cross",
+            "citation": "(Strophe 30, 7-8)",
+            "theme": "The flowers of virginity and martyrdom",
+            "paragraphs": [
+              "We shall weave these garlands flowering in your love and bound with one hair of mine.",
+              "This verse most appropriately refers to Christ and the Church, for in it, the Church, the Bride of Christ, addresses him saying: let us weave garlands (understanding by garlands, all the holy souls engendered by Christ in the Church). Each holy soul is like a garland adorned with the flowers of virtues and gifts, and all of them together form a garland for the head of Christ, the Bridegroom.",
+              "The loving garlands can refer to what we call aureoles; these are also woven by Christ and the Church and are of three kinds: The first kind is made from the beautiful flowers of all the virgins. Each virgin possesses her own aureole of virginity, and all these aureoles together will be joined into one and placed on the head of Christ, the Bridegroom. The second aureole contains the resplendent flowers of the holy doctors. All these aureoles will be entwined into one and set upon the head of Christ over that of the virgins. The third is fashioned from the crimson carnations of the martyrs. Every martyr has an aureole of martyrdom, and these red aureoles woven together will add the final touch to the aureole of Christ the Bridegroom.",
+              "So beautiful and fair will Christ the Bridegroom be with these three garlands when he is seen in heaven. Therefore, we shall weave these garlands, the soul says, flowering in your love. The flower of these works and virtues is the grace and power they possess from the love of God. Without love these works will not only fail to flower, but they will all wither and become valueless in God’s sight, even though they may be perfect from a human standpoint. Yet, because God bestows His grace and love, they are works that have blossomed in His love.",
+              "And bound with one hair of mine. This hair is her will and the love she has for the Beloved. This love assumes the task of the thread in a garland. As the thread binds the flowers together, so love fastens and sustains the virtues in the soul. As Saint Paul remarks: Charity is the bond of perfection (Col 3: 14)."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Even if you should have to suffer for justice’ sake,\nhappy will you be.\nDo not be afraid and do not stand in awe of them,\nbut adore the Lord Christ in your hearts.\n—Always ready to give a reason for the hope that is in you.",
+              "It is better, if God so wills it, to suffer and do good deeds\nthan to do evil.\n—Always ready to give a reason for the hope that is in you."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "All-powerful Lord, strength of the humble,",
+              "you sustained in martyrdom",
+              "the virgins Blessed Maria Pilar, Teresa and Maria Angeles;",
+              "as they willingly shed their blood for Christ the King,",
+              "may we, through their intercession",
+              "be faithful to you and to your Church until death.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_27_titus_brandsma",
+    "month": 7,
+    "day": 27,
+    "isAppendix": false,
+    "dateLabel": "July 27",
+    "title": "BLESSED TITUS BRANDSMA",
+    "subtitle": "Priest and Martyr",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born at Bolsward (The Netherlands) in 1881, Blessed Titus Brandsma joined the Carmelite Order as a young man. Ordained a priest in 1905, he earned a doctorate in philosophy in Rome. He then taught in various schools in Holland and was named professor of philosophy and of the history of mysticism in the Catholic University of Nijmegen, where he also served as Rector Magnificus. He was noted for his constant availability to everyone. He was a professional journalist, and in 1935 he was appointed ecclesiastical advisor to Catholic journalists. Both before and during the Nazi occupation of The Netherlands he fought, faithful to the Gospel, against the spread of Nazi ideology and for the freedom of Catholic education and of the Catholic press. For this he was arrested and sent to a succession of prisons and concentration camps where he brought comfort and peace to his fellow prisoners and did good even to his tormentors; in 1942, after much suffering and humiliation, he was killed at Dachau. He was beatified by John Paul II on November 3, 1985.",
+    "commonRef": "From the common of one martyr",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the writings of Blessed Titus Brandsma",
+            "citation": "(Introduction to Het lijden vergoddelijkt)",
+            "theme": "The mysticism of the Passion",
+            "paragraphs": [
+              "Jesus called himself the head of the Mystical Body, of which we are the members. He is the vine, we are the branches. He laid himself in the winepress and himself trod it. He handed us the wine so that, drinking it, we might lead his life, might share his suffering. Whoever wishes to do my will, let him daily take up his cross. Whoever follows me has the light of life. I am the way, he said. I have given you an example, so that as I have done so you may do also. And when his disciples did not understand that his way would be a way of suffering, he explained this to them and said, Should not the Christ so suffer, in order to enter into his glory?",
+              "Then the hearts of the disciples burned within them. God’s word had set them on fire. And when the Holy Spirit had descended on them to fan that divine fire into flame, then they were glad to suffer scorn and persecution, whereby they resembled him who had preceded them on the way of suffering.",
+              "The prophets had already marked his way of suffering; the disciples now understood that he had not avoided that way. From the crib to the cross, suffering, poverty and lack of appreciation were his lot. He had directed his whole life to teaching people how different is God’s view of suffering, poverty and lack of human appreciation from the foolish wisdom of the world. After sin, suffering had to follow so that, through the cross, man’s lost glory and life with God might be regained. Suffering is the way to heaven. In the cross is salvation, in the cross is victory. God willed it so. He himself assumed the obligation of suffering in view of the glory of redemption. Saint Paul makes it clear to us how all the disasters of this earthly life are insignificant, how they must be considered as nothing and passing, in comparison with the glory that will be revealed to us when the time of suffering is past and we come to share in God’s glory.",
+              "Mary, who kept all God’s words in her heart, in the fullness of grace granted her, understood the great value of suffering. While the apostles fled, she went out to meet the Savior on the Way to Calvary and stood beneath the cross, in order to share his grief and shame to the end. And she carried him to the grave, firmly trusting that he would rise.",
+              "We object when he hands us the chalice of his suffering. It is so difficult for us to resign ourselves to suffering. To rejoice in it strikes us as heroic. What is the value of our offering of self if we unite ourselves each morning only in word and gesture, rather than in thought and will, to that offering which we, together with the Church, make of him with whom we are in the one body?",
+              "Jesus once wept over Jerusalem.\nOh, that this day you had known the gift of God!\nOh, that this day we might realize the value God has placed on the suffering he sends: He, the All-Good."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "God forbid that I glory\nexcept in the cross of our Lord Jesus Christ,\n—by which the world has been crucified to me,\n and I to the world.",
+              "We preach Christ crucified, to others a stumbling block and a folly, but to us the power and the wisdom of God,\n—by which the world has been crucified to me,\n and I to the world."
+            ]
+          },
+          {
+            "type": "reading",
+            "label": "ALTERNATIVE SECOND READING",
+            "isAlternative": true,
+            "source": "From the sermons of Blessed Titus Brandsma",
+            "citation": "(Viking, November 7, 1936, and Summarium, pp. 410-411)",
+            "theme": "Invitation to heroism in faith and in love",
+            "paragraphs": [
+              "You hear it said that we live at a wonderful time, a time of great men and women. It would probably be better to say that we live in an era of decadence in which many, however, feel the need to react and to defend what is most precious and sacred. The desire for the emergence of a strong, capable leader is understandable. But we want such a leader to fight for a holy cause, for an ideal based on divine designs and not merely on human might.",
+              "Neo-paganism considers the whole of nature as an emanation of the divine: this is what it holds about various races and peoples of the earth. But as star differs from star by reason of its light and brightness, so neo-paganism considers one race more noble and pure than another; to the extent that this one race is held to embody more light within itself, it has the duty of making that life shine and enlighten the world. It is maintained that this is possible only when, eliminating elements foreign to it, it frees itself from all stain. From this notion derives the cult of race and blood, the cult of the heroes of one’s own people.",
+              "From such an erroneous starting-point, this view can lead to fatal errors! It is sad to see how much enthusiasm and effort are placed at the service of such an erroneous and baseless ideal! However, we can learn from our enemy; from his erroneous philosophy we can learn how to purify and better our own ideal: we can learn how to foster a great love for it; how to arouse great enthusiasm, even a willingness to live and die for it; how to build up the courage to incarnate it in ourselves and in others.",
+              "We too profess our descendence from God.",
+              "We too want what he wants.",
+              "But we do not accept the idea of emanation from the divine; we do not divinize ourselves. We admit descendence in dependence. When we speak of and pray for the coming of the kingdom, it is not a prayer for a kingdom based on differences of race and blood, but on universal brotherhood. In union with him who makes the sun rise on the good and on the evil, all men are our brothers—even those who hate us and fight us.",
+              "We do not want a relapse into the sin of the earthly paradise, into the sin of making ourselves equal to God. We do not wish to begin a cult of heroes based on the divinization of human nature.",
+              "We acknowledge the law of God and we submit to it. We do not wish to frustrate—through an unhealthy and heady knowledge of ourselves—our dependence on the supreme Being who gives us existence. However, even as we acknowledge the law of God within ourselves, we also note another law of desires contrary to the Spirit of God, which wishes to prevail. At times, like Saint Paul, we experience the desire to act counter to the divine law; we find it difficult to recognize our imperfections; and we act in ways that are destructive to our own nature. We wish to be better than we are, with other talents or a different personality. And sometimes we even think we are what we would like to be.",
+              "In our better moments, however, we do recognize our imperfections, and then we understand that there is room for improvement. We are honestly convinced that we could improve if we had more courage. Nothing is accomplished without effort, without struggle. In our better moments, we no longer shed tears over our own weaknesses or over those of others, but we recall what was interiorly said to Saint Paul: My grace is sufficient for you; in union with me you can do all things.",
+              "We live in a world in which love is condemned: it is called weakness, something to be overcome. Some say: never mind love, develop your strengths; let everyone be as strong as possible; let the weak perish. They say that the Christian religion, with its preaching of love, has seen better days and should be substituted for by old Teutonic force. Yes, some proclaim these doctrines, and they find people who willingly adopt them. Love is unknown: Love is not loved, said Saint Francis of Assisi in his day; and some centuries later, in Florence, the ecstatic Saint Mary Magdalene de’ Pazzi rang the bells of her Carmelite monastery to let the world know how beautiful love is. Although neo-paganism no longer wants love, history teaches us that, in spite of everything, we will conquer this neo-paganism with love. We shall not give up on love. Love will gain back for us the hearts of these pagans. Nature is stronger than theory: let theory condemn and reject love and call it weakness; the living witness of love will always renew the power which will conquer and capture the hearts of men."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY (Alternative)",
+            "isAlternative": true,
+            "citation": "",
+            "stanzas": [
+              "Who shall separate us from the love of Christ?\nShall tribulation, or distress, or persecution, or famine, or sword?\n—In everything God works for good with those who love him.",
+              "I consider that the sufferings of this present time are not worth\ncomparing with the glory that is to be revealed to us.\n—In everything God works for good with those who love him."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord our God,",
+              "source and giver of life,",
+              "you gave to Blessed Titus",
+              "the Spirit of courage to proclaim human dignity",
+              "and the freedom of the Church,",
+              "even in the throes of degrading persecution and death.",
+              "Grant us that same Spirit",
+              "so that in the coming of your kingdom of justice and peace",
+              "we might never be ashamed of the Gospel,",
+              "but be enabled to recognize your loving-kindness",
+              "in all the events of our lives.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_28_john_soreth",
+    "month": 7,
+    "day": 28,
+    "isAppendix": false,
+    "dateLabel": "July 28",
+    "title": "BLESSED JOHN SORETH",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "John Soreth was born at Caen in Normandy and entered Carmel as a young man. He took a doctorate of theology in Paris and served as regent of studies and provincial of his province. He was prior general from 1451 until his death at Angers in 1471. He restored observance within the Order and promoted its reform, wrote a famous commentary on the Rule, issued new Constitutions in 1462, and promoted the growth of the nuns and the Third Order.",
+    "commonRef": "From the common of holy men",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Exhortation on the Carmelite Rule by Blessed John Soreth",
+            "citation": "(Tex. 15, c. 4, ed. Paris 1625, pp 191-92)",
+            "theme": "Learn from Christ how you should love him",
+            "paragraphs": [
+              "It is from Christ himself, brother, that you will learn how to love him. Learn to love him tenderly, with all your heart; prudently, with all your soul; fervently, with all your strength. Love him tenderly, so that you will not be seduced away from him; prudently, so that you will not be open to deception; and fervently, so that downheartedness will not draw you away from God’s love. May the wisdom of Christ seem sweet to you, so that you are not led away by the glory of the world and the pleasures of the flesh. May Christ, who is the Truth, enlighten you, so that you do not fall prey to the spirit of error and falsehood. May Christ, who is the Strength of God, fortify you when hardships wear you out.",
+              "Saint Basil says that we are bound to our benefactors by bonds of affection and duty. But what greater gift or favor could we receive than God himself? For, he continues, I experience the ineffable love of God—a love more easily felt than described. Since God has planted the seeds of goodness in us, we can be certain that he is awaiting their fruits.",
+              "So let the love of Christ kindle your enthusiasm; let his knowledge be your teacher, and his constancy your strength. May your enthusiasm be fervent, balanced in judgment and invincible, and neither lukewarm nor lacking in discretion. Love the Lord your God with all the affection of which your heart is capable; love him with all the attentiveness and balance of judgment of your soul and reason; love him with such strength that you will not be afraid to die for love of him. May the Lord Jesus seem so sweet and tender to your affections that the sweet enticements of the world hold no attraction for you; may his sweetness conquer their sweetness.",
+              "May he also be the guiding light of your intellect and the ruler of your reason: then you will not only avoid the deceptions of heresy and save your faith from their ambushes, but you will also avoid too great and indiscreet an enthusiasm in your behavior. God is Wisdom, and he wants to be loved not only fervently, but also wisely; otherwise the spirit of error will easily take advantage of your enthusiasm. If you neglect this advice, that cunning enemy thereby has a most effective means of taking the love of God from your heart by making you progress carelessly and without discretion. Therefore, may your love be strong and persevering, neither giving in to fears nor being worn out by labors.",
+              "Not to be led astray by allurements, that’s what it means to love with all one’s heart; not to be deceived by false arguments, that’s the meaning of loving with all one’s soul; not to let your spirit be broken by difficulties, that is to love with all one’s strength.",
+              "The Rule goes on to say that you should love your neighbor as yourself. For he who loves God, loves his neighbor too; for he who does not love his brother whom he sees, how can he love God whom he does not see?"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "This is the love of God: that we keep his commandments;\n—and his commandments are not burdensome.",
+              "Those who keep his commandments abide in God,\nand God abides in them;\n—and his commandments are not burdensome."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Be faithful till death, and I will give you the crown of life."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you willed that Blessed John Soreth",
+              "should renew religious life",
+              "and establish communities for women in the Order of Carmel.",
+              "May his prayers and merits help us",
+              "to be ever more faithful in following Christ and his Mother.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "This faithful man fortified his city, and in sinful times encouraged godliness."
+          }
+        ]
+      }
+    ]
+  }
+]

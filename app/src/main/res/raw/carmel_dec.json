@@ -1,0 +1,875 @@
+[
+  {
+    "id": "dec_11_maria_maravillas_of_jesus",
+    "month": 12,
+    "day": 11,
+    "isAppendix": false,
+    "dateLabel": "December 11",
+    "title": "SAINT MARIA MARAVILLAS OF JESUS",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Maria Maravillas was born at Madrid in 1891. She entered the El Escorial Carmel, Madrid on 12th October 1919. In 1924 she was inspired to found a Carmel at Cerro de los Angeles, alongside the monument to the Sacred Heart of Jesus. From this foundation followed nine others in Spain and one in India. She always gave first place to prayer and self-sacrifice. She had a true, passionate zeal for the glory of God and the salvation of souls. Even while living a life of poverty in the cloister she helped those who were in need, initiating apostolic, social and charitable works. In a particular way she helped those of her own order, priests, and other religious congregations. She died in the monastery of La Aldehuela, Madrid, on 11th December 1974. She was canonized on 4th May 2003 in Madrid.",
+    "commonRef": "From the common of virgins or of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the letters of Saint Maravillas of Jesus, Virgin",
+            "citation": "(Letters to her spiritual directors: 305, 254, 101, 458b)",
+            "theme": "My delight is to be with the children of men",
+            "paragraphs": [
+              "Yesterday, Sunday, on climbing the stairs to go to the upper choir for the sung Mass, I was quite recollected, yet without any particular thought, when I heard clearly within me, My delight is to be with the children of men. These words which made a strong impression on me, I understood were not for me this time, but rather in the nature of a request the Lord was making me to offer the whole of myself to give him these souls he so much desires. It is hard to explain, but I saw clearly, that a soul which sanctifies itself becomes fruitful in attracting souls to God. This so deeply moved me that I offered with my whole heart to the Lord all my sufferings of body and soul for this purpose, despite my poverty. It then seemed to me that this offering was right, but what was strictly important was to surrender myself, wholly and completely to the divine will, so that he could do what he desired in me, and likewise I would accept the pain along with the pleasure. I seemed to understand that what pleased him was not the greatest sacrifice but rather the exact and loving fulfillment in the least detail of that will. In this I understood many things I find hard to explain, and how he wished me to be very sensitive in this fulfillment, which would carry me a long way in self-sacrifice and love.",
+              "I offered myself in such a way that nothing would excuse me, not even hell (if there you can love the Lord), but then I am so cowardly. The Lord will remedy that, since I can do no more than commit myself to Him in all my misery. I began experiencing this as a desire to commit myself for souls and to be faithful for this purpose: thinking about what he had done for them, it seemed he was saying to me I could not do much, but he could, with my help. On feeling this immense desire of the Lord for the salvation of souls, it seemed so amazing that nothing remained but to be committed to God so that He could carry out all his work in the soul and thus make it, despite its poverty, capable of giving him what he desires. Each time it became clearer to my soul so that nothing of my own remained important, except that the Lord alone be glorified.",
+              "What a treasure the Lord has given me in allowing me to live in Carmel! Here, everything is arranged with such simplicity, yet in such a way that, living it to the full, you can do everything. How can we live in the House of the Virgin, pleasing the Lord with her, yet not imitating her, as the Holy Mother desired? I felt that this is the Carmelite’s way, imitating Mary, how we must grow less, to be truly poor, self-sacrificing, humble, nothing. I felt quite deeply how Jesus gives us in his own life continual examples of sacrifice, of humiliation, of making ourselves small, yet we do not understand. I felt his mercy and zeal for souls in this way, that here is the strength that can take hold of our life through his mercy. By his grace, may I, who am so absolutely poor in everything, be well able to imitate him in this with more ease than other creatures.",
+              "I seemed also to understand that these lights were not given only for myself, but also for guiding my sisters. The sole thing I do, many times in the day, is to say to the Lord that I wish to live only to love him and to please him, that I desire all that he wishes in the way that he wills."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Cf Mt 25:1, 2, 10; Ps 119:16; 40:10",
+            "stanzas": [
+              "Prudent virgin whom the Bridegroom found watching\nwith her lamp alight,\n—enter into the eternal nuptial banquet.",
+              "I find my delight in your will,\nyour saving justice in the depths of my heart.\n—Enter into the eternal nuptial banquet."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "who drew Saint Maria Maravillas of Jesus",
+              "into the secrets of the heart of your Son,",
+              "grant through her intercession and example,",
+              "that we may work together for the salvation of souls,",
+              "experiencing the delights of your love.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec_14_john_of_the_cross",
+    "month": 12,
+    "day": 14,
+    "isAppendix": false,
+    "dateLabel": "December 14",
+    "title": "SAINT JOHN OF THE CROSS",
+    "subtitle": "Priest, Doctor of the Church, and our Father",
+    "rankCode": "S",
+    "rankLabel": "Solemnity",
+    "transferRule": "When December 14 falls on a Sunday, the solemnity is transferred to the following day.",
+    "devotionalNotice": null,
+    "biography": "John was born at Fontiveros in Spain about 1542. He entered the Carmelites and with the permission of his superiors began to live a stricter life. Afterwards he was persuaded by Saint Teresa to begin, together with some others, the Discalced reform within the Order; this cost him much hard work and many trials. He died in Ubeda in 1591, outstanding in holiness and wisdom, to which his many spiritual writings give eloquent witness.",
+    "commonRef": null,
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "evening_prayer_1",
+        "title": "Evening Prayer I",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Soldier of the King eternal,\nValiant warrior, hail to thee!\nColumn raised to heights supernal\nIn unshaken majesty.\nWe revere thy glorious merits\nAnd the tide of homage wells\nFrom the fountain of our spirits,\nHeav’nward rising as it swells.",
+              "Thou hast felt the strong protection\nOf the Virgin Mother’s power,\nSaving thee with sweet election\nIn the dread and dangerous hour.\nSince thy youth she never swerveth\nIn her watchful care of thee,\nAnd forever she preserveth\nHim who vowed her slave to be.",
+              "Chosen offspring of our Mother,\nIn her labors thou didst share,\nAiding her, as son and brother,\nCarmel’s beauty to repair;\nRuined shrine and temple raising\nFrom the dust of slow decay,\nMary’s honor meetly praising,\nIn the dawn of fairer day.",
+              "Lo, the Cross thy weapon glorious,\nAs on Calvary’s height of yore,\nWhen our Jesus reigned victorious,\nFallen nature to restore;\nSo thy burning love retrieveth\nGlory of an ancient race,\nAnd by suffering achieveth\nMarvels of renewing grace.",
+              "Praise unto thy God be given\nFor the grace, O John, conferred,\nWhen with chalice raised to Heaven,\nThine entreating prayer was heard:\nIn that first rapt celebration\nOf the sacrifice divine,\nPledge of thine assured salvation\nHe hath deigned in love to sign."
+            ],
+            "meter": "87.87.D.",
+            "attribution": "Regis aeterni generose miles"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "He opened his mouth in prayer, and the Lord filled him with the spirit of understanding."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 113",
+            "stanzas": [
+              "Praise, O servants of the Lord,\npraise the name of the Lord!\nMay the name of the Lord be blessed\nboth now and forevermore.\nFrom the rising of the sun to its setting\npraised be the name of the Lord!",
+              "High above all nations is the Lord,\nabove the heavens his glory.\nWho is like the Lord, our God,\nwho has risen on high to his throne\nyet stoops from the heights to look down,\nto look down upon heaven and earth?",
+              "From the dust he lifts up the lowly,\nfrom his misery he raises the poor\nto set him in the company of princes,\nyes, with the princes of his people.\nTo the childless wife he gives a home\nand gladdens her heart with children."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "He opened his mouth in prayer, and the Lord filled him with the spirit of understanding."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "The Lord gave him treasures out of the darkness, and riches that had been hidden away."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 146",
+            "stanzas": [
+              "My soul, give praise to the Lord;\nI will praise the Lord all my days,\nmake music to my God while I live.",
+              "Put no trust in princes\nin mortal men in whom there is no help.\nTake their breath, they return to clay\nand their plans that day come to nothing.",
+              "He is happy who is helped by Jacob’s God,\nwhose hope is in the Lord his God,\nwho alone made heaven and earth,\nthe seas and all they contain.",
+              "It is he who keeps faith forever,\nwho is just to those who are oppressed.\nIt is he who gives bread to the hungry,\nthe Lord, who sets prisoners free,",
+              "the Lord who gives sight to the blind,\nwho raises up those who are bowed down,\nthe Lord, who protects the stranger\nand upholds the widow and orphan.",
+              "It is the Lord who loves the just\nbut thwarts the path of the wicked.\nThe Lord will reign forever,\nZion's God, from age to age."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Lord gave him treasures out of the darkness, and riches that had been hidden away."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "No eye has seen, no ear has heard, and no human heart has conceived all that God has prepared for those who love him."
+          },
+          {
+            "type": "psalm",
+            "title": "Canticle: Rev 4:11; 5:9, 10, 12",
+            "stanzas": [
+              "O Lord our God, you are worthy\nto receive glory and honor and power.",
+              "For you have created all things;\nby your will they came to be and were made.",
+              "Worthy are you, O Lord,\nto receive the scroll and break open its seals.",
+              "For you were slain;\nwith your blood you purchased for God\nmen of every race and tongue,\nof every people and nation.",
+              "You made of them a kingdom\nand priests to serve our God,\nand they shall reign on the earth.",
+              "Worthy is the Lamb that was slain,\nto receive power and riches,\nwisdom and strength,\nhonor and glory and praise."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "No eye has seen, no ear has heard, and no human heart has conceived all that God has prepared for those who love him."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Ephesians 3:14-19",
+            "theme": "",
+            "paragraphs": [
+              "I, Paul, kneel before the Father from whom every family in heaven and on earth takes its name; and I pray that he will bestow on you gifts in keeping with the riches of his glory. May he strengthen you inwardly through the working of his Spirit. May Christ dwell in your hearts through faith, and may charity be the root and foundation of your life. Thus you will be able to grasp fully, with all the holy ones, the breadth and length and height and depth of Christ's love, and experience this love which surpasses all knowledge, so that you may attain to the fullness of God himself."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "The God who brought light out of darkness\nhas shone in our hearts.\n—The God who brought light out of darkness\n has shone in our hearts.",
+              "To give the light of knowledge of God’s glory\nthat appears in the face of Christ.\n—He has shone in our hearts.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit\n—The God who brought light out of darkness\n has shone in our hearts."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "I sought wisdom in my prayer; I found it abundantly within myself, and advanced greatly in it."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Christ our Redeemer inspired our Father Saint John of the Cross to follow him, and raised him to the heights of contemplation. Let us praise our Lord, and say:",
+            "responseCue": "Glory to you forever!",
+            "petitions": [
+              {
+                "lead": "Christ our God, you taught your servant John the science of the Cross;",
+                "reply": "—kindle the fire of your love in those to whom you have entrusted the teaching and government of your Church."
+              },
+              {
+                "lead": "Christ, unfailing light, you reveal yourself in the night of faith to the poor in spirit;",
+                "reply": "—let your face shine on all those who seek you in poverty amid the darkness of this world."
+              },
+              {
+                "lead": "Christ, our only teacher, you disclose your highest secrets to those who love and seek you;",
+                "reply": "—grant the consummation of your love to those you have called to serve you in Carmel."
+              },
+              {
+                "lead": "Christ, triumphant in heaven in the midst of all your saints,",
+                "reply": "—grant everlasting rest and peace in your glory to all our departed brothers and sisters."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord,",
+              "you endowed our Father Saint John of the Cross",
+              "with a spirit of self-denial and a love of the cross.",
+              "By following his example",
+              "may we come to the eternal vision of your glory.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invitatory",
+        "title": "Invitatory",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Come, let us worship Christ Jesus, sole Word of the Father."
+          },
+          {
+            "type": "rubric",
+            "text": "Invitatory psalm, as in the Ordinary, v.1, p. 648."
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "O John, rejoice this hallowed day\nThe triumph of the Cross to hail,\nWhereon with Christ ‘twas thine to stay,\nTransfixed with pang of spear and nail!",
+              "Nor insults, scorn, nor cruel scourge,\nBondage, nor hunger can restrain\nThe love thy panting soul doth urge\nTo taste the bitter draught of pain.",
+              "Thine only joy, thy sole reward,\nThe boon for which thy spirit sighed,\nTo mirror here thy suffering Lord,\nLike Him in anguish crucified.",
+              "While thou dost search the mystic night,\nThrough darkness gleams a radiant star,\nAnd Carmel’s camp is all alight,\nWith flame that leads to heights afar.",
+              "Let them that dwell in bliss above\nPraise Thee, O Christ, with joyful lay,\nLet them that run to Thee in love\nPursue, like John, the thorn-strewn way."
+            ],
+            "meter": "L.M.",
+            "attribution": "Diem Ioammes advehit"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "God chose us to be conformed to the image of his Son."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 16",
+            "stanzas": [
+              "Preserve me, God, I take refuge in you.\nI say to the Lord: “You are my God.\nMy happiness lies in you alone.”",
+              "He has put into my heart a marvelous love\nfor the faithful ones who dwell in his land.\nThose who choose other gods increase their sorrows.\nNever will I offer their offerings of blood.\nNever will I take their name upon my lips.",
+              "O Lord, it is you who are my portion and cup;\nit is you yourself who are my prize.\nThe lot marked out for me is my delight:\nwelcome indeed the heritage that falls to me!",
+              "I will bless the Lord who gives me counsel,\nwho even at night directs my heart.\nI keep the Lord ever in my sight:\nsince he is at my right hand, I shall stand firm.",
+              "And so my heart rejoices, my soul is glad;\neven my body shall rest in safety.\nFor you will not leave my soul among the dead,\nnor let your beloved know decay.",
+              "You will show me the path of life,\nthe fullness of joy in your presence,\nat your right hand happiness forever."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "God chose us to be conformed to the image of his Son."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Among you I claimed to know nothing save Jesus Christ, and him crucified."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 34: I",
+            "stanzas": [
+              "I will bless the Lord at all times,\nhis praise always on my lips;\nin the Lord my soul shall make its boast.\nThe humble shall hear and be glad.",
+              "Glorify the Lord with me.\nTogether let us praise his name.\nI sought the Lord and he answered me;\nfrom all my terrors he set me free.",
+              "Look towards him and be radiant;\nlet your faces not be abashed.\nThis poor man called; the Lord heard him\nand rescued him from all his distress.",
+              "The angel of the Lord is encamped\naround those who revere him, to rescue them.\nTaste and see that the Lord is good.\nHe is happy who seeks refuge in him.",
+              "Revere the Lord, you his saints.\nThey lack nothing, those who revere him.\nStrong lions suffer want and go hungry\nbut those who seek the Lord lack no blessing."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Among you I claimed to know nothing save Jesus Christ, and him crucified."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "For me, to live is Christ, to die is gain."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 34: II",
+            "stanzas": [
+              "Come, children, and hear me\nthat I may teach you the fear of the Lord.\nWho is he who longs for life\nand many days to enjoy his prosperity?",
+              "Then keep your tongue from evil\nand your lips from speaking deceit.\nTurn aside from evil and do good,\nseek and strive after peace.",
+              "The Lord turns his face against the wicked\nto destroy their remembrance from the earth.\nThe Lord turns his eyes to the just\nand his ears to their appeal.",
+              "They call and the Lord hears\nand rescues them in all their distress.\nThe Lord is close to the broken-hearted;\nthose whose spirit is crushed he will save.",
+              "Many are the trials of the just man\nbut from them all the Lord will rescue him.\nHe will keep guard over all his bones,\nnot one of his bones shall be broken.",
+              "Evil brings death to the wicked,\nthose who hate the good are doomed.\nThe Lord ransoms the souls of his servants.\nThose who hide in him shall not be condemned."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "For me, to live is Christ, to die is gain."
+          },
+          {
+            "type": "versicle",
+            "verse": "In you is the source of life.",
+            "response": "—In your light we see light itself."
+          },
+          {
+            "type": "reading",
+            "label": "FIRST READING",
+            "isAlternative": false,
+            "source": "From the letter of the apostle Paul to the Colossians",
+            "citation": "1:11-29",
+            "theme": "God has transferred us to the Kingdom of his beloved Son",
+            "paragraphs": [
+              "By the might of his glory you will be endowed with the strength needed to stand fast, even to endure joyfully whatever may come, giving thanks to the Father for having made you worthy to share the lot of the saints in light. He rescued us from the power of darkness and brought us into the kingdom of his beloved Son. Through him we have redemption, the forgiveness of our sins.",
+              "He is the image of the invisible God, the first born of all creatures. In him, everything in heaven and on earth was created, things visible and invisible, whether thrones or dominations, principalities or powers; all were created through him and for him. He is before all else that is. In him everything continues in being. It is he who is head of the body, the church; he who is the beginning, the first-born of the dead, so that the primacy may be his in everything. It pleased God to make absolute fullness reside in him and, by means of him, to reconcile everything in his person, both on earth and in the heavens, making peace through the blood of his cross.",
+              "You yourselves were once alienated from him; you nourished hostility in your hearts because of your evil deeds. But now, Christ has achieved reconciliation for you in his mortal body by dying, so as to present you to God holy, free of reproach and blameless. But you must hold fast to faith, be firmly grounded and steadfast in it, unshaken in the hope promised you by the gospel you have heard. It is the gospel which has been announced to every creature under heaven, and I, Paul, am its servant.",
+              "Even now I find my joy in the suffering I endure for you. In my own flesh I fill up what is lacking in the sufferings of Christ for the sake of his body, the church. I became a minister of this church through the commission God gave me to preach among you his word in its fullness, that mystery hidden from ages and generations past but now revealed to his holy ones. God has willed to make known to them the glory beyond price which this mystery brings to the Gentiles—the mystery of Christ in you, your hope of glory. This is the Christ we proclaim while we admonish all men and teach them in the full measure of wisdom, hoping to make every man complete in Christ. For this I work and struggle, impelled by that energy of his which is so powerful a force within me."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "This is my beloved Son, in whom I am well pleased;\n—listen to him.",
+              "In many and varied ways God spoke to our ancestors through the prophets, but in these last days he has spoken to us in his Son.\n—Listen to him."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "The second reading and responsory may be taken from The Liturgy of the Hours, v. 1, pp. 1246-47, or the following may be used:"
+          },
+          {
+            "type": "reading",
+            "label": "ALTERNATIVE SECOND READING",
+            "isAlternative": true,
+            "source": "From The Spiritual Canticle by Saint John of the Cross",
+            "citation": "(Red. B, st. 1,4 — ed. Kavanaugh-Rodriguez 1979, pp. 434-45)",
+            "theme": "Traces of the divine beauty in creation",
+            "paragraphs": [
+              "Created things in themselves, as Saint Augustine declares, give testimony to God’s grandeur and excellence. For God created all things with remarkable ease and brevity, and in them he left some trace of who he is, not only in giving all things being from nothing, but even by endowing them with innumerable graces and qualities, making them beautiful in a wonderful order and unfailing dependence on one another. All of this he did through his own wisdom, the Word, his only begotten Son by whom he created them.",
+              "Saint Paul says: The Son of God is the splendor of his glory and the image of his substance. It should be known that only with this figure, his Son, did God look at all things, that is he communicated to them their natural being and many natural graces and gifts, and made them complete and perfect, as is said in Genesis: God looked at all things that he made, and they were very good. To look and behold that they were very good was to make them very good in the Word, his Son.",
+              "Not only by looking at them did he communicate natural being and graces, as we said, but also with this image of his Son alone, he clothed them in beauty by imparting to them supernatural being. This he did when he became man and elevated human nature in the beauty of God and consequently all creatures, since in human nature he was united with them all.",
+              "Accordingly, the Son of God proclaimed: If I be lifted up from the earth, I will elevate all things to me. And in this elevation of all things through the incarnation of his Son and through the glory of his resurrection according to the flesh, the Father did not merely beautify creatures partially, but rather we can say, clothed them wholly in beauty and dignity."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": true,
+            "citation": "Prayer of a Soul Taken with Love",
+            "stanzas": [
+              "O God, you will not deprive me of what you have given me in Christ.\n—In him you have given me all things.",
+              "Mine are the heavens, mine is the earth,\nmine are the peoples, the just and the sinners,\nmine are the angels, and mine is the Mother of God\n—In him you have given me all things."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "HYMN, Te Deum."
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Bearing His Cross, the gentle Lord drew nigh,\nOffering the crown by merit richly won.\nO Love! to quaff Thy cup and with Thee die,\nLow answers John.",
+              "To live despised, in suffering and alone,\nThe one insatiate yearning of his breast;\nTo die devoid of honor, and unknown,\nHis heart’s request.",
+              "Death yielded triumph of the Cross at last,\nWhile dazzling globes of fire from Heav’n descend,\nAnd o’er his deeds the light of glory cast\nTo cheer his end.",
+              "His dying couch, with light irradiate,\nDims with celestial beam earth’s fitful flame,\nPerfumes exhale, breathing of heavenly state\nAnd saintly fame.",
+              "Honor supreme be to the Father given,\nTo Word and Paraclete in praise unite,\nUpon whose Triune flame the hosts of Heaven\nFeed with delight."
+            ],
+            "meter": "10.10.10.4.",
+            "attribution": "Dum crucem gestat Dominus, Ioanni"
+          },
+          {
+            "type": "hymn",
+            "label": "OR:",
+            "isAlternative": true,
+            "stanzas": [
+              "Let us together\nUp the high mountain\nGo where the weather\nKeeps a June glow.\nYou in your beauty,\nI in your beauty,\nEarth in your beauty,\nWhere’er we go.",
+              "Up past the steepest\nCliffs of our striving,\nUp from the deepest\nThickets of pain\nWhere darkness bound you,\nRavaged and slew you,\nTill daybreak found you,\nRisen again.",
+              "Haste then our going\nUp the high mountain,\nPure water flowing\nDown from the height,",
+              "Wind in the spruces,\nLight on the aspens,\nFruit of sweet juices\nAll give delight.",
+              "Deep caverns holding\nSecrets of heaven,\nSummits unfolding\nMyst’ries divine,\nNightingale singing,\nGrove lit with beauty\nEach new day bringing\nTaste of new wine.",
+              "Sweet the ascending\nUp the high mountain,\nSweeter the ending\nLove spread abroad.\nEveryone sharing\nGrace of your image.\nEveryone bearing\nThe beauty of God."
+            ],
+            "meter": "54.54.D",
+            "attribution": "Sr. Miriam of the Holy Spirit, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "Truly you are a hidden God, O God of Israel, our Savior."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from Sunday, Week I, v. 4, p. 652 (CP, p. 707)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "All things are yours, for you are Christ’s, and Christ is God’s."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "Give thanks to the Lord in your hearts, sing him spiritual canticles."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "2 Corinthians 3:17-18",
+            "theme": "",
+            "paragraphs": [
+              "The Lord is the Spirit, and where the Spirit of the Lord is, there is freedom. All of us, gazing on the Lord’s glory with unveiled faces, are being transformed from glory to glory into his very image by the Lord who is the Spirit."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Your light will shine in the darkness\nand the darkness will be as noon.\n—Your light will shine in the darkness\nand the darkness will be as noon.",
+              "The Lord will fill your soul with his splendor,\n—and the darkness will be as noon.",
+              "Glory to the Father and to the Son and to the Holy Spirit\n—Your light will shine in the darkness\nand the darkness will be as noon."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "While you have the light, believe in the light, that you may become children of light."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Or:",
+            "text": "The Lord has come to give light to those who dwell in darkness and the shadow of death, and to guide our feet in the way of peace."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Jesus Christ, the head and bridegroom of his Church makes us joyful today on this feast of John of the Cross, his servant. Let us say to him:",
+            "responseCue": "You, Christ, are the King of Glory.",
+            "petitions": [
+              {
+                "lead": "Only Word of the Father, uttered eternally in the eternal silence, and in the fullness of time received in the Virgin’s womb;",
+                "reply": "—may we hear your words today in the depths of our hearts, and put them into practice."
+              },
+              {
+                "lead": "Wisdom of the Father, you showed your great love for us by emptying yourself in the Incarnation and on the Cross;",
+                "reply": "—may we, who have been redeemed by your blood, always live in close communion with you."
+              },
+              {
+                "lead": "Perfect Image of the Godhead, in whom all the mysteries of eternal love are revealed and poured out,",
+                "reply": "—may we go forward in the strength of your Spirit, toward your inaccessible light."
+              },
+              {
+                "lead": "Supreme Delight of the Father, in whom God looks mercifully on all men;",
+                "reply": "—may we become perfect in compassion as our heavenly Father is perfect."
+              },
+              {
+                "lead": "First-born of all creation, through you the Father in his goodness created and re-created all things,",
+                "reply": "—may our thoughts be turned today from the visible world to your invisible beauty."
+              }
+            ],
+            "closing": "Our Father…"
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord,",
+              "you endowed our Father Saint John of the Cross",
+              "with a spirit of self-denial and a love of the cross.",
+              "By following his example",
+              "may we come to the eternal vision of your glory.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Complementary psalmody, v. 1, p. 1191."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midmorning",
+            "label": "Ant.",
+            "text": "Those who wish to come after me must deny themselves, take up their cross, and follow me."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Ephesians 4:22-24",
+            "theme": "",
+            "paragraphs": [
+              "Acquire a fresh, spiritual way of thinking. You must put on that new man created in God's image, whose justice and holiness are born of truth."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "A pure heart create for me, O God.",
+            "response": "—Put a steadfast spirit within me."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midday",
+            "label": "Ant.",
+            "text": "Whoever would draw near to God must believe; the righteous live by faith."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Romans 5:1-2",
+            "theme": "",
+            "paragraphs": [
+              "Now that we have been justified by faith, we are at peace with God through our Lord Jesus Christ. Through him we have gained access by faith to the grace in which we now stand, and we boast of our hope for the glory of God."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "I live by faith in the Son of God.",
+            "response": "—Who loved me and gave himself for me."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midafternoon",
+            "label": "Ant.",
+            "text": "Your strength will lie in silence and hope."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Romans 8:24-25",
+            "theme": "",
+            "paragraphs": [
+              "In hope we were saved. But hope is not hope if its object is seen; how is it possible for one to hope for what he sees? And hoping for what we cannot see means awaiting it with patient endurance."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "The Lord is good to those who trust in him.",
+            "response": "—To the soul who seeks him."
+          },
+          {
+            "type": "rubric",
+            "text": "Prayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer_2",
+        "title": "Evening Prayer II",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Saint of the eagle eye,\nGazing enrapt on high\nMid dread abysses of Divinity;\nMartyr by heart’s intent,\nVirgin yet penitent,\nProphet and guide in realms of mystery.",
+              "Oft in thy life, 'tis told\nSweet converse thou didst hold\nWith the pure Virgin and her Son divine;\nThence came the wondrous light\nFlooding with glory bright\nThy mystic page, for wisdom there did shine.",
+              "Clearly thou dost reveal\nSecrets the clouds conceal\nFor thou hast seeped thy soul in rays above,\nPondering the mountain height,\nDarkness of faith’s long night\nAnd the reviving flame of mystic love.",
+              "When by God’s holy will\nThou dost His word instill,\nWondrous the marvels by the soul divined,\nLike Him evoking light\nFrom chaos deep as night,\nCheering with healthful beams the darkened mind.",
+              "O John, thy praise intone\nProstrate before the throne!\nThee hath the Father signed with light most true,\nGifts of the Spirit shine\nAnd the meek Lamb divine\nOpeneth the book of life to thy pure view."
+            ],
+            "meter": "6.6.10.D.",
+            "attribution": "O satis felix! Speculator alti"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "God loved us so much that he brought us to life with Christ."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 15",
+            "stanzas": [
+              "Lord, who shall be admitted to your tent\nand dwell on your holy mountain?",
+              "He who walks without fault;\nhe who acts with justice\nand speaks the truth from his heart;\nhe who does not slander with his tongue;",
+              "he who does no wrong to his brother,\nwho casts no slur on his neighbor,\nwho holds the godless in disdain,\nbut honors those who fear the Lord;",
+              "he who keeps his pledge, come what may;\nwho takes no interest on a loan\nand accepts no bribes against the innocent.\nSuch a man will stand firm forever."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "God loved us so much that he brought us to life with Christ."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "We know and believe in the love God has for us."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 112",
+            "stanzas": [
+              "Happy the man who fears the Lord,\nwho takes delight in all his commands.\nHis sons will be powerful on earth;\nthe children of the upright are blessed.",
+              "Riches and wealth are in his house;\nhis justice stands firm forever.\nHe is a light in the darkness for the upright:\nhe is generous, merciful and just.",
+              "The good man takes pity and lends,\nhe conducts his affairs with honor.\nThe just man will never waver:\nhe will be remembered forever.",
+              "He has no fear of evil news;\nwith a firm heart he trusts in the Lord.\nWith a steadfast heart he will not fear,\nhe will see the downfall of his foes.",
+              "Open-handed, he gives to the poor;\nhis justice stands firm forever.\nHis head will be raised in glory.",
+              "The wicked man sees and is angry,\ngrinds his teeth and fades away;\nthe desire of the wicked leads to doom."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "We know and believe in the love God has for us."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The love of God has been poured into our hearts through the Holy Spirit who has been given us."
+          },
+          {
+            "type": "psalm",
+            "title": "Canticle: Ephesians 1:3-10",
+            "stanzas": [
+              "Praised be the God and Father\nof our Lord Jesus Christ,\nWho has bestowed on us in Christ\nevery spiritual blessing in the heavens.",
+              "God chose us in him\nbefore the world began,\nto be holy\nand blameless in his sight.",
+              "He predestined us\nto be his adopted sons through Jesus Christ,\nsuch was his will and pleasure,\nthat all might praise the glorious favor\nhe has bestowed on us in his beloved.",
+              "In him and through his blood we have been redeemed,\nand our sins forgiven,\nso immeasurably generous\nis God’s favor to us.",
+              "God has given us the wisdom\nto understand fully the mystery,\nthe plan he was pleased\nto decree in Christ.",
+              "A plan to be carried out\nin Christ, in the fullness of time,\nto bring all things into one in him,\nin the heavens and on the earth."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The love of God has been poured into our hearts through the Holy Spirit who has been given us."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "1 Corinthians 13:8-10, 12-13, 14:1a",
+            "theme": "",
+            "paragraphs": [
+              "Love never fails. Prophecies will cease, tongues will be silent, knowledge will pass away. Our knowledge is imperfect and our prophesying is imperfect. When the perfect comes, the imperfect will pass away. Now we see indistinctly, as in a mirror; then we shall see face to face. My knowledge is imperfect now; then I shall know even as I am known. There are in the end three things that last: faith, hope and love, and the greatest of these is love. Seek eagerly after love."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Love is as strong as death: It flashes forth like flames of fire.\n—Love is as strong as death: It flashes forth like flames of fire.",
+              "Who can separate us from the love of Christ?\n—It flashes forth like flames of fire.",
+              "Glory to the Father and to the Son and to the Holy Spirit\n—Love is as strong as death: It flashes forth like flames of fire."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Father, I want those you have given me to be with me where I am, so that the love with which you loved me may be in them, and that I may be in them."
+          },
+          {
+            "type": "intercessions",
+            "intro": "God the Father has given us his Spirit through Jesus Christ his beloved Son, so that we may be partakers in the divine nature and witnesses to his love in the Church. Let us praise him and say:",
+            "responseCue": "Through the intercession of Saint John, hear us, O Lord.",
+            "petitions": [
+              {
+                "lead": "Give your Church the living faith that will lead all men and women to seek you;",
+                "reply": "—and bring them to the closest union with you."
+              },
+              {
+                "lead": "Give the hope of heaven to all who are faithful in seeking you;",
+                "reply": "—may they obtain all that they hope for."
+              },
+              {
+                "lead": "Pour out your love upon us;",
+                "reply": "—that where there is no love we may put love and so draw love out."
+              },
+              {
+                "lead": "May all Carmelites be imitators of the Virgin Mary, Mother of our Order;",
+                "reply": "—may we follow every inspiration of the Holy Spirit."
+              },
+              {
+                "lead": "Grant final purification to our departed brothers and sisters,",
+                "reply": "—so that they may come without delay to sing canticles of love with all your saints."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord,",
+              "you endowed our Father Saint John of the Cross",
+              "with a spirit of self-denial and a love of the cross.",
+              "By following his example",
+              "may we come to the eternal vision of your glory.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec_16_mary_of_the_angels",
+    "month": 12,
+    "day": 16,
+    "isAppendix": false,
+    "dateLabel": "December 16",
+    "title": "BLESSED MARY OF THE ANGELS",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born in Turin, Italy, in 1661, she died, after spending her whole life there, in 1717. In 1675 she entered the Discalced Carmelite Convent of St. Christina, and several times filled the offices of Prioress and Novice Mistress. She underwent continual spiritual trials, but was constant in her ardent love of God. She was outstandingly faithful to prayer and particularly devoted to St. Joseph, in whose honor a convent was founded through her good offices at Moncalieri.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From The Way of Perfection by Saint Teresa of Avila",
+            "citation": "(C 40, nos 3,8 ed. Kavanaugh-Rodriguez 1980, pp. 193-95).",
+            "theme": "True love for God cannot be hidden",
+            "paragraphs": [
+              "Those who truly love God love every good, desire every good, favor every good, praise every good. They always join, favor, and defend good people. They have no love for anything but truth, and whatever is worthy of love. Do you think it is possible for a person who really loves God to love vanities? No, indeed, he cannot, nor can he love riches, or worldly things, or delights, or honors, or strife, or envy. All of this is so because he seeks only to please the Beloved. These persons go about dying so that their Beloved might love them, and thus they dedicate their lives to learning how they might please him more. Hide itself? Oh, with regard to the love of God—if it is genuine love—this is impossible. If you don’t think so, look at Saint Paul or the Magdalene. Within three days the one began to realize that he was sick with love; that was Saint Paul. The Magdalene knew from the first day; and how well she knew! Love has this characteristic: it can be greater or lesser in degree. Thus, the love makes itself known according to its intensity. When slight, it shows itself but slightly; when strong, it shows itself strongly. But where there is love of God, whether little or great, it is always recognized.",
+              "And could one conceal a love that is so strong and just that it always increases and sees no reason to stop since its foundation is made from the cement of being repaid by another love? This other love can no longer be doubted, since it was shown so openly and with so many sufferings and trials, and with the shedding of blood, even to the point of death, in order that we might have no doubt about it.",
+              "May it please His Majesty to give us his love before he takes us out of this life, for it will be a great thing at the hour of death to see that we are going to be judged by the One whom we have loved above all things. We shall be able to proceed securely with the judgment concerning our debts. It will not be like going to a foreign country, but like going to our own, because it is the country of one whom we love so much and who loves us."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "The Lord fulfills the desires of those who fear him,\nhe hears their cry and saves them.\n—The Lord watches over all who love him.",
+              "We know that God makes all things work together\nfor the good of those who love him.\n—The Lord watches over all who love him."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "To love God is to be truly wise, and wisdom begins with the fear of the Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord,",
+              "you have told us that you live forever",
+              "in the hearts of the chaste.",
+              "By the prayers of the virgin Blessed Mary of the Angels",
+              "help us to live by your grace",
+              "and to become temples of your Spirit.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me."
+          }
+        ]
+      }
+    ]
+  }
+]

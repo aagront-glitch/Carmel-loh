@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "oct_01_therese_of_the_child_jesus",
+    "month": 10,
+    "day": 1,
+    "isAppendix": false,
+    "dateLabel": "October 1",
+    "title": "SAINT THERESE OF THE CHILD JESUS",
+    "subtitle": "Virgin and Doctor of the Church",
+    "rankCode": "F",
+    "rankLabel": "Feast",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Thérèse Martin was born at Alencon in 1873. At the age of fifteen she entered the Carmel at Lisieux. She practiced heroic humility, evangelical simplicity and trust in God, and taught the novices these virtues by word and example. She offered her life for the salvation of souls and the growth of the Church. She died September 30, 1897.",
+    "commonRef": null,
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "invitatory",
+        "title": "Invitatory",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Lord reveals himself to little ones; come, let us worship him."
+          },
+          {
+            "type": "rubric",
+            "text": "Invitatory psalm, as in the Ordinary, v.4, p. 613."
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Let all who lovingly avow\nThose gifts the Christ Child came to share\nAcclaim Thérèse’s virtues now\nAnd praise her name in song and prayer.",
+              "Her patroness and mother chose\nThe lofty peaks of Carmel’s height\nAnd there Thérèse in fervor goes\nTo follow Christ, her one delight.",
+              "Inspired by Jesus to convey\nAmazing secrets of his grace,\nShe taught the world the simple way\nOf childhood that the Gospels trace.",
+              "More like an angel than a child\nShe gathered virtue’s flowers at will\nBy whose sweet scent was God beguiled,\nWhose tender fragrance charms us still.",
+              "Yet joy itself could not portray\nThe surge of her immense desire\nNor cloister walls have strength to stay\nA love that swept the world like fire.",
+              "All glory, Jesus, be to you\nThis day revealed to little ones,\nTo Father and blest Spirit, too,\nWhile age on age forever runs."
+            ],
+            "meter": "L.M.",
+            "attribution": "Nomen decusque concinant"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "Your mercy will follow me all the days of my life."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 23",
+            "stanzas": [
+              "The Lord is my shepherd,\nthere is nothing I shall want.\nFresh and green are the pastures\nwhere he gives me repose.\nNear restful waters he leads me,\nTo revive my drooping spirit.",
+              "He guides me along the right path;\nhe is true to his name.\nIf I should walk in the valley of darkness\nno evil would I fear.\nYou are there with your crook and your staff;\nwith these you give me comfort.",
+              "You have prepared a banquet for me\nin the sight of my foes.\nMy head you have anointed with oil;\nmy cup is overflowing.",
+              "Surely goodness and kindness shall follow me\nall the days of my life.\nIn the Lord’s own house shall I dwell\nforever and ever."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Your mercy will follow me all the days of my life."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "See what love the Father has shown us, to let us be called children of God; yet that is what we are."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 103",
+            "stanzas": [
+              "My soul, give thanks to the Lord,\nall my being, bless his holy name.\nMy soul, give thanks to the Lord\nand never forget all his blessings.",
+              "It is he who forgives all your guilt\nwho heals every one of your ills,\nwho redeems your life from the grave,\nwho crowns you with love and compassion,\nwho fills your life with good things,\nrenewing your youth like an eagle’s.",
+              "The Lord does deeds of justice,\ngives judgment for all who are oppressed.\nHe made known his ways to Moses\nand his deeds to Israel’s sons.",
+              "The Lord is compassion and love,\nslow to anger and rich in mercy.\nHis wrath will come to an end;\nhe will not be angry forever.",
+              "He does not treat us according to our sins\nnor repay us according to our faults.\nFor as the heavens are high above the earth\nso strong is his love for those who fear him."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "See what love the Father has shown us, to let us be called children of God; yet that is what we are."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The Father himself loves you, because you have loved me and believed in me."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 103 (continued)",
+            "stanzas": [
+              "As far as the east is from the west\nso far does he remove our sins.\nAs a father has compassion on his sons,\nthe Lord has pity on those who fear him;\nfor he knows of what we are made,\nhe remembers that we are dust.",
+              "As for man, his days are like grass;\nhe flowers like the flower of the field;\nthe wind blows and he is gone\nand his place never sees him again.",
+              "But the love of the Lord is everlasting\nupon those who hold him in fear;\nhis justice reaches out to children’s children\nwhen they keep his covenant in truth,\nwhen they keep his will in their mind.",
+              "The Lord has set his sway in heaven\nand his kingdom is ruling over all.\nGive thanks to the Lord, all his angels,\nmighty in power, fulfilling his word,\nwho heed the voice of his word.",
+              "Give thanks to the Lord, all his hosts,\nhis servants who do his will.\nGive thanks to the Lord, all his works,\nin every place where he rules.\nMy soul, give thanks to the Lord!"
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Father himself loves you, because you have loved me and believed in me."
+          },
+          {
+            "type": "versicle",
+            "verse": "Your word is a lamp for my feet",
+            "response": "—And a light on my path."
+          },
+          {
+            "type": "reading",
+            "label": "FIRST READING",
+            "isAlternative": false,
+            "source": "From the first letter of the apostle Paul to the Corinthians",
+            "citation": "12:12, 27-31; 13:1-13",
+            "theme": "You together are Christ’s body, but each of you is a different part of it",
+            "paragraphs": [
+              "The body is one and has many members, but all the members, many though they are, are one body; and so it is with Christ. You, then, are the body of Christ. Every one of you is a member of it. Furthermore, God has set up in the church first apostles, second prophets, third teachers, then miracle workers, healers, assistants, administrators, and those who speak in tongues. Are all apostles? Are all prophets? Are all teachers? Do all work miracles or have the gift of healing? Do all speak in tongues, all have the gift of interpretation of tongues? Set your hearts on the greater gifts.",
+              "Now I will show you the way which surpasses all the others. If I speak with human tongues and angelic as well, but do not have love, I am a noisy gong, a clanging cymbal. If I have the gift of prophecy and, with full knowledge, comprehend all mysteries, if I have faith great enough to move mountains, but have not love, I am nothing. If I give everything I have to feed the poor and hand over my body to be burned, but have not love, I gain nothing.",
+              "Love is patient; love is kind. Love is not jealous; it does not put on airs; it is not snobbish. Love is never rude; it is not self-seeking; it is not prone to anger; neither does it brood over injuries. Love does not rejoice in what is wrong, but rejoices with the truth. There is no limit to love’s forbearance, to its trust, its hope, its power to endure.",
+              "Love never fails. Prophecies will cease, tongues will be silent, knowledge will pass away. Our knowledge is imperfect and our prophesying is imperfect. When the perfect comes, the imperfect will pass away. When I was a child I used to talk like a child, think like a child, reason like a child. When I became a man I put childish ways aside. Now we see indistinctly, as in a mirror; then we shall see face to face. My knowledge is imperfect now; then I shall know even as I am known. There are in the end three things that last: faith, hope, and love, and the greatest of these is love."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "When I am lifted up from the earth,\n—I will draw all people to myself.",
+              "Fragrant is the scent of your perfume;\nlet us follow in your footsteps.\n—I will draw all people to myself."
+            ]
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the autobiography of Saint Thérèse of the Child Jesus",
+            "citation": "(MS B, f. 3r-3v: ed. J. Clarke 1975, pp. 193-94)",
+            "theme": "In the heart of the Church I shall be love",
+            "paragraphs": [
+              "My desires caused me a veritable martyrdom, and I opened the Epistles of Saint Paul to find some kind of answer. Chapters Twelve and Thirteen of the First Epistle to the Corinthians fell under my eyes. I read there, in the first of these chapters, that all cannot be apostles, prophets, doctors, etc., that the Church is composed of different members, and that the eye cannot be the hand at one and the same time. The answer was clear, but it did not fulfill my desires and gave me no peace. Without becoming discouraged, I continued my reading, and this sentence consoled me: Yet strive after the better gifts, and I point out to you a yet more excellent way. And the Apostle explains how all the most perfect gifts are nothing without Love. That Charity is the excellent way that leads most surely to God.",
+              "I finally had rest. Considering the mystical body of the Church, I had not recognized myself in any of the members described by Saint Paul, or rather I desired to see myself in them all. Charity gave me the key to my vocation. I understood that if the Church had a body composed of different members, the most necessary and most noble of all could not be lacking to it, and so I understood that the Church had a heart and that this heart was burning with love. I understood it was love alone that made the Church’s members act; that if love ever became extinct, apostles would not preach the Gospel and martyrs would not shed their blood. I understood that love comprised all vocations, that love was everything, that it embraced all times and places... in a word, that it was eternal!",
+              "Then, in the excess of my delirious joy, I cried out, “O Jesus, my Love... my vocation, at last I have found it... My vocation is Love!”",
+              "Yes, I have found my place in the Church and it is you, O my God, who have given me this place; in the heart of the Church, my Mother, I shall be love. Thus I shall be everything, and thus my dream will be realized."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "Joy and gladness fill my heart;\n—the Lord has been merciful to me.",
+              "He has looked with favor on his lowly servant\nand taken account of my soul’s needs.\n—the Lord has been merciful to me."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "HYMN, Te Deum."
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Her boundless love for Christ her Lord\nImpels Thérèse to greater things.\nThe martyr’s and apostle’s crown\nTo crown of virgins now she brings.",
+              "To be a victim of God’s love\nHer heart aglow with mystic fire,\nShe begs her Spouse by love consume\nHer life, a holocaust entire.",
+              "When death, the herald of true life,\nBrings to its close, her life’s brief race,\nShe calls, “I love you” as she dies\nAnd hastens to meet Christ’s embrace.",
+              "Now savoring all heaven’s joys,\nThe glories by her virtues won,\nMay she that shower of roses send\nWhich once she promised to her own.",
+              "O King of meek and gentle heart\nWho for the little ones prepare\nYour feast, grant us who follow her\nIn childlike trust, to enter there.",
+              "All praise be to the Father now,\nPraise also to his only Son,\nThe Spirit in all virgin souls,\nAs ages endless through time run."
+            ],
+            "meter": "88.88",
+            "attribution": "Immensa Christi caritas"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "My soul clings to you; with your right hand you have raised me up."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from Sunday, Week I, v. 4, p. 652 (CP., p. 707)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "You holy and humble of heart, bless the Lord."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The Lord takes delight in his people, and crowns the humble with salvation."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Romans 8:14-17",
+            "theme": "",
+            "paragraphs": [
+              "All who are led by the Spirit of God are sons of God. You did not receive a spirit of slavery leading you back into fear, but a spirit of adoption through which we cry out, “Abba!” (that is, “Father”). The Spirit himself gives witness with our spirit that we are children of God. But if we are children, we are heirs as well; heirs of God, heirs with Christ, if only we suffer with him so as to be glorified with him."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "See, I will pour out upon her a river of peace.\n—See, I will pour out upon her a river of peace.",
+              "The glory of the nations like an overflowing stream,\n—a river of peace.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—See, I will pour out upon her a river of peace."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Pray to the Lord of the harvest that he send laborers into his harvest."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Our Lord Jesus Christ has given Saint Thérèse to us as a model of the evangelical life. Let us pray to him and say:",
+            "responseCue": "Hear us, O Lord.",
+            "petitions": [
+              {
+                "lead": "Lord, you said, “Whoever is thirsty, let him come to me and drink;”",
+                "reply": "—give us an intense thirst for your love."
+              },
+              {
+                "lead": "Lord, you said, “If you do not become as little children, you cannot enter the kingdom of heaven,”",
+                "reply": "—help us to love you in simplicity of heart."
+              },
+              {
+                "lead": "Lord, you told us, “There is joy in heaven over one sinner who repents;”",
+                "reply": "—help us to have a childlike trust in your mercy."
+              },
+              {
+                "lead": "Lord, you said, “Whoever does the will of my Father will enter the kingdom of heaven,”",
+                "reply": "—give us a spirit of faithful obedience to all your commands."
+              },
+              {
+                "lead": "Lord, you said, “Whatsoever you do to one of the least of my brethren you do to me;”",
+                "reply": "—may we see you today in our brothers and sisters, and love you in them."
+              },
+              {
+                "lead": "Lord, you said, “The harvest is great, but the laborers are few; pray therefore to the Lord of the harvest, that he send laborers into the harvest;”",
+                "reply": "—give to all of us the missionary spirit of Saint Thérèse, who longed for the salvation of souls."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father,",
+              "you have promised your kingdom",
+              "to those who are willing to become like little children.",
+              "Help us to follow the way of Saint Thérèse with confidence",
+              "so that by her prayers",
+              "we may come to know your eternal glory.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms from the current weekday."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midmorning",
+            "label": "Ant.",
+            "text": "The Lord chose you for his own, to praise him and give glory to his name."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "2 Corinthians 12:9b-10",
+            "theme": "",
+            "paragraphs": [
+              "I willingly boast of my weakness instead, that the power of Christ may rest upon me. Therefore I am content with weakness, with mistreatment, with distress, with persecutions and difficulties for the sake of Christ; for when I am powerless, it is then that I am strong."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "The Lord is my strength and my song.",
+            "response": "—In you I trust; I shall not be put to shame."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midday",
+            "label": "Ant.",
+            "text": "The unfolding of your words gives light; it gives understanding to little ones."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "1 John 4:17-19",
+            "theme": "",
+            "paragraphs": [
+              "Our love is brought to perfection in this,\nthat we should have confidence on the day of judgment:\nfor our relation to this world is just like his.\nLove has no room for fear;\nrather, perfect love casts out all fear.\nAnd since fear has to do with punishment,\nlove is not yet perfect in one who is afraid.\nWe, for our part, love\nbecause he first loved us."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "You, Lord, are our Father, our Redeemer.",
+            "response": "—From eternity this is your name."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midafternoon",
+            "label": "Ant.",
+            "text": "The Lord looks kindly on the prayer of the needy, and his word is addressed to the lowly."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "1 John 3:1-2",
+            "theme": "",
+            "paragraphs": [
+              "See what love the Father has bestowed on us\nin letting us be called children of God!\nYet that is what we are.\nThe reason the world does not recognize us\nis that it never recognized the Son.\nDearly beloved,\nwe are God’s children now;\nwhat we shall later be has not yet come to light.\nWe know that when it comes to light\nwe shall be like him,\nfor we shall see him as he is."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "I will run in the way of your commandments.",
+            "response": "—For you have given greatness to my heart."
+          },
+          {
+            "type": "rubric",
+            "text": "Prayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "From clear high mansions of that shining palace\nWhere you enjoy the light of God’s dear presence,\nAnd plead our causes, mindful of your promise\nShow’r down your roses.",
+              "Roses of faith to shed its light supernal,\nRoses of hope when obstacles surround us,\nAnd for our strengthening in daily living\nRoses of pure love.",
+              "Through your own childlike confidence and candor\nSend us the rose of quietly discerning\nLove of a Father, shining in each happening\nBoth sweet and bitter.",
+              "This be our portion, God forever blessed,\nFather eternal, Son and Holy Spirit,\nWhose is the glory which through all creation\nResounds forever."
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Luce divina rutilantis aulae"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "There is no greater love than to lay down one’s life for one’s friends."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 113",
+            "stanzas": [
+              "Praise, O servants of the Lord,\npraise the name of the Lord!\nMay the name of the Lord be blessed\nboth now and forevermore!\nFrom the rising of the sun to its setting\npraised be the name of the Lord!",
+              "High above all nations is the Lord,\nabove the heavens his glory.\nWho is like the Lord, our God,\nwho has risen on high to his throne\nyet stoops from the heights to look down,\nto look down upon heaven and earth?",
+              "From the dust he lifts up the lowly,\nfrom his misery he raises the poor\nto set him in the company of princes,\nyes, with the princes of his people.\nTo the childless wife he gives a home\nand gladdens her heart with children."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "There is no greater love than to lay down one’s life for one’s friends."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "For their sake I consecrate myself, that they also may be consecrated in truth."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 131",
+            "stanzas": [
+              "O Lord, my heart is not proud\nnor haughty my eyes.\nI have not gone after things too great\nnor marvels beyond me.",
+              "Truly I have set my soul\nin silence and peace.\nAs a child has rest in its mother’s arms,\neven so my soul.",
+              "O Israel, hope in the Lord\nboth now and forever."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "For their sake I consecrate myself, that they also may be consecrated in truth."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "God chooses those the world considers weak to confound the strong."
+          },
+          {
+            "type": "psalm",
+            "title": "Canticle: Philippians 2:6-11",
+            "stanzas": [
+              "Though he was in the form of God,\nJesus did not deem equality with God\nsomething to be grasped at.",
+              "Rather, he emptied himself,\nand took the form of a slave,\nbeing born in the likeness of men.",
+              "He was known to be of human estate\nand it was thus that he humbled himself,\nobediently accepting even death,\ndeath on a cross!",
+              "Because of this,\nGod highly exalted him\nand bestowed on him the name\nabove every name,",
+              "So that at Jesus' name\nevery knee must bend,\nin the heavens, on the earth,\nand under the earth,\nand every tongue proclaim\nto the glory of God the Father:\nJESUS CHRIST IS LORD!"
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "God chooses those the world considers weak to confound the strong."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "1 Timothy 2:1, 3-6a",
+            "theme": "",
+            "paragraphs": [
+              "First of all, I urge that petitions, prayers, intercessions, and thanksgiving be offered for all men. Prayer of this kind is good, and God our Savior is pleased with it, for he wants all men to be saved and come to know the truth. And the truth is this:",
+              "“God is one\nOne also is the mediator between God and men,\nthe man Christ Jesus,\nwho gave himself as a ransom for all.”"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "I will tell of your name to my friends:\nin the midst of the assembly I will praise you.\n—I will tell of your name to my friends:\nin the midst of the assembly I will praise you.",
+              "For you have not despised the poor in their distress;\n—in the midst of the assembly I will praise you.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—I will tell of your name to my friends:\nin the midst of the assembly I will praise you."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Father, I have made your name known to those you have given me: make them holy in the truth."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Let us pray to God, our almighty Father, for his Church throughout the world:",
+            "responseCue": "Lord, remember your covenant with us.",
+            "petitions": [
+              {
+                "lead": "May we be inspired by the example of Saint Thérèse of the Child Jesus;",
+                "reply": "—may your Church give itself to you in love."
+              },
+              {
+                "lead": "May all contemplatives be faithful witnesses of your goodness;",
+                "reply": "—so that the world may believe in you."
+              },
+              {
+                "lead": "May we bear one another’s burdens in a spirit of love;",
+                "reply": "—so that your faithful people may see your face in us and imitate your Son."
+              },
+              {
+                "lead": "Fill us with a faithful missionary spirit;",
+                "reply": "—for you desire all the world to know the truth of Christ."
+              },
+              {
+                "lead": "Grant to all the faithful departed the joy of seeing your face;",
+                "reply": "—for Christ wants those you gave him to be with him where he reigns in glory."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father,",
+              "you have promised your kingdom",
+              "to those who are willing to become like little children.",
+              "Help us to follow the way of Saint Thérèse with confidence",
+              "so that by her prayers",
+              "we may come to know your eternal glory.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oct_15_teresa_of_jesus",
+    "month": 10,
+    "day": 15,
+    "isAppendix": false,
+    "dateLabel": "October 15",
+    "title": "SAINT TERESA OF JESUS",
+    "subtitle": "Virgin, Doctor of the Church, and our Mother",
+    "rankCode": "S",
+    "rankLabel": "Solemnity",
+    "transferRule": "The solemnity is observed even when October 15 falls on a Sunday.",
+    "devotionalNotice": null,
+    "biography": "Teresa was born at Avila in Spain in 1515. She entered the Carmelites and made great progress in the way of perfection and was granted mystical revelations. Wishing to share in the spiritual renewal of the Church of her time, she began to live her religious life more ardently and soon attracted many companions, to whom she was like a mother. She also helped in the reform of the friars, and in this had to endure great trials. She wrote books which are renowned for their depth of doctrine and which showed her own spiritual experiences. She died at Alba in 1582.",
+    "commonRef": null,
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "evening_prayer_1",
+        "title": "Evening Prayer I",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "As messenger of the Most high,\nTheresa from her home would fly,\nGood tidings of the Heavenly King\nTo heathen lands afar to bring,\nOr yield for Christ her gentle life,\nIn ruddy streams of martyr strife.",
+              "But death with sweeter aspect came,\nAwaiting her with rapturous claim.\nEcstatic pangs delight her soul,\nAnd, conquered by their strong control,\nShe falleth, wounded from above\nBy piercing lance of heavenly love.",
+              "Oh, flaming victim! may thy dart\nEnkindle every frozen heart,\nThat upward mounting, one with thine,\nThey rise, consumed with fire divine.\nAnd may thy pleading safely keep\nThy nations from the burning deep.",
+              "All praise unto the Father be,\nAnd to the Son eternally,\nWith joyful harmony repeat\nAll praise unto the Paraclete,\nThe Blessed Trinity adore\nWith reverent homage evermore."
+            ],
+            "meter": "88.88.88.",
+            "attribution": "Regis superni nuntia"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "The unfolding of your words gives light; it gives understanding to little ones."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 113",
+            "stanzas": [
+              "Praise, O servants of the Lord,\npraise the name of the Lord!\nMay the name of the Lord be blessed\nboth now and forevermore!\nFrom the rising of the sun to its setting\npraised be the name of the Lord!",
+              "High above all nations is the Lord,\nabove the heavens his glory.\nWho is like the Lord, our God,\nwho has risen on high to his throne\nyet stoops from the heights to look down,\nto look down upon heaven and earth?",
+              "From the dust he lifts up the lowly,\nfrom his misery he raises the poor\nto set him in the company of princes,\nyes, with the princes of his people.\nTo the childless wife he gives a home\nand gladdens her heart with children."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The unfolding of your words gives light; it gives understanding to little ones."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Nations will proclaim her wisdom, and the Church will sing her praise."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 146",
+            "stanzas": [
+              "My soul, give praise to the Lord;\nI will praise the Lord all my days,\nmake music to my God while I live.",
+              "Put no trust in princes,\nin mortal men in whom there is no help.\nTake their breath, they return to clay\nand their plans that day come to nothing.",
+              "He is happy who is helped by Jacob’s God,\nwhose hope is in the Lord his God,\nwho alone made heaven and earth,\nthe seas and all they contain.",
+              "It is he who keeps faith forever,\nwho is just to those who are oppressed.\nIt is he who gives bread to the hungry,\nthe Lord, who sets prisoners free,",
+              "the Lord who gives sight to the blind,\nwho raises up those who are bowed down,\nthe Lord, who protects the stranger\nand upholds the widow and orphan.",
+              "It is the Lord who loves the just\nbut thwarts the path of the wicked.\nThe Lord will reign forever,\nZion’s God, from age to age."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Nations will proclaim her wisdom, and the Church will sing her praise."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The Lord gave her wisdom and understanding beyond measure, and a heart as vast as the sand on the seashore."
+          },
+          {
+            "type": "psalm",
+            "title": "Canticle: Ephesians 1:3-10",
+            "stanzas": [
+              "Praised be the God and Father\nof our Lord Jesus Christ,\nWho has bestowed on us in Christ\nevery spiritual blessing in the heavens.",
+              "God chose us in him\nbefore the world began,\nto be holy\nand blameless in his sight.",
+              "He predestined us\nto be his adopted sons through Jesus Christ,\nsuch was his will and pleasure,\nthat all might praise the glorious favor\nhe has bestowed on us in his beloved.",
+              "In him and through his blood we have been redeemed,\nand our sins forgiven,\nso immeasurably generous\nis God’s favor to us.",
+              "God has given us the wisdom\nto understand fully the mystery,\nthe plan he was pleased\nto decree in Christ.",
+              "A plan to be carried out\nin Christ, in the fullness of time,\nto bring all things into one in him,\nin the heavens and on the earth."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Lord gave her wisdom and understanding beyond measure, and a heart as vast as the sand on the seashore."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "1 Corinthians 2:6-9",
+            "theme": "",
+            "paragraphs": [
+              "There is, to be sure, a certain wisdom which we express among the spiritually mature. It is not a wisdom of this age, however, nor of the rulers of this age, who are men headed for destruction. No, what we utter is God’s wisdom: a mysterious, a hidden wisdom. God planned it before all ages for our glory. None of the rulers of this age knew the mystery; if they had known it, they would never have crucified the Lord of glory. Of this wisdom it is written:",
+              "“Eye has not seen, ear has not heard,\nnor has it so much as dawned on man\nwhat God has prepared for those who love him.”"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "In the midst of the Church she spoke with eloquence.\n—In the midst of the Church she spoke with eloquence.",
+              "The Lord filled her with the spirit of wisdom and understanding.\n—She spoke with eloquence.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—In the midst of the Church she spoke with eloquence."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Holy Mother Teresa, light of the Church, teach us the way of perfection, and lead us to the eternal mansions where Christ has his home."
+          },
+          {
+            "type": "intercessions",
+            "intro": "With our Mother Saint Teresa let us call upon our loving Father, in the name of Christ our friend and companion. Let us pray:",
+            "responseCue": "Lord, may your kingdom come.",
+            "petitions": [
+              {
+                "lead": "You made your Son a source of life, so that whoever believes in him might have life for all eternity;",
+                "reply": "—may we listen to the voice of Christ, our true life, and so have life in him."
+              },
+              {
+                "lead": "You gave us your only-begotten Son as our teacher of holiness and our Way to you;",
+                "reply": "—may we, your children, loyally follow Christ, the Way of perfection, and pray to you without ceasing."
+              },
+              {
+                "lead": "You promised through Christ that with him you will come to dwell in those who surrender to your love;",
+                "reply": "—may we let your Spirit of love take possession of our hearts for Christ, and so be admitted to the inmost mansions of your dwelling-place."
+              },
+              {
+                "lead": "You made Christ head and cornerstone of the Church, the foundation on which we might build;",
+                "reply": "—may we love and serve the Church for his sake, rooted and founded in his love and faith."
+              },
+              {
+                "lead": "You raised Christ to your right hand in glory, to prepare a place for us in your presence;",
+                "reply": "—may all the dead who seek your face be with Christ, and contemplate the glory you have given him."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Father,",
+              "by your Spirit you raised up",
+              "our Mother Saint Teresa of Jesus",
+              "to show your Church the way to perfection.",
+              "May her inspired teaching",
+              "awaken in us a longing for true holiness.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invitatory",
+        "title": "Invitatory",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Come, let us worship the Lord, source of all wisdom."
+          },
+          {
+            "type": "rubric",
+            "text": "Invitatory psalm, as in the Ordinary, v.4, p. 613."
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Noonday blaze of virtues rare;\nHighest gifts of grace and prayer;\nYou have lived, in deep repose,\nAll that faith on us bestows.",
+              "Wedded to the Father’s Word,\nWord of light, in silence heard\nLeaning on the Savior’s breast,\nGuided by the Spirit blest.",
+              "Blest the mind refined by fire\nTo receive divine desire,\nWisdom’s secrets in your heart,\nOpened by the heavenly dart.",
+              "Christ drew you to his embrace\nBy the fragrance of his grace;\nIn your teaching we confide,\nTrusting you, our heav’n-sent guide.",
+              "Truth eternal, One and Three,\nMay Teresa constantly\nLead us up the mountain’s ways\nTo the realms of joy and praise."
+            ],
+            "meter": "77.77.",
+            "attribution": "Sr. Margarita of Jesus, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "My soul is thirsting for God, the God of my life: when shall I see God face to face?"
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 42",
+            "stanzas": [
+              "Like the deer that yearns\nfor running streams,\nso my soul is yearning\nfor you, my God.",
+              "My soul is thirsting for God,\nthe God of my life;\nwhen can I enter and see\nthe face of God?",
+              "My tears have become my bread,\nby night, by day,\nas I hear it said all the day long:\n“Where is your God?”",
+              "These things will I remember\nas I pour out my soul:\nhow I would lead the rejoicing crowd\ninto the house of God,\namid cries of gladness and thanksgiving,\nthe throng wild with joy.",
+              "Why are you cast down, my soul,\nwhy groan within me?\nHope in God; I will praise him still,\nmy savior and my God.",
+              "My soul is cast down within me\nas I think of you,\nfrom the country of Jordan and Mount Hermon,\nfrom the Hill of Mizar.",
+              "Deep is calling on deep,\nin the roar of waters:\nyour torrents and all your waves\nswept over me.",
+              "By day the Lord will send\nhis loving kindness;\nby night I will sing to him,\npraise the God of my life.",
+              "I will say to God, my rock:\n“Why have you forgotten me?\nWhy do I go mourning\noppressed by the foe?”",
+              "With cries that pierce me to the heart,\nmy enemies revile me,\nsaying to me all the day long:\n“Where is your God?”",
+              "Why are you cast down, my soul,\nwhy groan within me?\nHope in God; I will praise him still,\nmy savior and my God."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "My soul is thirsting for God, the God of my life: when shall I see God face to face?"
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Your splendor, Lord, is unending, who can tell your mercy and greatness?"
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 145",
+            "stanzas": [
+              "I will give you glory, O God my King,\nI will bless your name forever.",
+              "I will bless you day after day\nand praise your name forever.\nThe Lord is great, highly to be praised,\nhis greatness cannot be measured.",
+              "Age to age shall proclaim your works,\nshall declare your mighty deeds,\nshall speak of your splendor and glory,\ntell the tale of your wonderful works.",
+              "They will speak of your terrible deeds,\nrecount your greatness and might.\nThey will recall your abundant goodness;\nage to age shall ring out your justice.",
+              "The Lord is kind and full of compassion,\nslow to anger, abounding in love.\nHow good is the Lord to all,\ncompassionate to all his creatures",
+              "All your creatures shall thank you, O Lord,\nand your friends shall repeat their blessing.\nThey shall speak of the glory of your reign\nand declare your might, O God,",
+              "to make known to men your mighty deeds\nand the glorious splendor of your reign.\nYours is an everlasting kingdom;\nyour rule lasts from age to age."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Your splendor, Lord, is unending, who can tell your mercy and greatness?"
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "The Lord is faithful to all who call on him in truth; his kingdom will never end."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 145 (continued)",
+            "stanzas": [
+              "The Lord is faithful in all his words\nand loving in all his deeds.\nThe Lord supports all who fall\nand raises all who are bowed down.",
+              "The eyes of all creatures look to you\nand you give them their food in due time.\nYou open wide your hand,\ngrant the desires of all who live.",
+              "The Lord is just in all his ways\nand loving in all his deeds.\nHe is close to all who call him,\nwho call on him from their hearts.",
+              "He grants the desires of those who fear him,\nhe hears their cry and he saves them.\nThe Lord protects all who love him;\nbut the wicked he will utterly destroy.",
+              "Let me speak the praise of the Lord,\nlet all mankind bless his holy name\nforever, for ages unending."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Lord is faithful to all who call on him in truth; his kingdom will never end."
+          },
+          {
+            "type": "versicle",
+            "verse": "You, O Lord, are close.",
+            "response": "—And all your commands are truth."
+          },
+          {
+            "type": "reading",
+            "label": "FIRST READING",
+            "isAlternative": false,
+            "source": "From the letter of the apostle Paul to the Philippians",
+            "citation": "3:8-2",
+            "theme": "The knowledge of Christ Jesus is supreme",
+            "paragraphs": [
+              "I have come to rate all as loss in the light of the surpassing knowledge of my Lord Jesus Christ. For his sake I have forfeited everything; I have accounted all else rubbish so that Christ may be my wealth and I may be in him, not having any justice of my own based on observance of the law. The justice I possess is that which comes through faith in Christ. It has its origin in God and is based on faith. I wish to know Christ and the power flowing from his resurrection; likewise to know how to share in his sufferings by being formed into the pattern of his death. Thus do I hope that I may arrive at resurrection from the dead.",
+              "It is not that I have reached it yet, or have already finished my course; but I am racing to grasp the prize if possible, since I have been grasped by Christ [Jesus]. Brothers, I do not think of myself as having reached the finish line. I give no thought to what lies behind but push on to what is ahead. My entire attention is on the finish line as I run toward the prize to which God calls me—life on high in Christ Jesus. All of us who are spiritually mature must have this attitude. If you see it another way, God will clarify the difficulty for you. It is important that we continue on our course, no matter what stage we have reached.",
+              "Be imitators of me, my brothers. Take as your guide those who follow the example that we set. Unfortunately, many go about in a way which shows them to be enemies of the cross of Christ. I have often said this to you before; this time I say it with tears. Such as these will end in disaster! Their god is their belly and their glory is in their shame. I am talking about those who are set upon the things of this world. As you well know, we have our citizenship in heaven; it is from there that we eagerly await the coming of our Savior, the Lord Jesus Christ. He will give a new form to this lowly body of ours and remake it according to the pattern of his glorified body, by his power to subject everything to himself."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Colossians 3:3-4; Romans 8:38-39",
+            "stanzas": [
+              "Your life is hidden now with Christ in God.\n—When Christ your life appears,\n you too will appear with him in glory.",
+              "Neither death nor life, nor anything in all creation,\ncan come between us and Christ’s love for us.\n—When Christ your life appears,\n you too will appear with him in glory."
+            ]
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the autobiography of Saint Teresa of Jesus",
+            "citation": "(Ch 22:6-7, 14: ed. Kavanaugh Rodriguez 1976, pp. 146-50)",
+            "theme": "We should always be mindful of Christ’s love",
+            "paragraphs": [
+              "Whoever lives in the presence of so good a friend and excellent a leader, who went ahead of us to be the first to suffer, can endure all things. The Lord helps us, strengthens us, and never fails; he is a true friend. And I see clearly, and I saw afterward, that God desires that if we are going to please him and receive his great favors, we must do so through the most sacred humanity of Christ, in whom he takes his delight. Many, many times have I perceived this through experience. The Lord has told it to me. I have definitely seen that we must enter by this gate if we desire His Sovereign Majesty to show us great secrets.",
+              "Thus your Reverence and Lordship should desire no other path, even if you are at the summit of contemplation; on this road you walk safely. This Lord of ours is the one through whom all blessings come to us. He will teach us these things. In beholding his life we find that he is the best example. What more do we desire than to have such a good friend at our side, who will not abandon us in our labors and tribulations, as friends in the world do? Blessed is he who truly loves him and always keeps him at his side! Let us consider the glorious Saint Paul: it doesn’t seem that any other name fell from his lips than that of Jesus, as coming from one who kept the Lord close to his heart. Once I had come to understand this truth, I carefully considered the lives of some of the saints, the great contemplatives, and found that they hadn’t taken any other path: Saint Francis demonstrates this through the stigmata; Saint Anthony of Padua, with the Infant; Saint Bernard found his delight in the Humanity; Saint Catherine of Siena—and many others about whom your Reverence knows more than I.",
+              "We must walk along this path in freedom, placing ourselves in the hands of God. If His Majesty should desire to raise us to the position of one who is an intimate and shares his secrets, we ought to accept gladly. As often as we think of Christ we should recall the love with which he bestowed on us so many favors, and what great love God showed in giving us a pledge like this of his love; for love begets love. Even if we are at the very beginning and are very wretched, let us strive to keep this divine love always before our eyes and to waken ourselves to love. If at some time the Lord should favor us by impressing this love on our hearts, all will become easy for us, and we shall carry out our tasks quickly and without much effort."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Phil 1:21; 2 Cor 12:9",
+            "stanzas": [
+              "For me, to live is Christ,\n—to die is gain.",
+              "Gladly will I glory in my weakness,\nso that the Christ's strength may come to dwell in me.\n—To die is gain."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "HYMN, Te Deum."
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "The day is dawning with delight,\nWhen, spotless as the dove,\nTheresa winged her spirit flight\nAfar, to realms of love and light,\nIn heavenly courts above.",
+              "Her ear hath caught the mystic sound,\nOh, come, my sister, spouse!\nFrom Carmel’s summit come, be crowned,\nBride of the Lamb, in bliss profound,\nCome plight thy nuptial vows!",
+              "O Jesus! Spouse of Virgin choice,\nThy holy name we praise!\nWhile heavenly choirs, too, rejoice,\nTheir bridal canticle to voice,\nAnd hymn their endless lays."
+            ],
+            "meter": "86.88.6.",
+            "attribution": "Felix dies, qua candidae"
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "For you my soul is thirsting, Lord; my body pines for you."
+          },
+          {
+            "type": "rubric",
+            "text": "Psalms and canticle from Sunday, Week I, v. 4, p. 652 (CP., p. 707)."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "All your creatures praise you, Lord; your saints shall bless your name."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "I have sung the praises of your mercies, Lord, in the assembly of the faithful."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "2 Corinthians 4:5-7",
+            "theme": "",
+            "paragraphs": [
+              "It is not ourselves we preach but Christ Jesus as Lord, and ourselves as your servants for Jesus’ sake. For God, who said, “Let light shine out of darkness,” has shone in our hearts, that we in turn might make known the glory of God shining on the face of Christ. This treasure we possess in earthen vessels, to make it clear that its surpassing power comes from God and not from us."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "My heart is ever pleading, show me your face.\n—My heart is ever pleading, show me your face.",
+              "I long to gaze upon you, Lord.\n—Show me your face.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—My heart is ever pleading, show me your face."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "All who love me will be loved by my Father, and I will love them and reveal myself to them."
+          },
+          {
+            "type": "intercessions",
+            "intro": "The Lord of glory, Crown of all the Saints, gives us the joy of honoring our Mother, Saint Teresa. Let us praise him, saying:",
+            "responseCue": "Glory to you, Lord!",
+            "petitions": [
+              {
+                "lead": "Source of life and holiness, in your saints you show us the infinite marvels of your grace;",
+                "reply": "—in company with Saint Teresa may we sing of your mercies forever."
+              },
+              {
+                "lead": "You want your love to blaze like fire throughout the world;",
+                "reply": "—with Saint Teresa, make us zealous in spreading your charity."
+              },
+              {
+                "lead": "You make friends of your saints, and reveal to them the mysteries of your heart;",
+                "reply": "—bind us to yourself in friendship so close that we may taste the secrets of your love, proclaim your wonders, and draw others to you."
+              },
+              {
+                "lead": "You pronounced blessed the pure of heart, and promised that they should see you;",
+                "reply": "—purify our sight, so that we may see you in everyone and be faithful to you in all things."
+              },
+              {
+                "lead": "You resist the proud and give wisdom to little ones;",
+                "reply": "—make us humble of heart, so that we may receive your wisdom for the sake of the whole Church."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Father,",
+              "by your Spirit you raised up",
+              "our Mother Saint Teresa of Jesus",
+              "to show your Church the way to perfection.",
+              "May her inspired teaching",
+              "awaken in us a longing for true holiness.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Complementary psalmody, v. 4, p. 1255. In place of psalm 122, psalm 129 may be said, and in place of psalm 127, psalm 131 may be said. If this feast falls on Sunday, then psalms from Sunday, Week I are said: v. 4, p. 652."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midmorning",
+            "label": "Ant.",
+            "text": "When you pray go into your room, shut the door, and pray to your Father who is hidden."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Revelation 3:20",
+            "theme": "",
+            "paragraphs": [
+              "Here I stand, knocking at the door. If anyone hears me calling and opens the door, I will enter his house and have supper with him, and he with me."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "I will pray to the God of my life.",
+            "response": "—I will say to him: You are my support."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midday",
+            "label": "Ant.",
+            "text": "Rejoice in the Lord always; again I say: Rejoice! The Lord is near."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "1 Thessalonians 5:16-18",
+            "theme": "",
+            "paragraphs": [
+              "Rejoice always, never cease praying, render constant thanks; such is God’s will for you in Christ Jesus."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "You will show me the path of life.",
+            "response": "—The fullness of joy in your presence."
+          },
+          {
+            "type": "antiphon",
+            "section": "Midafternoon",
+            "label": "Ant.",
+            "text": "Let us live in truth and love, and let all things aid our growth into Christ."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "3 John 3-4",
+            "theme": "",
+            "paragraphs": [
+              "It has given me great joy to have the brothers bear witness to how truly you walk in the path of truth. Nothing delights me more than to hear that my children are walking in this path."
+            ]
+          },
+          {
+            "type": "versicle",
+            "verse": "Serve the Lord in truth.",
+            "response": "—All who follow the truth come to the light."
+          },
+          {
+            "type": "rubric",
+            "text": "Prayer, as in Morning Prayer."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer_2",
+        "title": "Evening Prayer II",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Glory of Carmel, Mother Saint Teresa\nCalled to refashion Mary’s holy Order,\nYearning to suffer, even die for Jesus\nFrom early childhood.",
+              "Carmel’s enclosure was the chosen desert\nWhere purest blossoms should be gathered for him—\nChrist gave his right hand, sealing your espousals\nWith him forever.",
+              "God was your Teacher, to your mind imparting\nLearning surpassing human intuition;\nBread full of sweetness, secret strength and virtue\nYou give the faithful.",
+              "Praise to the Godhead through the world resounding,\nMajesty, honor, joy and jubilation,\nChrist our Redeemer, through Teresa’s pleading\nGrant us salvation!"
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Text: Sr. Margarita, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "PSALMODY",
+            "label": "Ant. 1",
+            "text": "The Lord showed me the holy city: it was resplendent with the glory of God, and shone like a precious jewel."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 122",
+            "stanzas": [
+              "I rejoiced when I heard them say:\n“Let us go to God’s house.”\nAnd now our feet are standing\nwithin your gates, O Jerusalem.",
+              "Jerusalem is built as a city\nstrongly compact.\nIt is there that the tribes go up,\nthe tribes of the Lord.",
+              "For Israel’s law it is,\nthere to praise the Lord’s name.\nThere were set the thrones of judgment\nof the house of David.",
+              "For the peace of Jerusalem pray;\n“Peace be to your homes!\nMay peace reign in your walls,\nin your palaces, peace!”",
+              "For love of my brethren and friends\nI say: “Peace upon you!”\nFor love of the house of the Lord\nI will ask for your good."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "The Lord showed me the holy city: it was resplendent with the glory of God, and shone like a precious jewel."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 2",
+            "text": "Behold, the dwelling of God is with men, and he will make his home among them."
+          },
+          {
+            "type": "psalm",
+            "title": "Psalm 127",
+            "stanzas": [
+              "If the Lord does not build the house,\nin vain do its builders labor;\nif the Lord does not watch over the city,\nin vain does the watchman keep vigil.",
+              "In vain is your earlier rising,\nyour going later to rest,\nyou who toil for the bread you eat:\nwhen he pours gifts on his beloved while they slumber.",
+              "Truly sons are a gift from the Lord,\na blessing, the fruit of the womb.\nIndeed the sons of youth\nare like arrows in the hand of a warrior.",
+              "O the happiness of the man\nwho has filled his quiver with these arrows!\nHe will have no cause for shame\nwhen he disputes with his foes in the gateways."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "Behold, the dwelling of God is with men, and he will make his home among them."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant. 3",
+            "text": "I will make up in my body whatever is lacking in the sufferings of Christ, for the sake of his body the Church."
+          },
+          {
+            "type": "psalm",
+            "title": "Canticle: Colossians 1:12-20",
+            "stanzas": [
+              "Let us give thanks to the Father\nfor having made you worthy\nto share the lot of the saints\nin light.",
+              "He rescued us\nfrom the power of darkness\nand brought us\ninto the kingdom of his beloved Son.\nThrough him we have redemption,\nthe forgiveness of our sins.",
+              "He is the image of the invisible God,\nthe first-born of all creatures.\nIn him everything in heaven and on earth was created,\nthings visible and invisible.",
+              "All were created through him;\nall were created for him.\nHe is before all else that is.\nIn him everything continues in being.",
+              "It is he who is head of the body, the church!\nhe who is the beginning,\nthe first-born of the dead,\nso that primacy may be his in everything.",
+              "It pleased God to make absolute fullness reside in him\nand, by means of him,\nto reconcile everything in his person,\nboth on earth and in the heavens,\nmaking peace through the blood of his cross."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Ant.",
+            "text": "I will make up in my body whatever is lacking in the sufferings of Christ, for the sake of his body the Church."
+          },
+          {
+            "type": "reading",
+            "label": "READING",
+            "isAlternative": false,
+            "source": "",
+            "citation": "Jude 20-21",
+            "theme": "",
+            "paragraphs": [
+              "Beloved, grow strong in your holy faith through prayer in the Holy Spirit. Persevere in God’s love, and welcome the mercy of our Lord Jesus Christ which leads to life eternal."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "You are the temple of the living God.\n—You are the temple of the living God.",
+              "And the Spirit of God dwells in you,\n—the temple of the living God.",
+              "Glory to the Father, and to the Son, and to the Holy Spirit.\n—You are the temple of the living God."
+            ]
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Do not let your hearts be troubled. In my Father’s house, there are many mansions, and I am going to prepare a place for you."
+          },
+          {
+            "type": "antiphon",
+            "section": "",
+            "label": "Or:",
+            "text": "Holy Mother Teresa, look down from heaven and see; visit this vineyard of yours, and perfect what your right hand has planted."
+          },
+          {
+            "type": "intercessions",
+            "intro": "Christ loved his Church and gave his life for her that she might be holy: let us pray to Christ that his Church may be holy and spotless in all her members:",
+            "responseCue": "Lord Jesus, be with your Church.",
+            "petitions": [
+              {
+                "lead": "You are the Head of the Church and the source of all her grace;",
+                "reply": "—keep us all close to you in faith and love, as living members of your Body."
+              },
+              {
+                "lead": "You founded the Church on Peter and the apostles, and through them you teach us the truth and lead us in green pastures;",
+                "reply": "—enlighten and guide those you have placed over your Church, and confirm our faith so that in them we may hear your voice leading us to life."
+              },
+              {
+                "lead": "You choose some to announce the Good News by teaching, baptizing, calling to repentance, and offering in your memory the Eucharistic Sacrifice;",
+                "reply": "—as the harvest is great, and the laborers few, send laborers into your harvest."
+              },
+              {
+                "lead": "You choose some of your friends to follow you more closely in your poverty, your chastity and your obedience, for the building up of the Church;",
+                "reply": "—with Mary as their Mother and teacher, may all religious cling to you and show forth your life within them as they serve the Church."
+              },
+              {
+                "lead": "You made your people one body and one spirit in the unity of faith and baptism;",
+                "reply": "—may all whom you have redeemed preserve the unity of the Spirit through the bonds of peace."
+              },
+              {
+                "lead": "You died for our redemption and rose so that we could have life;",
+                "reply": "—may all who have died in your love and await the revelation of your glory rejoice at the eternal banquet in the company of your saints."
+              }
+            ],
+            "closing": "Our Father..."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Father,",
+              "by your Spirit you raised up",
+              "our Mother Saint Teresa of Jesus",
+              "to show your Church the way to perfection.",
+              "May her inspired teaching",
+              "awaken in us a longing for true holiness.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

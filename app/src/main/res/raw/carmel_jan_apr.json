@@ -1,0 +1,859 @@
+[
+  {
+    "id": "jan_03_kuriakos_elias_chavara",
+    "month": 1,
+    "day": 3,
+    "isAppendix": false,
+    "dateLabel": "January 3",
+    "title": "BLESSED KURIAKOS ELIAS CHAVARA",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Blessed Kuriakos Elias Chavara, co-founder and first prior general of the congregation of the Carmelites of Mary Immaculate, was born at Kainakary in Kerala, India, February 10, 1805. He entered the seminary in 1818, and was ordained priest in 1829. He made his religious profession in 1855, in the congregation he founded. In 1861 he was named vicar general for the Syro-Malabar church; in this capacity he defended ecclesial unity threatened by schism when Mar Tomas Rochos was sent from Mesopotamia to consecrate Nestorian bishops. Throughout his life he worked for the renovation of the church in Malabar. He was also co-founder in 1866 of the congregation of the Sisters of the Mother of Carmel. Above all, he was a man of prayer, zealous for the Eucharistic Lord and devoted to the Immaculate Virgin Mary. He died at Koonammavu in 1871. His body was transferred to Mannanam in 1889.",
+    "commonRef": "From the common of pastors or of holy men (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From a note written on the day of his death, by his spiritual director, Fr. Leopold Beccaro.",
+            "citation": "",
+            "theme": "Day and night he fought to arrest the spread of schism.",
+            "paragraphs": [
+              "Today, Tuesday, January, 3, 1871, at 7:15 in the morning, Fr. Cyriac (Kuriakos) Elias of the Holy Family, the first Prior, died after a life of great innocence... He could declare before his death he had never lost his baptismal innocence. He was exercising himself in the practice of virtues, especially in simplicity of heart, living faith, tender obedience, and devotion to the Most Blessed Sacrament, to the Blessed Virgin Mary and to St. Joseph. He has undergone immense hardships for the good of the Christians of Malabar, especially during the time of the schism of Rochos, when he, having been appointed vicar general of the Syrians, showed his extraordinary devotion to the Holy See. He fought day and night to arrest the spread of schism from which he would save no less than forty parishes. On this account the Holy Father Pope Pius IX sent him a letter expressing his great satisfaction. He was the founder and the first Prior of the Carmelites of Malabar. He founded also the convent of nuns after undergoing many hardships. On account of his endearing virtues, learning and profound knowledge of the Syriac language he enjoyed great influence on the Syrians of Malabar. He was always greatly loved by the Vicars Apostolic of Malabar, and even more by the people of Malabar, the gentiles and Nestorians not excluded. He endured his last illness for two years in a spirit of great resignation, nay with joy. He was detached from all disorderly affections for earthly things, which was all the more true in the last days of his life. Having received the last sacraments with extraordinary piety and devotion, in a heavenly joy, and amidst the tears of all who knew him, especially my own, who knew him even as myself, he breathed his last at the age of sixty-five and was buried in the church of St. Philomena at Koonammavu. O holy and beautiful soul, pray for me."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "You adorned my soul with all graces\n—so that the angels too may find joy in that.",
+              "You took care, besides, that my name\nmight be inscribed in the book of life\n—so that the angels too may find joy in that."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "You raised up Blessed Kuriakos Elias your priest",
+              "to strengthen the unity of the Church.",
+              "Grant that through his intercession",
+              "we may be enlightened by the Holy Spirit",
+              "to read the signs of the times with wisdom",
+              "and spread the news of the Gospel",
+              "by both word and example.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jan_08_peter_thomas",
+    "month": 1,
+    "day": 8,
+    "isAppendix": false,
+    "dateLabel": "January 8",
+    "title": "SAINT PETER THOMAS",
+    "subtitle": "Bishop",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born about 1305 in southern Perigord, in France, Peter Thomas entered the Carmelites when he was twenty-one. He was chosen by the Order as its procurator general to the Papal Court at Avignon in 1345. After being made bishop of Patti and Lipari in 1354, he was entrusted with many papal missions to promote peace and unity with the Eastern Churches. He was translated to the see of Corone in the Peloponnesus in 1359 and made Papal Legate for the East. In 1363 he was appointed Archbishop of Crete and in 1364 Latin Patriarch of Constantinople. He won a reputation as an apostle of church unity before he died at Famagosta on Cyprus in 1366.",
+    "commonRef": "From the common of pastors",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Peter, from your height of glory,\nLook on all, our brethren dear.\nListen in your kind compassion\nAs we sound your praises here.",
+              "Faithful to the rule of Carmel\nYou made progress day by day;\nCalled from thence to higher office\nLove still lighted all your way.",
+              "Mary, Virgin ever-blessed,\nGuided you with mother’s care;\nYou repaid her sweet affection\nWith your constant loving prayer.",
+              "Deeply you have pondered scripture,\nEver following truth’s call,\nThence have drawn with zeal unwearied\nFood of doctrine for us all.",
+              "Since we have your good example\nShining as a lamp to guide,\nPray for us that we may follow,\nPutting selfish aims aside.",
+              "May we praise you, heavenly Father,\nPraise your Son and Spirit blest,\nWhen together with Saint Peter\nAt your throne we come to rest."
+            ],
+            "meter": "87.87.",
+            "attribution": "Sr. Margarita of Jesus, O.C.D."
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Book of the Institution of the First Monks",
+            "citation": "(L. 1, c. 6: ed. AnOC 3 [1914-1916], pp. 356-57).",
+            "theme": "Love your neighbor as yourself",
+            "paragraphs": [
+              "Whoever knows my commandments and keeps them is the one who loves me. The foremost commandment is: Hear, O Israel: the Lord your God is one God, and you will love the Lord your God with all your heart and with all your soul and with all your mind. This is the first and the greatest of the commandments. But you cannot observe it unless you love your neighbor, for whoever does not love his brother whom he has seen cannot love God whom he has not seen; and so the second commandment is like the first: You will love your neighbor as yourself—that is, in the same way as you must love yourself and for the same reason.",
+              "Now what you must desire for yourself are those things which are truly good, not evil. If you wish yourself evil you are hating, not loving yourself, for whoever loves wickedness hates his own soul. This is the way, then, in which you must love your neighbor as yourself, wishing him good, not evil, for whatever you want others to do to you, you must do the same to them, and you should never do to another anything you would hate to have done to yourself by another. Love never wrongs a neighbor.",
+              "What you are to love in your neighbor, then, and do to him, are the things that will make him good if he is bad, or encourage him to persevere in virtue if he is good. Now it is for God’s sake, of course, not your own, that you must love yourself, for you turn the thing you love for its own sake into the ultimate object of your happiness and the crowning blessing of your whole life. All your present joy will consist in looking forward to its enjoyment. How unworthy it would be, then, for you to place your hopes for a life of blessedness in yourself, or in any other human creature! Woe to the one who puts his trust in man and relies on an arm of flesh, the one whose heart turns away from the Lord! It is the Lord you should take as the ultimate object of your happiness, it is to him you must look for a life of blessedness, for the apostle says: Now that you have been set free from sin and have become slaves of God, the return you get is sanctification, and its end, eternal life in Christ Jesus our Lord.",
+              "See things as they truly are, then, and you will find yourself obliged to love God for his own sake, and yourself not for your own sake but for God’s. And since you must love your neighbor as yourself, you will not love him either for his own sake or for yours, but for God’s, or rather you will love God in your neighbor, By this we know that we love God’s children, says the apostle John, when we love God and obey his commandments. If you love God for his own sake, and your neighbor as yourself for God’s sake, then you are doing all that is necessary to prepare your soul, for on these two commandments depend all the law and the prophets."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "1 Thessalonians 2:8; Galatians 4:19",
+            "stanzas": [
+              "I have longed to give you the Gospel,\nand more than that, to give you my very life;\n—you have become very dear to me.",
+              "My little children, I am like a mother giving birth to you,\nuntil Christ is formed in you.\n—you have become very dear to me."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Peace-maker prudent, hear our humble voices\nSinging your praises, bringing our petition;\nPlead with the Father that with you for patron,\nPeace be our portion.",
+              "Leader impassioned, all on fire with fervor,\nMaking long journeys to the eastern places,\nHerald peace-laden, bearing love to soften\nHearts filled with hatred.",
+              "Dauntless and watchful, ready for all dangers,\nWhere the Pope called you, there he found you waiting:\nYour sole ambition that the Church grow closer\nTo Christ her bridegroom.",
+              "Driven by ardor for the gospel precepts,\nKings you awakened, battle-lines united;\nThese were your weapons: sign of Cross redeeming\nAnd Name of Jesus.",
+              "Singing the glory of the Three eternal,\nPeter, we pray you, guide us on our journey.\nHopeful, unweary, may we reach the haven;\nHeaven, our homeland!"
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Pacis o prudens operator"
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "I am the good shepherd; I lay down my life for my sheep; and there shall be one flock and one shepherd."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord,",
+              "you inspired in your bishop, Saint Peter Thomas,",
+              "an intense desire to promote peace and Christian unity.",
+              "Following his example,",
+              "may we live steadfast in the faith",
+              "and work perseveringly for peace.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "HYMN, as at Office of Readings, p. 5."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "May the peace of Christ fill your hearts with joy, that peace to which all of you are called as one body."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jan_09_andrew_corsini",
+    "month": 1,
+    "day": 9,
+    "isAppendix": false,
+    "dateLabel": "January 9",
+    "title": "SAINT ANDREW CORSINI",
+    "subtitle": "Bishop",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Andrew was born at the beginning of the fourteenth century in Florence and entered the Carmelite Order there. He was elected provincial of Tuscany at the general chapter of Metz in 1348. He was made bishop of Fiesole on October 13, 1349, and gave the Church a wonderful example of love, apostolic zeal, prudence and love of the poor. He died on January 6, 1374.",
+    "commonRef": "From the common of pastors",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Sing out with thankfulness Saint Andrew’s mighty deeds,\nTrust in his fervent prayer for you are all his kin,\nYou who in faith and hope, hearts all with love aflame,\nSeek fulfillment of endless life.",
+              "The saint was resolute, steadfast about his quest,\nKnowing that earthly joy never could fill his heart;\nWealth, honors and high rank, compared with life in Christ,\nSeemed more vanishing than the wind.",
+              "Like strongly growing tree planted in Carmel’s soil,\nHe persevered in prayer, fruitful in kindly deeds;\nGod gave him light to see how he could mirror Christ,\nServing others with constancy.",
+              "Adhering to the Cross, God’s servant soon became\nExemplary in life, wise, calm, mature in grace;\nSet over other men; their profit was his care,\nTheir perfection his quest and aim.",
+              "Most Holy Trinity, hear his appeal for us,\nThat we may come to you when our life’s task is done;\nThere silence is your praise, there praise is melody,\nSoaring, swelling while ages run."
+            ],
+            "meter": "12.12.12.8.",
+            "attribution": "Andreae meritis pangite gloriam"
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From The Pastoral Rule of Pope Saint Gregory the Great",
+            "citation": "(P.1, c. 10: PL 77, 23A)",
+            "theme": "Portrait of a good pastor",
+            "paragraphs": [
+              "It is important that a man who is set up as a model of how to live should be one who is dead to all the passions of the flesh and lives by the spirit; turns his back on what the world has to offer, is unafraid of hardship, and is attracted only by the interior life. He does not let his body shirk its duty out of frailty; he does not become depressed when abused, for he realizes that things of this kind further his true ends. He does not readily covet what is not his but with what he does possess he is generous. His loving nature is quick to forgive, though he never allows himself to be misled into condoning more than he should. While he does no wrong himself, he grieves over the misdeeds of others as if they were his own. His compassion for others when they are sick is heartfelt, and he is just as glad when good befalls his neighbor as when his own interests are advanced. His behavior is so exemplary in all respects that he need never fear being made to blush, even for past faults. He so conducts his life that those whose hearts are in need of refreshment can always find it in the guidance he gives. He is so well versed in the art of prayer that he can obtain anything he asks for from the Lord; it is as though he were singled out by a prophetic voice saying to him: While you are still speaking I will say; “See, I am here.”",
+              "If someone happened to come and ask one of us to intercede for him with an influential man we did not know and who was annoyed with him, we should at once say: I cannot come and intercede—I do not know what he is like. So if a person is afraid to intercede with a mere man about whom he knows nothing, how can one who is not sure whether or not his conduct makes him worthy to be counted God’s friend, take it upon himself to be the people’s advocate before God? How can he ask pardon for others if he is not sure that his own sins have been forgiven?"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Eph 4:32-5:1; 1 Pt 5:2",
+            "stanzas": [
+              "Be kind and compassionate to one another;\nforgive each other as God has forgiven you in Christ.\n—Be imitators of God the Father\n who loves you as his own dear children.",
+              "Tend the flock that is placed under your care, willingly as God\nwould have you do, being examples to your flock.\n—Be imitators of God the Father\n who loves you as his own dear children."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Let all unite in joyous song\nTo celebrate Saint Andrew’s praise;\nHis glory, like a flaming star\nLights Carmel with undying rays.",
+              "His cell of blessed solitude\nFor love of souls he sacrificed,\nThe Spirit having nourished him\nThat he might feed the flock of Christ.",
+              "Devoted to his bishopric\nBoth priests and flock his precepts heard;\nHe made them shape their lives anew,\nExample speaking more than word.",
+              "Still poor in spirit, he could make\nThe poor man’s suffering his own,\nThus in each place where he held sway\nThe seeds of peace and love were sown.",
+              "Now high in heav’n, fulfillment found,\nHe prays that Mary may obtain\nThe grace of Christ for this poor world,\nThe Holy Spirit’s gentle reign.",
+              "Then through Saint Andrew’s pow’rful prayer\nMay we attain to endless bliss,\nAnd venerate the Trinity\nWith adoration like to his."
+            ],
+            "meter": "8.8.8.8.",
+            "attribution": "Sr. Margarita of Jesus, O.C.D."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Blessed are the peacemakers: they shall be called children of God, says the Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father,",
+              "you reveal that those who work for peace",
+              "will be called your children.",
+              "Through the prayers of Saint Andrew Corsini,",
+              "who excelled as a peacemaker,",
+              "help us to work without ceasing",
+              "for that justice which brings true and lasting peace.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "HYMN, as at Morning Prayer, p. 12."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "The kingdom of God consists of justice and peace and joy in the Holy Spirit; whoever serves Christ in this way pleases God and wins the esteem of all."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jan_27_henry_de_osso",
+    "month": 1,
+    "day": 27,
+    "isAppendix": false,
+    "dateLabel": "January 27",
+    "title": "SAINT HENRY DE OSSO Y CERVELLO",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Henry was born at Vinebre, Catalonia, Spain, on the 16th October 1840 and was ordained priest on 21st September 1867. He was an apostle to young people in teaching them about their faith and inspired various movements for the teaching of the Gospel. As a spiritual director he was fascinated by St. Teresa of Jesus, the great teacher in the ways of prayer and Daughter of the Church. (She is better known in the English-speaking world as St. Teresa of Avila.) In the light of her teaching, he founded the Company of St. Teresa (1876) dedicated to educating women in the school of the Gospel and following the example of St. Teresa. He gave himself to preaching and the apostolate through the printing press. He underwent many severe trials and sufferings. He died at Gilet, Valencia, Spain, on the 27th of January, 1896. He was canonized on 16th July, 1993, in Madrid, by Pope John Paul II.",
+    "commonRef": "From the common of pastors or of holy men (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the writings of Saint Henry de Osso, priest",
+            "citation": "(A Month in the Heart of Jesus, Prologue, EEO III, Rome, 1977, pp. 456-458)",
+            "theme": "Identification with Jesus Christ",
+            "paragraphs": [
+              "This is our main endeavor: to think, to feel, to love as Christ Jesus, to act and to speak as He—in a word, to conform our whole life to Christ's. No one can be saved unless they are formed in the image of Christ. To conform our life to Christ's, we need, above all, to study His life, know it, and meditate upon it, not only in its outward appearance, but by immersing ourselves in the thoughts, feelings, hopes, and dreams of Jesus Christ so as to do everything in union with Him. In His goodness, Jesus Himself invites us, both in word and in action, to do this. For example, if we do not know the sentiments of His heart so as to put them into practice, how can we learn from His gentleness and humility? Or how can we come into His presence each time we act in order to imitate Him? Christ lived, ate, slept, spoke, kept silent, walked, worked, sweat, got tired, rested, was hungry, thirsty and poor; in a word, He suffered and died for us and for our salvation. Why is it, then, that we cannot make or imagine Jesus as real and down to earth, but only in theory and as the ideal, which is the reason we do not love and imitate Him in everything, as we must? Jesus is our brother, flesh of our flesh, blood of our blood, bone of our bones. This is who our Jesus is, true God and true Man, alive, personal, and intimate. He let Himself be seen; He lived and spoke with us. For our salvation, being the eternal Word of God, He descended from heaven, became flesh, suffered, died, rose, ascended into heaven, and remained among us until the end of time to be our companion, our consolation, and our food in the Blessed Sacrament.",
+              "Eternal life, then, our only happiness in time and eternity, consists in knowing Jesus more intimately. How happy will be the person who learns this lesson and lives it daily. What an inspiring thought! I will live, sleep, speak, listen, work, suffer—I will do everything, I will suffer everything in union with Jesus, with the same divine intention and sentiments that Jesus had and with which He suffered, which is what Jesus wants of me. Whoever does this—and all of us are called to do it—will live in this life the life of the world to come and will be transformed into Jesus, able to say with St. Paul: I live—no longer I—but Christ lives in me."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "I live by faith in the Son of God,\n—who has loved me and given himself up for me.",
+              "I live, no longer I, but Christ lives in me.\n—who has loved me and given himself up for me."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "in your priest Saint Henry de Ossó",
+              "you wonderfully combined",
+              "the ideals of the apostolic community:",
+              "a life of continual prayer,",
+              "and of untiring apostolic activity.",
+              "By his intercession may we persevere in the love of Christ",
+              "and serve your Church by word and deed.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mar_19_saint_joseph",
+    "month": 3,
+    "day": 19,
+    "isAppendix": false,
+    "dateLabel": "March 19",
+    "title": "SAINT JOSEPH",
+    "subtitle": "Spouse of the Blessed Virgin Mary, Protector of our Order",
+    "rankCode": "S",
+    "rankLabel": "Solemnity",
+    "transferRule": "When March 19 falls on a Sunday of Lent, the solemnity is transferred to the following day. When the feast falls during Holy Week or the Octave of Easter, it is transferred to the Monday after the Octave of Easter.",
+    "devotionalNotice": null,
+    "biography": "The feast of Saint Joseph, celebrated by the entire Church, has special significance for Carmelites, and, in particular, for the Order of Discalced Carmelites. Our Holy Mother Saint Teresa found in Saint Joseph an unparalleled protector, intercessor and friend.",
+    "commonRef": null,
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "evening_prayer_1",
+        "title": "Evening Prayer I",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Exult, ye circling spheres, and vent your joy!\nThou ponderous globe, give echo to the strain,\nWhile we, O Joseph, heart and voice employ\nAs suppliants thy patronage to gain",
+              "Our Mother, Saint Teresa, turned to thee,\nAs her protecting guide, her strong defense,\nThy vested office gave her surety\nOf aid in trial from Omnipotence.",
+              "When oft by racking torture crucified,\nShe lay a victim in the grasp of pain,\nThe soothing aid of healer’s art denied,\nHopeless through human skill her health to gain,",
+              "When scarce upheld upon her trembling knees,\nSick unto death with pain beyond compare,\nThy healing hand conferred the longed-for ease,\nIn thee she found fulfillment of her prayer.",
+              "And not alone her life thou didst renew,\nBut solving hidden questions of the mind,\nThy light, as learned doctor, clear and true,\nIllumed the mystic secrets it divined.",
+              "O glorious Trinity! we humbly pray,\nThrough Joseph’s merits we, with strength endued,\nMay journey safe upon our heavenward way,\nTo sing at length eternal gratitude."
+            ],
+            "meter": "10.10.10.10.",
+            "attribution": "Plaudant aetheri sidera verticis"
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Joseph, the praise and glory of the heavens,\nSure pledge of life, and safety of the wide world,\nAs in our joy we sing to thee, in kindness,\nList’n to our praises.",
+              "Thou by the world's Creator wert appointed\nSpouse of the Virgin: thee he willed to honor\nNaming thee father of the Word and guardian\nOf our salvation.",
+              "When the Redeemer, whom the Prophets' chorus\nLong had predicted, lay within the manger,\nGlad was thy spirit, whilst in adoration\nLowly thou kneeledst.",
+              "God, King of kings, and Governor of the ages,\nHe at whose word the powers of hell do tremble,\nHe whom the adoring heavens ever worship\nCalled thee protector.",
+              "Praise to the Triune Godhead everlasting,\nWho with such honor mightily hath blessed thee;\nO may he grant us at thy blest petition\nJoys everlasting. Amen."
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Cælitum Ioseph, decus atque nostræ"
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "He, whom the faithful joyously do honor,\nSinging his triumphs with devout affection,\nWon on his feast-day, in eternal glory,\nLife everlasting.",
+              "How highly favored! how exceeding blissful!\nFor, when the moment of his death was nearing,\nJesus and Mary, at his side were standing,\nTo cheer him onward.",
+              "Death was but conquest over earthly bondage,\nSweet, peaceful passing to the heavenly mansions,\nWhere light eternal now doth ever crown him,\nIn bliss and gladness.",
+              "There, as he reigneth, earnestly beseech we,\nThat he may offer mighty intercession,\nPleading that pardon and the peace of heaven\nMay be our portion.",
+              "One in Three Persons, Godhead great and glorious\nWorship we give thee, hymns of praise and blessing,\nThou who dost honor with a crown eternal\nAll thy true servants. Amen."
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Iste, quem læti colimus, fidéles"
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer_2",
+        "title": "Evening Prayer II",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "O Joseph, spouse so pure of that immortal bride\nWhose glory shines secure, midst virgins glorified:\nHow now on high thy name is ever magnified\nLet all of Christendom proclaim;",
+              "How once at God's behest an Angel came to bring\nJoy to thine anxious breast, and tell of Christ the King\nThe Babe foretold of yore that of a maid must spring,\nBy God the Spirit shadowed o'er.",
+              "How with thy new-born Lord and Mary thou didst flee;\nHow Egypt did afford haven for them and thee;\nHow in Jerusalem that Son, sought mournfully,\nRestored all joy, all grief did stem.",
+              "Not till death's hour is past do other men obtain\nThe blessings that do last, the joys that e'er remain;\nThou, like to Angels blest, on earth didst here attain\nTo clasp thy God unto thy breast.",
+              "O Holy Trinity, thy suppliant servants spare;\nGrant us to come to thee, with Joseph's help and prayer;\nAnd then our hearts shall raise, in saintly chorus fair,\nExulting canticles of praise. Amen."
+            ],
+            "meter": "12.12.12.8.",
+            "attribution": "Te, Ioseph, celebrent agmina caelitum"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_01_nuno_alvares_pereira",
+    "month": 4,
+    "day": 1,
+    "isAppendix": false,
+    "dateLabel": "April 1",
+    "title": "BLESSED NUNO ALVARES PEREIRA",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Nuno was born in 1360 and fought for many years as a soldier for the independence of Portugal. After his wife’s death he entered the Order of Our Lady of Mount Carmel as a brother in the house he had founded in Lisbon, and took the name of Nuno of Saint Mary (1423). He died there in 1431, after distinguishing himself by his prayer, penance, and filial devotion to the Mother of God.",
+    "commonRef": "From the common of holy men (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Exhortation on the Carmelite Rule by Blessed John Soreth",
+            "citation": "(Tex. 15, c. 6: ed. Paris 1625, pp. 195-97)",
+            "theme": "The helmet of hope and the sword of salvation",
+            "paragraphs": [
+              "On your head set the helmet of salvation, and so be sure of deliverance by our only Savior, who sets his own free from their sins. The helmet of salvation is hope, which looks forward to eternal salvation; and it is called the helmet of salvation because, just as the helmet is the uppermost piece of a soldier’s armor, worn on the head, so hope is the uppermost of the virtues, always facing upwards and sighing for the joys of heaven. Of salvation means that hope obtains what it longs for: salvation; or rather, just as the shield of faith is faith itself, the helmet of salvation is salvation—Jesus Christ himself—for salvation is from the Lord, and we are to hope for salvation from our only Savior. The remembrance of, or longing for, his lasting salvation is the headpiece of our minds, which makes us safe against any blows the evil one can deal us.",
+              "But it is better to be armed for attack than for mere defense. This is why the Rule adds: The sword of the spirit, the word of God, must abound in your mouths and hearts; let whatever you do have the Lord’s word for accompaniment. The pieces of armor we have been considering, the breastplate of holiness, the shield of faith and the helmet of salvation, will keep you safe enough from ever giving into the devil or any of his minions; but there is another weapon which will enable you to subdue him completely with his whole horde and his works. This is the sword of the spirit, that spiritual blade, the word of God. There are four reasons why the word of God is called the sword of the spirit: first, it is made by the Holy Spirit, for it is not you who speak but the Spirit of your Father speaking through you. Second, it slays our spiritual foes as Isaiah says: With the breath of his lips he shall slay the wicked. Third, it divides spirit from flesh as we find in the Letter to the Hebrews: The word of God is living and active, piercing to the division of soul and spirit. Fourth, it wounds and penetrates our innermost spiritual parts, which is why it is compared to sharp arrows in the Psalms: A warrior’s sharp arrows.",
+              "The temptations our enemy subjects us to may be cruel, but far more cruel to him is a text from the word of God. And if armor and weapons are not defense enough for us and we feel the need of rations, we need not think we have been left without supplies; God’s word is our provision. Though an army encamp against me and temptation lays siege, I will trust in the word of my God, the sword of the spirit, and it will bring me easy victory. Then I can wash my hands, knowing that he has prepared a table before me that I may not live by bread alone, but by every word that proceeds from the mouth of God, and in the strength of that food I shall run with our father Elijah to the mountain of God by way of his commandments. That is why the Rule adds: The word of God must abound in your mouths in preaching, and in your hearts in meditation. Just as our Order’s patroness the Blessed Virgin Mary kept all these words in her heart, so must they abound in your hearts by meditation, and in your mouths by instruction. It is by your Rule then brothers, and from the Order’s first institution that you are bidden to preach the word of God like our father Elijah whose word burned like a torch; after his example let the word of God abound in your mouths and hearts, and let all you do, whatever it may be, have the Lord’s word for accompaniment."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Romans 13:13, 14; Psalm 119:105",
+            "stanzas": [
+              "Cast aside the works of darkness, and put on the armor of light,\n—the Lord Jesus Christ (alleluia).",
+              "Your word is a lamp for our feet, and a light on our path,\n—the Lord Jesus Christ (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "The Lord is my inheritance; he is good to those who seek him (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you called Blessed Nuno Alvares Pereira",
+              "to put aside his sword and follow Christ",
+              "under the patronage of Our Lady of Mount Carmel.",
+              "Through his prayers may we too deny ourselves,",
+              "and devote ourselves to you with all our hearts.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Our faith is the victorious power that overcomes the world (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_17_baptist_spagnoli",
+    "month": 4,
+    "day": 17,
+    "isAppendix": false,
+    "dateLabel": "April 17",
+    "title": "BLESSED BAPTIST SPAGNOLI",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Baptist Spagnoli was born at Mantua, Italy, on April 17, 1447, and entered the Carmelite Congregation of Mantua as a youth at Ferrara. He was professed in 1464, and thereafter filled a number of offices at various locations. Having been Vicar General of his Congregation six times, he was elected Prior General of the whole Order in 1513. He died at Mantua on March 20, 1516. His virtue was outstanding, in particular his love for the Church, and he spared no effort in the cause of reform. He is considered one of the best poets of his age.",
+    "commonRef": "From the common of holy men (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Treatise on Patience by Blessed Baptist Spagnoli",
+            "citation": "(L. 3, c. 32: Opera Omnia, 1576, 4, f. 170r-171r)",
+            "theme": "We draw hope from the consolation of scripture",
+            "paragraphs": [
+              "You will find that the reading of sacred scripture is a great and powerful remedy against bodily suffering and depression of mind. In my opinion, there is no other writing, no matter how eloquent and stylish it may be, that can bring such peace to our minds and so thoroughly dissolve our cares as sacred scripture can.",
+              "I speak from personal experience: for there have been times when I was beset with anxieties, the worst of which came from the experience of my own weakness, and if on such occasions I sought relief in the scriptures, the hopes and desires that led me there were never disappointed. The word of scripture proved to be a solid bulwark against my anxieties and a relief to my troubled spirit.",
+              "I have often wondered why the scriptures have this persuasive power, why they have such a powerful effect on those who listen to them, and why they lead us to the commitment of faith and not to the mere forming of opinion. This response of faith does not happen because of a reasoning process, because scripture does not offer one; and it is not a matter of literary style or artistic merit, because scripture does not use these devices; nor does it use soft words to persuade us.",
+              "The real reason that scripture has this persuasive power is that it comes from First Truth. Surely there can be no other explanation for such conviction. It seems as though scripture has an inherent authority that compels us to believe. But on what base does this authority rest? None of us has seen God preaching, writing, teaching —and yet we believe as though we had seen, and realize that what we read comes from the Holy Spirit. One reason for believing may well be that the truth contained in scripture is very solid truth, even though it is not as clear as we might wish. All truth has an inherent power to win our acceptance: the greater the truth, the greater its power.",
+              "So why is it, then, that not all believe the good news? My reply is that not all are drawn by God. However, there is no point in arguing further. We believe in sacred scripture to the degree that we accept in our hearts God’s divine inspiration."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Psalm 119:14, 16",
+            "stanzas": [
+              "Your decrees give me joy,\n—a joy beyond all wealth (alleluia).",
+              "In your statutes I find delight; I will not forget your word,\n—a joy beyond all wealth (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "The mouth of the virtuous is a fountain of life, their lips enlighten many (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you made Our Lady's faithful servant,",
+              "Blessed Baptist Spagnoli,",
+              "a preacher of your Gospel by word and example.",
+              "Through his prayers",
+              "may we ponder your word in Mary's company",
+              "and praise you with her by the way we live.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Your statutes have been my songs in the place of my exile; they are the delight of my heart (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_18_mary_of_the_incarnation",
+    "month": 4,
+    "day": 18,
+    "isAppendix": false,
+    "dateLabel": "April 18",
+    "title": "BLESSED MARY OF THE INCARNATION",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Barbe Avrillot was born in Paris in 1566. At the age of sixteen she married Pierre Acarie, by whom she had seven children. Through her household duties and many hardships, she attained the heights of the mystical life. Under the influence of Saint Teresa’s writings, and after mystical contact with the saint herself, she spared no effort in introducing the Discalced Carmelite Nuns into France. After her husband’s death, she asked to be admitted among them as a lay sister, taking the name of Mary of the Incarnation; she was professed at the Carmel of Amiens in 1615. She was esteemed by some of the greatest men of her time, including Saint Francis de Sales; and she was distinguished by her spirit of prayer and her zeal for the extension of the Catholic Faith. She died at Pontoise on April 18, 1618.",
+    "commonRef": "From the common of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Proud Heresy, with fur’ous, flame-like glance,\nHath gazed exulting on the Western nations;\nAnd fired, as by a torch, unhappy France\nis prey to cruel wars and devastations.",
+              "A noble woman, brave, of lion heart,\nNow giveth rescue, home and faith defending,\nWith courage to repel the poison-dart,\nAnd spurn the peril with a will unbending.",
+              "The exile of her lord is bravely borne,\nHer scattered heritage and ruined dwelling;\nShe nobly conquers insult, pride, and scorn,\nWith joyful heart to lowly deeds compelling.",
+              "She faltereth not tho’ trial presseth sore,\nThough cares abound, tho’ lamed in torture lying;\nNay, for her Lord’s sweet sake she craveth more,\nTo suffer all with Him her soul is sighing.",
+              "And when misfortune giveth place to peace,\nShe resteth not, her zeal o’erpasseth measure;\nTo spread the faith her ardors never cease,\nAnd gentle service is her life and pleasure.",
+              "From Spain she seeketh help for her loved land,\nFor Carmel there, a noble vine hath flourished,\nTransplanting thence a sacred virgin band,\nBy blest Theresa’s strength of spirit nourished.",
+              "All honor to the Father and the Son!\nBe equal glory to the Spirit given!\nO great Divinity, Thou, Three in One,\nMay ages praise Thee with the songs of Heaven!"
+            ],
+            "meter": "10.11.10.11",
+            "attribution": ""
+          },
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Way of Perfection by Saint Teresa of Avila",
+            "citation": "(C. 1, no. 1ff.: ed. Kavanaugh-Rodriguez 1980, pp. 41-43, 50)",
+            "theme": "The apostolic aim of the Teresian Carmel",
+            "paragraphs": [
+              "When I began to take the first steps toward founding this monastery, it was not my intention that there be so much external austerity. At that time news reached me of the harm being done in France and of the havoc the Lutherans had caused and how much this miserable sect was growing. The news distressed me greatly, and, as though I could do something or were something, I cried to the Lord and begged him that I might remedy so much evil. It seemed to me that I would have given a thousand lives to save one soul out of the many that were being lost there.",
+              "I realized I was a woman and wretched and incapable of doing any of the useful things I desired to do in the service of the Lord. All my longing was and still is that since he has so many enemies and so few friends that these few friends be good ones. As a result I resolved to do the little that was in my power; that is, to follow the evangelical counsels as perfectly as I could and strive that these few persons who live here do the same. I did this trusting in the great goodness of God, who never fails to help anyone who is determined to give up everything for him. My trust was that if these sisters matched the ideal my desires had set for them, my faults would not have much strength in the midst of so many virtues; and I could thereby please the Lord in some way. Since we would all be occupied in prayer for those who are the defenders of the Church and for preachers and for learned men who protect her from attack, we could help as much as possible this Lord of mine who is roughly treated by those for whom he has done so much good; it seems these traitors would want him to be crucified again and that he have no place to lay his head. Still, my heart breaks to see how many souls are lost. Though I can’t grieve so much over the evil already done—that is irreparable—I would not want to see more of them lost each day.",
+              "O my Sisters in Christ, help me beg these things of the Lord. This is why he has gathered you together here. This is your vocation. These must be the things you desire, the things you weep about; these must be the objects of your petitions. The world is all in flames, they want to sentence Christ again, so to speak, since they raise a thousand false witnesses against him; they want to ravage his Church.",
+              "So, then, I beg you for the love of the Lord to ask His Majesty to hear us in this matter. Miserable though I am, I ask His Majesty this, since it is for his glory and the good of the Church; this glory and good is the object of my desires."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "1 Timothy 2:1, 3, 4",
+            "stanzas": [
+              "Let petitions and prayers of thanksgiving\nbe offered to God for all:\n—for it is his will that everyone should be saved\n and come to know the truth (alleluia).",
+              "Prayer of this kind is good, and pleasing to God our Savior\n—for it is his will that everyone should be saved\n and come to know the truth (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Freed at length from marriage tie,\nWinged with joy her soul doth fly\nTo the fortress of Teresa, led by Spirit’s call;\nChoosing there the lowest place,\nShe, who with a mother’s grace\nWell might rule and govern, now is subject unto all.",
+              "O’er her sisters rising far,\nAs a bright and glorious star,\nGuide of all who seek the path of life to God above,\nShe all honor doth despise,\nAnd with great Teresa vies\nIn the tortures of her heart consumed with flames of love.",
+              "Mount thee to the heavenly height,\nIn the grace of love and light,\nHarken to thy suppliants then, who pleading cry to thee.\nCast a love-enkindled glance\nOn thine own, thy native France,\nThat all minds and hearts be one in faith and charity.",
+              "Hasten all ye right of heart,\nSing ye loud with joyful art\nPraise to our Redeemer Christ, and humbly Him adore;\nPraise with all the heavenly host\nFather, Son, and Holy Ghost,\nOne in Blessed Trinity of Persons ever more."
+            ],
+            "meter": "77.76.D",
+            "attribution": ""
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Whatever you ask of the Father in my name, says the Lord, he will give you (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Heavenly Father,",
+              "you gave Blessed Mary of the Incarnation",
+              "heroic strength in the face of the adversities",
+              "she met along life's road,",
+              "and zeal for the extension of the Carmelite family.",
+              "May we your children courageously endure every trial",
+              "and persevere to the end in your love.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Let angels hymn sweet harmony unending,\nLet Carmel gladly join her ardent prayer,\nWhile temples echo with the songs ascending\nUpon the joyful air.",
+              "The glorious life of Mary now inspires\nThe chanting of her praises, fitly due;\nShe dwelleth high amid celestial choirs,\nIn bliss serene and true.",
+              "Her mind reposed in God from earliest dawning;\nHer ready heart was swift to prompting grace;\nAll empty pomp and sinful pleasures scorning,\nShe fled the world’s embrace.",
+              "To dwell with Christ a virgin, was her choosing;\nShe fondly sought Him for her Lord and Spouse,\nBut wishes of her parents ne’er refusing,\n‘Neath wedded yoke she bows.",
+              "So hath God willed that this exalted matron\nWith brightest luster of her state might shine,\nTo them that wed a noble type and patron\nOf virtues all divine.",
+              "As wife and mother strong her love and tender,\nMeek to obey her husband’s every call,\nTo children and to servants prompt to render,\nA prudent care in all.",
+              "All honor to the Father, Son, and Spirit,\nO glorious Trinity enthroned above.\nThe blessed faith whose teachings we inherit,\nProclaims Thee One in love."
+            ],
+            "meter": "11.10.11.6",
+            "attribution": ""
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "I have not labored for myself alone, but for all who seek the truth (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_23_teresa_maria_manetti",
+    "month": 4,
+    "day": 23,
+    "isAppendix": false,
+    "dateLabel": "April 23",
+    "title": "BLESSED TERESA MARIA MANETTI OF THE CROSS",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "She was born at Campi Bisenzio, Florence, where in 1874 she founded the Congregation of Carmelite Sisters of Saint Teresa, whom she also sent to Lebanon and the Holy Land. She lived joyfully, body and soul, the mystery of the Cross in full conformity to the will of God, and she was outstanding for her love for the Eucharist, and her maternal care for children and for the poor. She died at Campi Bisenzio on 23rd April, 1910.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the works of Saint Teresa of Avila",
+            "citation": "(Interior Castle VII, 4; 4, 58. Way of Perfection 26,7, Interior Castle 11,1,11.)",
+            "theme": "Fix your gaze on the Crucified and everything becomes easy.",
+            "paragraphs": [
+              "His Majesty could not grant us a greater favor than to give us a life that would be an imitation of the life that His beloved Son lived. For this reason I hold it certain that these favors are meant to fortify our weakness so that we may be able to imitate Him in his great sufferings.",
+              "Fix your eyes on the Crucified and everything will become easy for you. If His Majesty showed us His love by means of such works and frightful torments, how is it you want to please Him only with words?",
+              "Do you know what it means to be truly spiritual? It means becoming the slaves of God. Marked with His brand, which is that of the Cross, spiritual persons, because now they have given Him their liberty, can be sold by Him as slaves of everyone, as He was. In acting this way, He doesn’t do us any harm but rather He grants us a not insignificant grace.",
+              "We have always seen that those who were closest to Christ our Lord were those with the greatest trials. Let us look at what His glorious Mother suffered and the glorious apostles.",
+              "Take up the Cross of Jesus. Help your Spouse to carry the burden that weighs Him down and pay no attention to what they may say about you. If you should happen to stumble and fall like your Spouse, do not withdraw from the Cross or abandon it. No matter how great your trials may be, you will see that they are quite small in comparison to His.",
+              "If we never look at Him or reflect on what we owe Him and the death He suffered for us, I don’t know how we’ll be able to know Him or serve Him. And without these works in His service, what value will our faith have? And what value will our works have if they are separated from the inestimable merits of Jesus Christ, our Good. And then who will bring us to love this Lord?"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Cf Col. 1:24.",
+            "stanzas": [
+              "I rejoice in the trials I bear and make up in my flesh\n that which is lacking in the sufferings of Christ\n—for the sake of His body which is the Church (alleluia).",
+              "I have been crucified with Christ, and now no longer live\nbut Christ lives in me:\n—for the sake of His body which is the Church (alleluia)."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God,",
+              "by the inexhaustible grace of the Eucharist,",
+              "you enabled the virgin Blessed Teresa Maria",
+              "to walk the way of the Cross,",
+              "and filled her with maternal concern",
+              "for the weak and the poor.",
+              "Through her intercession",
+              "may we too be strengthened by the bread of angels",
+              "to share joyfully in the suffering of Christ",
+              "and to participate in works of love",
+              "for the establishment of your kingdom.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,856 @@
+[
+  {
+    "id": "may_05_angelus",
+    "month": 5,
+    "day": 5,
+    "isAppendix": false,
+    "dateLabel": "May 5",
+    "title": "SAINT ANGELUS",
+    "subtitle": "Priest and Martyr",
+    "rankCode": "martyrology",
+    "rankLabel": "Carmelite Saint included in the Roman Martyrology",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Angelus was one of the first Carmelites to come to Sicily from Mount Carmel. According to trustworthy sources, he was killed by unbelievers in Licata during the first half of the thirteenth century. Acclaimed as a martyr, his body was placed in a church built on the site of his death. Only in 1632 were his relics transferred to the Carmelite Church. Veneration of Saint Angelus spread throughout the Carmelite Order as well as among the populace. He has been named patron of many places in Sicily. Even to the present time devoted persons invoke him in their needs and faithfully honor him. Although no longer included within the proper calendar for Discalced Carmelites, the feast of Saint Angelus may be observed in the same way as an optional memorial, with texts taken from the common (cf. GILH, #244).",
+    "commonRef": "From the common of one martyr during the Easter Season.\nThe following hymns are translated from the Latin hymns of the 1961-62 Discalced Carmelite breviary, and may be used at any of the hours (cf. GILH, #246). The prayer is provided from the common.",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Hail, happy Angelus of blest renown!\nHail, in the beauty of thy martyr’s crown!\nRejoice, O Carmel, at his heavenly birth,\nRejoice to greet thy favored child, O Earth!",
+              "At Mary’s word the light of faith doth shine,\nHis parents rise to greet the ray divine;\nAnd though the mother waxeth far in years,\nA double joy her childless bosom cheers.",
+              "This chosen son, as presage of his fame,\nHears from the Virgin’s lips his angel name,\nSweet pledge and token Heaven doth bestow,\nHis kinship with the Blessed to foreshow.",
+              "The yoke of Christ how early hath he borne!\nHis infant lips were from the breast withdrawn,\nBy humble self-denial to enchain\nUnruly Nature and her thirst restrain.",
+              "He feared the banners of the foe unfurled,\nAnd fled the follies of a perished world,\nTo find in peace of Carmel’s cloistered shade\nHis ardent thirst for solitude allayed.",
+              "In spotless mantle shining fair and white,\nOf modesty a mirror chaste and bright,\nAbiding poor in spirit, he hath known\nNo pleasure save the guiding will alone.",
+              "Sing glory to the Father and the Son\nAnd to the Holy Spirit, Three in one!\nThen haste to join the glad angelic lay,\nAnd praise our glorious Mother on this day."
+            ],
+            "meter": "10.10.10.10.",
+            "attribution": "Hac die laetus meruit supernae"
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "How deep the stillness of the wood,\nWhere Angelus in solitude\nDoth now in peace abide,\nAfar from haunts of men, unknown,\nAnd, save from Eye of God alone,\nHis favored soul to hide.",
+              "But God his worth to manifest,\nHath marvels wrought at his behest,\nSuspending nature’s sway;\nFor massive iron in the fount\nThe yielding tide doth gently mount,\nHis bidding to obey.",
+              "As swift the Surging waters roll,\nThey bend beneath his strong control,\nAnd lo! from shore to shore\nThe swelling Waves their course divide,\nWhile safely to the farther side\nDry shod, he crosseth o’er.",
+              "The leper riseth from his doom,\nThe sleeping dead forsake the tomb,\nThe sick are gladly healed,\nThe mighty prophets known of yore\nIn this their son revive once more,\nTheir deeds of power revealed.",
+              "O holy Father, praise to Thee,\nTo Thy dear Son eternally,\nAnd to the Holy Ghost!\nWhile we with full triumphant strain\nExtol our glorious Mother’s reign\nWith all the heavenly host."
+            ],
+            "meter": "8.8.7.D",
+            "attribution": "Abditos quaerit nemorum recessus"
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father,",
+              "you have honored the Church",
+              "with the victorious witness of Saint Angelus,",
+              "who died for his faith.",
+              "As he imitated the sufferings and death of the Lord,",
+              "may we follow in his footsteps and come to eternal joy.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Mid shadow of the forest deep and still,\nBehold! ‘tis Angelus in raptured prayer,\nBy spirits nurtured with celestial fare\nBut Christ doth call, and at his Master’s will\nHe leaveth all, a mission new to fill.",
+              "Within his bosom burns a double fire,\nThe twofold spirit of Elias’ zeal.\nForeknowledge of his death God doth reveal,\nAnd generous is the flame of his desire,\nThe honor of his Maker to inspire.",
+              "Their fallen souls from Satan to regain,\nHe nobly censureth a guilty pair;\nBut blind and furious, heedless of his prayer,\nThe wretch hath pierced him and he falleth slain,\nAs cruel dagger doth his life blood drain.",
+              "Triumphantly he mounted to the skies,\nVictor at length, with triple laurels bound,\nVirgin and Martyr, Doctor, he is crowned.\nA glorious conqueror he doth arise,\nLaden with trophies, for the eternal prize.",
+              "Revere with joy the Father and the Son,\nWith equal love the Holy Spirit praise,\nUnto our Mother tuneful anthems raise,\nAnd oh, may earth by Heaven be not outdone,\nIn glory to the endless Three in One."
+            ],
+            "meter": "10.10.10.10.10.",
+            "attribution": "Dum sub obscuris meditatur umbris"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_09_george_preca",
+    "month": 5,
+    "day": 9,
+    "isAppendix": false,
+    "dateLabel": "May 9",
+    "title": "SAINT GEORGE PRECA",
+    "subtitle": "Priest",
+    "rankCode": "martyrology",
+    "rankLabel": "Third Order Carmelite Saint included in the Roman Martyrology",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Saint George was born in Valletta, the capital of the Mediterranean island of Malta, and lived for a time in Valletta near the Sanctuary of Our Lady of Mount Carmel. As a child, and according to the customs of the times, George joined the Carmelite Family by being enrolled in the Scapular. As a young man he felt called to the priesthood. He was ordained priest on 22 December 1906. During the early months of 1907, the young Fr George began his mission by gathering around him and forming a small group of young men in their twenties. He instilled in them moral principles, the fear of God and an awareness of the infinite love that God bears humanity. These young men were the first seeds of the Society of Christian Doctrine, popularly known as MUSEUM, the initial letters of Magister, Utinam Sequatur Evangelium Universus Mundus (\"Lord, would that the whole world follow the Gospel\"). Fr George’s work was and is the religious education of young children, boys and girls and youth, undertaken by well-prepared lay people. The central theme of his spirituality and theology was the Incarnation: Verbum Dei caro factum est (\"The Word of God was made flesh\"). These words became the motto of the distinctive emblem of the Society and of his life. Fr George was not satisfied with a minimal Christian life. As a child he wore the scapular and in later years wanted to commit himself more intensely to following the example of Our Lady and thus became a Carmelite Tertiary. He joined the Third Order on 21 July 1918 and made his profession on 26 September of the following year. At his profession he took the name of \"Franco\", after the Carmelite Blessed Franco of Siena. Fr George chose the name of this Blessed because he considered himself a great sinner… a characteristic of many saints. He really felt he was a member of the Carmelite Family, so much so that several times in his writings he calls himself a Carmelite and uses the name he took at his profession as a Tertiary rather than his own name. In 1952, in recognition of his untiring efforts to spread devotion to Our Lady of Mount Carmel, Fr George was affiliated to the Order. He died at 82, on 26 July 1962. His presence and the influence of his spirit are still felt among all Maltese families. Fr George Preca is a saint of our times, not because of any extraordinary events recorded during his life, but above all because of the living monument that he left behind in the Society of the MUSEUM, today spread to Europe, Oceania, Africa and Latin America. Fr George has been a worthy son of Carmel, not just because he was a member of the Third Order or because he wore the Scapular and preached on Our Lady, but rather because he lived a life of intimate union with God and served his brothers and sisters after the example of Our Lady. He was beatified by John Paul II on 9 May 2001, and canonized by Benedict XVI on 3 June 2007. Although not included within the proper calendar for Discalced Carmelites, the feast of Saint George Preca may be observed in the same way as an optional memorial, with texts taken from the common (cf. GILH, #244).",
+    "commonRef": "From the common of pastors.",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "prayer_hour",
+        "title": "Prayer",
+        "blocks": [
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father,",
+              "in Saint George Preca",
+              "you gave a light to your faithful people.",
+              "You made him a pastor of the Church",
+              "to feed your sheep with his word",
+              "and to teach them by his example.",
+              "Help us by his prayers to keep the faith he taught",
+              "and follow the way of life he showed us.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_16_simon_stock",
+    "month": 5,
+    "day": 16,
+    "isAppendix": false,
+    "dateLabel": "May 16",
+    "title": "SAINT SIMON STOCK",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Simon, an Englishman, died at Bordeaux in the mid-thirteenth century. He has been venerated in the Carmelite Order for his personal holiness and his devotion to Our Lady. A liturgical celebration in his honor was observed locally in the fifteenth century, and later extended to the whole Order.",
+    "commonRef": "From the common of holy men (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From The Flaming Arrow by Nicholas of France, prior general .",
+            "citation": "(Ch 6)",
+            "theme": "I will lead her into the desert, and there I will speak to her heart",
+            "paragraphs": [
+              "Was it not our Lord and Savior who led us into the desert, as a mark of his favor, so that there he might speak to our hearts with special intimacy? It is not in public, not in the market place, not amid noise and bustle that he shows himself to his friends for their consolation and reveals his secret mysteries to them, but behind closed doors.",
+              "To the solitude of the mountain did Abraham, unswerving in faith and discerning the issue from afar in hope, ascend at the Lord’s command, ready for obedience’s sake to sacrifice Isaac his son; under which mystery the passion of Christ—the true Isaac—lies hidden. To the solitude of the mountain was it too that Abraham’s nephew, Lot, was told to flee for his life in haste from Sodom. In the solitude of Mount Sinai was the Law given to Moses, and there was he so clothed with light that when he came down from the mountain no one could look upon the brightness of his face. In the solitude of Mary’s chamber, as she conversed with Gabriel, was the Word of the Father most high in very truth made flesh. In the solitude of Mount Tabor it undoubtedly was, when it was his will to be transfigured, that God-made-man revealed his glory to his chosen intimates of the Old and New Testaments. To a mountain solitude did our Savior ascend alone in order to pray. In the solitude of the desert did he fast forty days and forty nights together, and there did he will to be tempted by the devil, so as to show us the most fitting place for prayer, penance, and victory over temptation.",
+              "To the solitude of mountain or desert it was, then, that our Savior retired when he would pray; though we read that he came down from the mountain when he would preach to the people or manifest his works. He who planted our fathers in the solitude of the mountain thus gave himself to them and their successors as a model, and desired them to write down his deeds, which are never empty of mystical meaning, as an example.",
+              "It was this rule of our Savior, a rule of utmost holiness, that some of our predecessors followed of old. They tarried long in the solitude of the desert, conscious of their own imperfection. Sometimes however—though rarely—they came down from their desert, anxious, so as not to fail in what they regarded as their duty, to be of service to their neighbors, and sowed broadcast of the grain, threshed out in preaching, that they had so sweetly reaped in solitude with the sickle of contemplation."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Psalm 55 7-8, 1 John 2:7",
+            "stanzas": [
+              "O that I had wings like a dove, to fly away and be at rest.\n—So I would escape far away, and take refuge in the desert\n (alleluia).",
+              "The world and its cravings pass away,\nbut those who do God’s will stand firm forever.\n—So I would escape far away, and take refuge in the desert\n (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant",
+            "text": "The Lord is my inheritance; he is good to those who seek him (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God of love,",
+              "you called Saint Simon Stock to serve you",
+              "in the family of Our Lady of Mount Carmel.",
+              "Through his prayers help us, like him,",
+              "to live in your presence",
+              "and to work for the salvation of all.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Where his faithful praise God together, there the Lord will shower his graces (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_22_joachina_de_vedruna",
+    "month": 5,
+    "day": 22,
+    "isAppendix": false,
+    "dateLabel": "May 22",
+    "title": "SAINT JOACHINA DE VEDRUNA",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Joachina was born in Barcelona in 1783. She married Theodore de Mas in 1799 and bore him nine children before being widowed in 1816. Then in 1826 she was prompted by God’s Spirit to found the Congregation of Carmelite Sisters of Charity, which spread throughout Catalonia, establishing houses for the care of the sick and the education of children, especially the poor. She was greatly drawn to contemplating the mystery of the Holy Trinity. Her spiritual life was marked by prayer, mortification, detachment; humility and love. She died at Vich in 1854.",
+    "commonRef": "From the common of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Letters of Saint Joachina de Vedruna",
+            "citation": "(Epistoiario, Victoria 1969, pp. 275; 246; 260; 297: 254; 297; 37)",
+            "theme": "Charity above all things",
+            "paragraphs": [
+              "If only we were all on fire with love for God! If we were, we should preach love, proclaim love, and yet more love, until we had set the whole world on fire. We must have great desires: then God will give us whatever is best for us.",
+              "We must be careful to free our hearts from everything that might get in the way of the pure love of our beloved Jesus. He is love itself, and wants to give himself to us through love. Jesus is calling us all the time—how long are we going to remain deaf to his voice? No, let us keep our hearts ready, our wills completely for Jesus, our faculties and our senses for our Lord.",
+              "There must be no undue attachment in our hearts for created things: they must burn with love alone, love ever more fervent; for love never says enough, never rests until it is completely on fire. When our hearts are completely on fire with pure love for Jesus, everything that might hinder love from taking complete possession will be cast out.",
+              "We must not give in to weariness: we must spend every minute in loving God. God alone, the maker of heaven and earth, must be our rest and our consolation. The love of God is the only thing we can possess forever: everything else will pass away.",
+              "Love, love, and yet more love—love that is never satisfied! The more we love God, the more we shall long to love him. And when we have Jesus in our hearts, we shall have everything else in him and with him."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Jn 15:9; 1 John 4:16, Eph 5:2",
+            "stanzas": [
+              "Remain in my love.\n—All who live in love, live in God, and God in them (alleluia).",
+              "Follow the way of love, as Christ loved us\nand gave himself up for us.\n—All who live in love, live in God, and God in them (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant",
+            "text": "All the world will know you are living as I taught you, if you love one another (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God,",
+              "you gave Saint Joachina de Vedruna",
+              "to your Church for the Christian education of youth",
+              "and the care of the sick.",
+              "May we follow her example,",
+              "and lovingly devote our lives",
+              "to serving you in our brothers and sisters.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "What you have done for one of these, the least of my own, you have done for me, says the Lord (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_25_mary_magdalen_de_pazzi",
+    "month": 5,
+    "day": 25,
+    "isAppendix": false,
+    "dateLabel": "May 25",
+    "title": "SAINT MARY MAGDALEN DE' PAZZI",
+    "subtitle": "Virgin",
+    "rankCode": "M",
+    "rankLabel": "Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "In 1566 Saint Mary Magdalen de’ Pazzi was born in Florence where she received a good religious upbringing, and eventually became a Carmelite nun. In Carmel she led a hidden life of prayer and self-denial, praying fervently for the reform of the Church and helping her sisters in their quest for perfection. After receiving many graces from God, she died in 1607.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Behold th’ Etruscan Magdalen,\nTrue mistress versed in spirit lore,\nThe better part she chooseth well,\nAnd holdeth fast forever more.",
+              "From tender years her troth to plight,\nIn sacred marriage to the King,\nWith lamp undying all alight,\nShe waits the Bridegroom’s welcoming.",
+              "With wounds and thorns He decks His spouse,\nWith Cross and scourge her soul delights,\nWith heart and ring His love endows,\nAnd to His sacred feast invites.",
+              "O Grace sublime, “The Word made flesh,”\nAugustine with inspired hand\nHath writ upon her virgin breast\nAnd she that word doth understand.",
+              "In wondrous figures from above\nAs river, column, tongue, and fire,\nDescendeth oft the Heavenly Dove,\nHer ardent spirit to inspire.",
+              "Impelled by strength of love’s delight,\nShe speedeth to the belfry tower,\nThat all creation may unite\nIn love to praise their Maker’s power.",
+              "Jesus, true Spouse of virgin choice!\nMay choirs of blessed Thee adore,\nWith nuptial canticle rejoice,\nAnd hymn Thy praises ever more."
+            ],
+            "meter": "L.M.",
+            "attribution": "Haec est Etrusca Magdala"
+          },
+          {
+            "type": "rubric",
+            "text": "The second reading and its responsory are from The Liturgy of the Hours, v. 2, p. 1836, or v. 3, p. 1428."
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Afar to the mansions eternal hath risen,\nAll radiant with virtues and fruitful in grace,\nBlest Magdalen freed from the bonds of her prison,\nWith Jesus, the Bridegroom, in loving embrace.",
+              "When hid in the depths of maternal enclosure,\nBy spirit uplifted she weighed not the breast,\nNor when in the midst of this world’s dread exposure,\nDid burden of sin on her pure bosom rest.",
+              "The needy she clothed and the blind soul enlightened,\nThe prison she cheered, giving succor to all,\nHer heart’s intercession by weeping she heightened,\nLost souls from their danger, in safety to call.",
+              "For anguish and chains, earthly pleasure she flieth,\nWhile chastening her spirit in hunger and prayer,\nHer innocent flesh for her Love crucifieth,\nWith scourge, gall, and thorn-crown His torture to share.",
+              "The saints whom she praised with the angels in choir,\nOft drew her by rapture to share in their bliss,\nWhile the Bridegroom she clasped in the strength of desire\nTo taste in her love the delight of His kiss.",
+              "Oh, harken in pity! our full hearts are pleading,\nWe sing of thy triumphs, thy marvels proclaim.\nEnlighten our darkness by thy interceding,\nAnd kindle within us love’s infinite flame!",
+              "Give praise to the Father, all spirits in chorus,\nAnd sing to our Jesus, Redeemer and Son.\nRevere ye the Spirit, in love bending o’er us,\nAll homage and praise to our God, Three in One."
+            ],
+            "meter": "12.11.12.11.",
+            "attribution": "Corporis nexus hodie rescindens"
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant",
+            "text": "The love of God has been poured into our hearts, through the Holy Spirit who has been given to us (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Father,",
+              "you love those who give themselves completely to your service,",
+              "and you filled Saint Mary Magdalen de' Pazzi",
+              "with heavenly gifts and the fire of your love.",
+              "As we honor her today,",
+              "may we follow her example of purity and charity.",
+              "",
+              "Grant this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Fair Mount of Carmel, shining in thy splendor,\nSmile on this maid, with festive song commend her;\nLo! to her virtue Heav’n and earth surrender\nHomage unceasing.",
+              "Snow-white the garb which now her soul adorneth,\nOne with her Lord, His every pang she mourneth,\nWatchful in prayer, the demon-craft she scorneth,\nConquest achieving.",
+              "Thistles and thorns, in cruel torture blending,\nCrimson her flesh, her guileless body rending,\nMary, with silv’ry veil, from Heav’n descending,\nRobes her in glory.",
+              "Deep, hidden secrets of the heart she knoweth,\nLight of the future to the present showeth,\nHeav’n at her word the boon of health bestoweth,\nFoul fevers flying.",
+              "Meek, and distrustful of her own endeavor,\nStrong at God’s word, her will, obedient ever,\nStayed her in life, when death, all ties to sever,\nFought with her spirit.",
+              "Plunged in the lake of Hell, ‘mid flames consuming,\nFive years she strove, when peaceful death entombing,\nGuarded unstained the sacred lilies blooming\nIn her pure bosom.",
+              "Fragrant in death her beauty still abideth,\nEvil approach her trembling, horror chideth;\nNow, as in life, God to her will confideth\nMarvels of power.",
+              "Praise to the Father, God most high and glorious,\nPraise to the Son, o’er sin and death victorious,\nPraise to the Spirit, sing with anthem joyous,\nGlory eternal."
+            ],
+            "meter": "11.11.11.5.",
+            "attribution": "Pange, Carmeli speciose vertex"
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "The Word of God became man and lived among us, that he might draw all of us to himself (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_29_elia_of_st_clement",
+    "month": 5,
+    "day": 29,
+    "isAppendix": false,
+    "dateLabel": "May 29",
+    "title": "BLESSED ELIA OF SAINT CLEMENT",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Blessed Elia of St. Clement was born in Bari, 17th January 1901, to deeply Christian parents. At her baptism she was given the name Theodora, gift of God. In the brief course of her life on earth she lived up to her name. On 8th April 1920 (then Feast of St. Albert, author of the Carmelite Rule), she entered the Carmel of St. Joseph in Bari. She received the habit on 24th November of the same year, the feast of St John of the Cross. On 8th December 1924 she wrote in her own blood her act of total and definitive offering to the Lord with the vow to embrace the \"most perfect\". She died on Christmas day 1927. On 19th December 2005 Pope Benedict XVI signed the Decree of Beatification. She was proclaimed Blessed in Bari Cathedral on 18th March 2006.",
+    "commonRef": "From the common of virgins.",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Writings of Blessed Elia of Saint Clement",
+            "citation": "(Ed. O.C.D. 2001: pp. 282, 295, 322).",
+            "theme": "The desire to lose herself in God and her apostolic zeal",
+            "paragraphs": [
+              "O sweet hiddenness, I love to pass my days in your shadow and to consume thus my existence, for love of my sweet Lord. At times, thinking of those eternal rewards, so great compared to the slight sacrifices of this life, my soul remains in wonder, and seized by an ardent longing, it throws itself on God, exclaiming: “Oh my good Jesus, I want to reach my goal, the gates of salvation, no matter what the cost. Do not deny me anything; give me suffering. May this be the most intimate martyrdom of my poor heart, hidden from every human glance: a rugged cross is what I ask of you. I want to pass my days here below hanging from this cross.”",
+              "When we suffer with Jesus, the suffering is delightful; I long to suffer with all my heart, beyond this I no longer want anything.",
+              "My Delight, who could ever separate me from You? Who could be capable of breaking these strong chains that keep my heart attached to yours? Perhaps the abandonment of creatures? It is precisely this that unites the soul to its Creator. Perhaps tribulations, suffering, crosses? It is in these thorns that the canticle of the soul that loves you is freest and lightest. Perhaps death? But this will be nothing other than the beginning of true happiness for the soul. Nothing, nothing can separate this soul from You, not even for a brief moment. It was created for You and is lost if it does not abandon itself to You.",
+              "My life is love: this sweet nectar surrounds me, this merciful love penetrates me, purifies me, renews me, and I feel it consuming me. The cry of my heart is: “Love of my God, my soul searches for You alone. My soul, suffer and be quiet; love and hope; offer yourself but hide your suffering behind a smile, and always move on. I want to spend my life in deep silence, in the depths of my heart, in order to listen to the gentle voice of my sweet Jesus.",
+              "“Souls, I will search for a way to cast you into the sea of Merciful Love: souls of sinners, but above all souls of priests and religious. To this end my existence is slowly disappearing, consumed like the oil of a lamp that watches near the Tabernacle.”",
+              "I sense the vastness of my soul, its infinite greatness that the immensity of this world cannot contain: it was created to lose itself in You, my God, because you alone are great, infinite and thus You alone can make it completely happy."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "An unmarried woman, like a young girl,\ncan devote herself to the Lord's affairs.\n—Her aim is to be dedicated to him in body as in spirit (alleluia).",
+              "God is the strength of her heart, he is hers forever:\n—Her aim is to be dedicated to him in body as in spirit (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant",
+            "text": "O Lord, how gentle is your love! Lost in your embrace I shall be blessed forever (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O Lord,",
+              "who were pleased to accept the self-offering",
+              "of Blessed Elia of Saint Clement, virgin;",
+              "grant through her intercession,",
+              "that, sustained by the Eucharist",
+              "we may be able faithfully to do your will.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you,",
+              "and the Holy Spirit, one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Your love, O Lord, is like a fire consuming me in the ardent furnace of your Heart (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jun_07_anne_of_st_bartholomew",
+    "month": 6,
+    "day": 7,
+    "isAppendix": false,
+    "dateLabel": "June 7",
+    "title": "BLESSED ANNE OF SAINT BARTHOLOMEW",
+    "subtitle": "Virgin",
+    "rankCode": "M",
+    "rankLabel": "Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Ana Garcia was born at Almendral, Castille, in 1549. In 1572 she made her profession as a Carmelite in the hands of St Teresa, at Saint Joseph’s, Avila. The saint later chose her as her companion and nurse, and she subsequently brought the Teresian spirit to France and Belgium, where she proved herself, like Teresa, a daughter of the Church in her great zeal for the salvation of souls. She died at Antwerp in 1626.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the Meditations on the Passion of Our Lord Jesus Christ by Blessed Anne of Saint Bartholomew",
+            "citation": "(Autog. MS monast. St. Teresa, Madrid)",
+            "theme": "Learn from me, for I am meek and humble of heart",
+            "paragraphs": [
+              "According to Saint Bernard, it is the person who keeps silent and says nothing when things go wrong who is really humble. It is very virtuous, he says, to keep silent when people are talking about our true faults, but more perfect when we are slighted or accused without having committed any fault or sin. And though it is virtuous indeed to bear this in silence, it is more perfect still to want to be despised and thought mad and good-for-nothing, and to go on, as our Lord Jesus Christ did, wholeheartedly loving those who despise us.",
+              "If Jesus kept silent, it was not because he hated anyone. He was simply saying to his eternal Father what he said on the cross: Lord, forgive them, for they do not know what they are doing. What infinite love burned in that sacred heart of yours, Lord Jesus! Without uttering a single word you spoke to us; without a word you worked the mysteries you came to accomplish—teaching virtue to the ignorant and blind. What our Lord did was no small thing. Where should we get patience and humility and poverty and the other virtues, and how could we carry each other’s burdens and cross, if Christ had not taught us all this first, and given himself as a living model of all perfection?",
+              "Blessed silence! In it you cry out and preach to the whole world by your example. Volumes could be written about your silence, Lord! There is more wisdom to be learned from it by those who love you than from books or study.",
+              "Our Lord became a spring of Living water for us, so that we should not die of thirst among all the miseries that surround us. How truly he said in the Gospel that he came to serve and not to be served! What tremendous goodness! Can we fail to be shamed by your words and deeds, and the patience you show with us every day? How truly, again Lord, did you say: Learn from me for I am meek and humble of heart. Where can we obtain this patience and humbleness of heart? Is there any way to achieve it except by taking it from Christ as he taught it to us with those other virtues we need—faith, hope and charity? Without faith we cannot follow that royal road of the divine mysteries. It is faith that opens our eyes and makes us see the truth; and where faith is wanting there is no light, and no way leading to goodness."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Proverbs 3:5, 6",
+            "stanzas": [
+              "Trust in the Lord with all your heart\nand do not rely on your own intelligence;\n—and he will make straight your paths (alleluia).",
+              "Wherever you go be mindful of him,\n—and he will make straight your paths (alleluia)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant",
+            "text": "Where humility is, there is wisdom; the wisdom of the humble will protect them from defeat (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Father,",
+              "rewarder of the humble,",
+              "you blessed your servant Anne of Saint Bartholomew",
+              "with outstanding charity and patience.",
+              "May her prayers help us,",
+              "and her example inspire us,",
+              "to carry our cross",
+              "and be faithful in loving you,",
+              "and others for your sake.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "God has chosen those who are poor in the eyes of the world to be rich in faith, and heirs of the kingdom which he promised to those who love him (alleluia)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jun_12_alphonsus_mary_mazurek",
+    "month": 6,
+    "day": 12,
+    "isAppendix": false,
+    "dateLabel": "June 12",
+    "title": "BLESSED ALPHONSUS MARY MAZUREK AND COMPANIONS",
+    "subtitle": "Priest and Martyr • Martyrs",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "He was born in 1891 at Baranowka, near Lubartow, Poland. He entered the Order of Discalced Carmelites in 1908, taking the religious name Alphonsus Mary of the Holy Spirit. He was ordained a priest and appointed as a professor, while dedicating himself to the education of youth. Afterwards he served in his Order as prior and bursar. In 1944, after having been arrested by the troops that had invaded his country, he was shot on 28th August at Nawojowa Gora, near Krzeszowice. He was beatified by John Paul II on 13th June 1999, together with many other Polish martyrs.",
+    "commonRef": "From the common of several martyrs",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the addresses of Pope John Paul II",
+            "citation": "(OR 7-8 June 1999 p. 11; 18/6/1999, p. 4)",
+            "theme": "Blessed are those who are persecuted in the cause of uprightness",
+            "paragraphs": [
+              "Blessed are those who are persecuted in the cause of uprightness: the kingdom of Heaven is theirs. In a particular way, this beatitude places the events of Good Friday before our eyes. Christ was condemned to death as a criminal, and then crucified. On Calvary it seemed he had been abandoned by God and left at the mercy of people’s derision.",
+              "The Gospel proclaimed by Christ was put to a radical test: those who were present at the event cried out, He is the king of Israel; let him come down from the cross now, and we will believe in him. Christ does not descend from the cross since he is faithful to his Gospel. He suffers human injustice. Only in this way, in fact, is he able to accomplish the justification of mankind.",
+              "Above all, he wanted the words of the sermon on the mount to be verified in himself: Blessed are you when people abuse you and persecute you and speak all kinds of calumny against you falsely on my account. Rejoice and be glad, for your reward will be great in heaven; this is how they persecuted the prophets before you. To whom do these words still apply? To many, many people throughout humanity’s history, to whom it was given to suffer persecution for the sake of justice. We know that the first three centuries after Christ were marked by persecutions, at times terrible, particularly under some Roman emperors from Nero to Diocletian. Even though these ceased from the time of the Edict of Milan, nevertheless they broke out again in various historical eras, in numerous places throughout the world.",
+              "Even our century has written a great martyrology. I myself, over the twenty years of my pontificate, have elevated to the glory of the altar numerous groups of martyrs: Japanese, French, Vietnamese, Spanish, Mexican. How many there were during the period of the Second World War and under the communist totalitarian system! They suffered and gave their life in the Hitlerian or Soviet extermination camps.",
+              "The time has now come to remember all these victims and to render due honor to them. These are often Nameless, “unknown soldiers” as it were, of God’s great cause, as I wrote in the Apostolic Letter Tertio Millennio Adveniente. It is also good to speak of them on Polish land, since here there was a particular sharing in this contemporary martyrology. They are an example for us to follow. From their blood we should draw strength for the sacrifice of our life, which we ought to offer to God every day. They are an example for us to give a courageous witness of fidelity to the Cross of Christ, as they did.",
+              "I am happy that I was able to beatify, among the one hundred and eight martyrs, Blessed Father Alphonsus Mary Mazurek, a pupil, and much later, a well-deserving educator in the minor seminary connected to the Discalced Carmelite monastery. I had an occasion of meeting personally with this witness to Christ, who in 1944, as prior of the Czerna monastery, sealed his faithfulness to God with death through martyrdom. I kneel in veneration before his relics which rest in the church of Saint Joseph and I thank God for the gift of the life, the martyrdom and sanctity of this great religious."
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "Cf Mt 5:11-12; Jn 15:20",
+            "stanzas": [
+              "Blessed are you when people abuse you and persecute you and speak all kinds of calumny against you falsely on my account.\n—Rejoice and be glad, for your reward will be great in heaven\n (alleluia).",
+              "If they persecuted me, they will also persecute you.\n—Rejoice and be glad, for your reward will be great in heaven\n (alleluia).",
+              "Glory be to the Father and to the Son and to the Holy Spirit.\n—Rejoice and be glad, for your reward will be great in heaven\n (alleluia)."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "May the prayers of your martyrs",
+              "Blessed Alphonsus Mary and Companions,",
+              "prevail with you, Lord, on our behalf:",
+              "Let them strengthen us in our witness to your truth.",
+              "",
+              "We make our prayer through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jun_14_elisha",
+    "month": 6,
+    "day": 14,
+    "isAppendix": false,
+    "dateLabel": "June 14",
+    "title": "SAINT ELISHA",
+    "subtitle": "Prophet",
+    "rankCode": "martyrology",
+    "rankLabel": "Traditional Carmelite Saint included in the Roman Martyrology",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Although no longer included within the proper calendar for Discalced Carmelites, the feast of Saint Elisha may be observed in the same way as an optional memorial, with texts taken from the common (cf. GILH, #244).",
+    "commonRef": "From the common of holy men",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "O Jesus, our Redeemer, Savior kind!\nTouch with Thy light the sadly darkened mind,\nThat earth-born tongue may fitly now declare\nThe gifts and virtues of this man of prayer.",
+              "With lays devout, we hymn the hallowed morn\nWhen Eliseus swift to Heaven was borne,\nAnd rich in merits, from his throne on high,\nDoth harken to our supplicating cry.",
+              "On earth he dwelt a virgin, pure and chaste,\nLike to the blessed angels ever graced;\nFrom carnal ills by heavenly light restrained,\nTo Christ upraised, with mind and heart unstained.",
+              "True model of the soul forsaking all,\nHe left his father at Elias’ call,\nAnd from the meshes of the world set free,\nHe chose to dwell in heavenly company.",
+              "No man may barter gifts of God for gold.\nThis teaching of the Spirit to unfold,\nHe cleansed the Syrian leper, yet restored\nThe gifts which gratitude would fain award.",
+              "All glory, honor, power, and joyful praise\nTo God, the Three in One, for endless days,\nSince through all ages He doth wide proclaim\nThe merits of the Prophet's sacred fame."
+            ],
+            "meter": "10.10.10.10.",
+            "attribution": "Congratuletur curia"
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "Tremble, mad populace! The Prophet speaketh;\nAs scourge divinely sent he draweth nigh;\nAvenger of false worshippers he wreaketh\nThe wrath of the Most High.",
+              "The crimes of Jezabel his vengeance smiteth,\nNo vicious seed of Achab may remain,\nThe robber band with blindness he requiteth,\nAnd boys by bears are slain.",
+              "Due honor paying to the God of thunder,\nThe impious rites of Satan he dispelled,\nAnd lo! the servant, for his ill-gained plunder,\nIn leprous bond is held.",
+              "At God’s command the King he now anointeth\nWho chooseth him for monitor and guide;\nGod’s own to save, the thunderbolt he pointeth\nAt foe’s rebellious pride.",
+              "O Eliseus! shield us from disaster,\nLook down on us in trial exiled here;\nImplore that to our sighs the mighty master\nMay lend a willing ear.",
+              "To God most high all praise and adoration,\nTo Son and Spirit equal glory be;\nUplift your hearts in reverent exaltation\nFor all eternity."
+            ],
+            "meter": "11.10.11.6.",
+            "attribution": "Ut possint claris commendare sonis"
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father,",
+              "you alone are holy;",
+              "without you nothing is good.",
+              "Trusting in the prayers of Saint Elisha",
+              "we ask you to help us",
+              "to become the holy people you call us to be.",
+              "Never let us be found undeserving",
+              "of the glory you have prepared for us.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "hymn",
+            "label": "HYMN",
+            "isAlternative": false,
+            "stanzas": [
+              "The Ides of June their course have run,\nOn Carmel’s height the glorious sun\nHath wakened our devotion\nO Eliseus, thee we praise,\nAnd ringing echoes catch the lays,\nThat voice our hearts’ emotion.",
+              "The great Elias, seer and sage,\nRenowned in each succeeding age,\nWith chrism thee anointeth,\nFor thou art destined to be filled\nWith his twin-spirit then instilled\nAs God’s command appointeth.",
+              "In fiery chariot speeding high,\nBehold thy father mount the sky,\nHis mantle casting o’er thee.\nIts touch of power the waves obey,\nAnd at thy word give open way,\nDividing fast before thee.",
+              "God teacheth thee, and at thy prayer\nThe barren womb doth fruitful bear\nThe son thy promise giveth;\nAnd when the child is stilled in death,\nO mighty Prophet, by thy breath,\nBehold once more he liveth!",
+              "The iron riseth from the sea,\nAnd floateth o’er the deep to thee,\nThy master-call it knoweth;\nThe whitened leper thou dost save,\nBy seven-fold cleansing in the wave\nWhere sacred Jordan floweth.",
+              "O God most high, all praise to Thee.\nTo Son and Spirit equally\nBe endless glory given;\nWith one same honor bow before\nThe Triune God forevermore\nWith angel choirs of Heaven."
+            ],
+            "meter": "8.8.7.D.",
+            "attribution": "Prima lux surgens Idibus peractis"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jun_14_maria_candida",
+    "month": 6,
+    "day": 14,
+    "isAppendix": false,
+    "dateLabel": "June 14",
+    "title": "BLESSED MARIA CANDIDA OF THE EUCHARIST",
+    "subtitle": "Virgin",
+    "rankCode": "devotional",
+    "rankLabel": "Devotional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "This memorial and its texts are taken from an unconfirmed internet source, and should only be used devotionally at the present.",
+    "biography": "Blessed Maria Candida of the Eucharist was born on 16 January 1884 in Catanzano. Her parents, Pietro Barba and Giovanna Florona, returned to Palermo, Sicily, where she received First Holy Communion 3rd April 1894. In 1919 she entered the Discalced Carmelite Monastery, Ragusa, making solemn profession 23rd April 1924. She was Prioress and Mistress of Novices many times, radiating a sense of Carmelite holiness both within and outside of the community, influencing others with her love for the Eucharist, as well as by her numerous writings. She died on 12th June 1949, the solemnity of the Holy Trinity, and was beatified 21st March 2004.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "reading",
+            "label": "SECOND READING",
+            "isAlternative": false,
+            "source": "From the writings of M. Maria Candida of the Eucharist",
+            "citation": "(L'Eucharistia, Edizioni OCD-Feeria, 1999, pp. 105-108)",
+            "theme": "From contemplation of the presence to Eucharistic communion",
+            "paragraphs": [
+              "To contemplate with deep faith our Beloved in the Sacrament, to live with Him Who comes to us every day, to remain with Him in the depths of our hearts, this is our life! The more intense this intimate life is, the more we will be Carmelites and make progress in perfection. This contact, this union with Jesus is everything: what fruits of virtue will come from it! You must have this experience. To live with Jesus and to live by His virtues, is to listen to His beautiful voice, to His most loving wish and immediately obey it, to please quickly Him. Our eyes close, longing to find Him again, to contemplate Him in the depths of our hearts: is this not the reason why He gives us Holy Communion in the morning? Is it not the attraction for Him that remains in the Blessed Sacrament, where He lives? I do not know how to separate the ciborium in the sacred Tabernacle from the ciborium in our hearts! Oh how many times, even though we are in the choir, before His sacred Presence, at times exposed, we experience the great need to go deeply into ourselves, and there rediscover and remain with our Jesus!",
+              "What mystery of love is this intimacy with our Beloved! I reflect on this, sometimes with emotion, and give praise to Him Who is Love! And with tears I contemplate this intimacy. Everything here on this earth is nothing for us, withdrawn as we are, far from Him Who loved us so much; our eyes no longer see anything: and even though we close them again to lose ourselves from the same sacred environment, we close them anxious to find Him again, to see Jesus! The most delightful Mystery of Love! He allows Himself to be found by the heart that searches for Him, by the soul that knows how to do without many things for love of Him.",
+              "To be close to our Lord in the Blessed Sacrament, like the Saints in Heaven, who contemplate the supreme Good, is what we must do, according to our Holy Mother Teresa. Seven times a day, we come together around the throne (of our Good God), the sacred Tabernacle, reciting the divine praises: oh how much faith merits such lofty activity, what dying to self! May adoration and love accompany and beautify everything!"
+            ]
+          },
+          {
+            "type": "responsory",
+            "label": "RESPONSORY",
+            "isAlternative": false,
+            "citation": "",
+            "stanzas": [
+              "I am the living bread which has come down from heaven\nand the bread that I shall give is my flesh,\nfor the life of the world.\n—Anyone who eats this bread will live forever.",
+              "Whoever eats my flesh and drinks my blood\nlives in me and I live in them.\n—Anyone who eats this bread will live forever."
+            ]
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "All powerful and ever living God,",
+              "Who, by the breath of the Spirit,",
+              "inspired Blessed Maria Candida, virgin,",
+              "to contemplate the riches of the Eucharist,",
+              "by her intercession, grant we beseech you,",
+              "that gratefully offering",
+              "the sacrifice of the Body and Blood of Christ,",
+              "in union with the Blessed Virgin Mary,",
+              "we may always glorify You in this Sacrament,",
+              "",
+              "Who lives and reigns with You",
+              "in the unity of the Holy Spirit,",
+              "God, forever and ever."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

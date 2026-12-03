@@ -1,0 +1,6 @@
+{
+  "name": "Daily Carmel Prayers",
+  "description": "Navigable Discalced Carmelite Liturgy of the Hours with Today's Prayers and Calendar Date Selector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

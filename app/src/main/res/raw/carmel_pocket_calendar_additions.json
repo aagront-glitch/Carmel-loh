@@ -1,0 +1,3460 @@
+[
+  {
+    "id": "jan_04_elizabeth_ann_seton",
+    "month": 1,
+    "day": 4,
+    "isAppendix": false,
+    "dateLabel": "January 4",
+    "title": "SAINT ELIZABETH ANN SETON",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "In the Discalced Carmelite Proper Calendar (U.S.), Saint Elizabeth Ann Seton annually supersedes Saint Kuriakos Elias Chavara on January 4.",
+    "biography": "Born in New York City in 1774 as Elizabeth Ann Bayley, she married William Magee Seton and became the mother of five children. After her husband's death in Italy in 1803, she was drawn to the Catholic Church and received into full communion in 1805. Moving to Emmitsburg, Maryland, she founded the Sisters of Charity of Saint Joseph, the first native American religious congregation for women, and established Catholic parochial schools and charitable works. She died on January 4, 1821, and in 1975 became the first native-born United States citizen to be canonized.",
+    "commonRef": "From the common of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "invitatory",
+        "title": "Invitatory",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Make the sign of the cross on the mouth at 'Lord, open my lips.' Stand during the introduction and hymn."
+          },
+          {
+            "type": "versicle",
+            "verse": "Lord, open my lips.",
+            "response": "And my mouth will proclaim your praise."
+          },
+          {
+            "type": "antiphon",
+            "section": "INVITATORY",
+            "label": "Ant.",
+            "text": "Come, let us worship the Lord, wonderful in Saint Elizabeth Ann Seton."
+          },
+          {
+            "type": "rubric",
+            "text": "Invitatory psalm as in the Ordinary or Common of Holy Women."
+          }
+        ]
+      },
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Per the Liturgy of the Hours rules for memorials: Psalms and antiphons are taken from the current weekday of the four-week Psalter (sit for psalmody; say Glory to the Father at the end of each psalm). First reading from the current weekday; second reading and responsory from the Common of Holy Women (Religious) or the weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who crowned with the gift of true faith",
+              "Saint Elizabeth Ann Seton’s burning zeal to find you,",
+              "grant by her intercession and example",
+              "that we may always seek you with diligent love",
+              "and find you in daily service with sincere faith.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Make the sign of the cross at 'God, come to my assistance.' Stand for the introduction, hymn, Gospel canticle, intercessions, Our Father, and concluding prayer; sit for the psalmody and reading."
+          },
+          {
+            "type": "versicle",
+            "verse": "God, come to my assistance.",
+            "response": "Lord, make haste to help me. Glory to the Father, and to the Son, and to the Holy Spirit: as it was in the beginning, is now, and will be forever. Amen."
+          },
+          {
+            "type": "rubric",
+            "text": "Hymn, weekday psalmody, reading, responsory, and intercessions from the current weekday or Common of Holy Women (Religious). Make the sign of the cross at the beginning of the Canticle of Zechariah."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "The kingdom of heaven is like a merchant in search of fine pearls; when he finds one of great value, he goes and sells everything he has to buy it (Common of Holy Women)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who crowned with the gift of true faith",
+              "Saint Elizabeth Ann Seton’s burning zeal to find you,",
+              "grant by her intercession and example",
+              "that we may always seek you with diligent love",
+              "and find you in daily service with sincere faith.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "If no priest or deacon is present, close with: 'May the Lord bless us, protect us from all evil and bring us to everlasting life. Amen.' while making the sign of the cross."
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Observed at about 9 a.m. (Midmorning), noon (Midday), or 3 p.m. (Midafternoon). Psalms, antiphons, reading, and versicle come from the current weekday of the Psalter, followed by the Prayer of Saint Elizabeth Ann Seton."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Make the sign of the cross at 'God, come to my assistance.' Psalms and antiphons come from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Holy Women (Religious). Make the sign of the cross at the Canticle of Mary."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Many women have done admirable things, but you surpass them all (Common of Holy Women)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who crowned with the gift of true faith",
+              "Saint Elizabeth Ann Seton’s burning zeal to find you,",
+              "grant by her intercession and example",
+              "that we may always seek you with diligent love",
+              "and find you in daily service with sincere faith.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          },
+          {
+            "type": "rubric",
+            "text": "If no priest or deacon is present, close with 'May the Lord bless us...' while making the sign of the cross. Pray Night Prayer from the Ordinary before retiring."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jan_27_angela_merici",
+    "month": 1,
+    "day": 27,
+    "isAppendix": false,
+    "dateLabel": "January 27",
+    "title": "SAINT ANGELA MERICI",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Shared date on the Carmelite calendar with Saint Henry de Ossó y Cervelló. In the event of more than one Optional Memorial, you are free to choose.",
+    "biography": "Born at Desenzano del Garda in northern Italy around 1474, Angela Merici became a Franciscan tertiary and devoted herself to the Christian education of young girls. In 1535 at Brescia she founded the Company of Saint Ursula (the Ursulines), the first teaching congregation of women in the Church. She died on January 27, 1540, and was canonized in 1807.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; first reading from the weekday; second reading and responsory from the Common of Virgins or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "May the Virgin Saint Angela never fail to commend us",
+              "to your compassion, O Lord, we pray,",
+              "that, following the lessons of her charity and prudence,",
+              "we may hold fast to your teaching and express it in what we do.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Opening verse, hymn, and weekday psalmody from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Wise virgins, prepare your lamps: behold, the Bridegroom is coming; go out to meet him (Common of Virgins)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "May the Virgin Saint Angela never fail to commend us",
+              "to your compassion, O Lord, we pray,",
+              "that, following the lessons of her charity and prudence,",
+              "we may hold fast to your teaching and express it in what we do.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Weekday psalmody from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity (Common of Virgins)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "May the Virgin Saint Angela never fail to commend us",
+              "to your compassion, O Lord, we pray,",
+              "that, following the lessons of her charity and prudence,",
+              "we may hold fast to your teaching and express it in what we do.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feb_04_marie_eugene_grialou",
+    "month": 2,
+    "day": 4,
+    "isAppendix": false,
+    "dateLabel": "February 4",
+    "title": "BLESSED MARIE-EUGÈNE GRIALOU",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born Henri Grialou in Aubin, France, in 1894, he served in World War I before being ordained a priest in 1922. Entering the Discalced Carmelites under the name Marie-Eugène of the Child Jesus, he became a renowned spiritual master, author of 'I Want to See God', Definitor General, and founder of the Secular Institute of Notre-Dame de Vie. He died on March 27, 1967, and was beatified in Avignon in 2016.",
+    "commonRef": "From the common of pastors or of holy men and women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; readings from the weekday or Common of Pastors / Religious."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God, rich in mercy,",
+              "you gave Blessed Marie-Eugène of the Child Jesus",
+              "the grace and light to guide your people",
+              "along the paths of contemplative prayer and missionary witness",
+              "toward the fullness of Christ.",
+              "Grant us through his intercession",
+              "to grow in docility to the Holy Spirit",
+              "and to work, in faith, for the coming of your Kingdom.",
+              "",
+              "Through Jesus Christ, your Son, our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Well done, good and faithful servant; enter into the joy of your Lord (Common of Pastors)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God, rich in mercy,",
+              "you gave Blessed Marie-Eugène of the Child Jesus",
+              "the grace and light to guide your people",
+              "along the paths of contemplative prayer and missionary witness",
+              "toward the fullness of Christ.",
+              "Grant us through his intercession",
+              "to grow in docility to the Holy Spirit",
+              "and to work, in faith, for the coming of your Kingdom.",
+              "",
+              "Through Jesus Christ, your Son, our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Whoever serves me must follow me, and where I am, there also will my servant be (Common of Pastors)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God, rich in mercy,",
+              "you gave Blessed Marie-Eugène of the Child Jesus",
+              "the grace and light to guide your people",
+              "along the paths of contemplative prayer and missionary witness",
+              "toward the fullness of Christ.",
+              "Grant us through his intercession",
+              "to grow in docility to the Holy Spirit",
+              "and to work, in faith, for the coming of your Kingdom.",
+              "",
+              "Through Jesus Christ, your Son, our Lord,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_28_maria_felicia_chiquitunga",
+    "month": 4,
+    "day": 28,
+    "isAppendix": false,
+    "dateLabel": "April 28",
+    "title": "BLESSED MARIA FELICIA GUGGERI ECHEVERRIA",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Multiple Optional Memorials fall on April 28 (Bl. Maria Felicia, St. Peter Chanel, St. Louis de Montfort). You are free to choose.",
+    "biography": "Born in Villarrica, Paraguay, in 1925 and affectionately known as 'Chiquitunga,' Maria Felicia Guggiari Echeverría served tirelessly in Catholic Action among youth, the poor, and prisoners before entering the Discalced Carmelite monastery in Asunción in 1955 as Sister Maria Felicia of Jesus in the Blessed Sacrament. Radiating joy and offering her final illness in union with Christ, she died on April 28, 1959, and was beatified in 2018.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or weekday. During the Easter Season, add 'alleluia' where indicated."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who in the virgin Blessed Maria Felicia of Jesus",
+              "in the Blessed Sacrament",
+              "gave us an excellent witness of love towards your Son,",
+              "grant that, following her example,",
+              "we may live in the spirit of the beatitudes",
+              "and offer our lives for your glory and the salvation of the world.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "How beautiful is a chaste soul that radiates the light of charity (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who in the virgin Blessed Maria Felicia of Jesus",
+              "in the Blessed Sacrament",
+              "gave us an excellent witness of love towards your Son,",
+              "grant that, following her example,",
+              "we may live in the spirit of the beatitudes",
+              "and offer our lives for your glory and the salvation of the world.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who in the virgin Blessed Maria Felicia of Jesus",
+              "in the Blessed Sacrament",
+              "gave us an excellent witness of love towards your Son,",
+              "grant that, following her example,",
+              "we may live in the spirit of the beatitudes",
+              "and offer our lives for your glory and the salvation of the world.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_28_peter_chanel",
+    "month": 4,
+    "day": 28,
+    "isAppendix": false,
+    "dateLabel": "April 28",
+    "title": "SAINT PETER CHANEL",
+    "subtitle": "Priest and Martyr",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Multiple Optional Memorials fall on April 28 (Bl. Maria Felicia, St. Peter Chanel, St. Louis de Montfort). You are free to choose.",
+    "biography": "Born in France in 1803, Peter Chanel was ordained a diocesan priest and joined the Society of Mary (Marists). Sent as a missionary to Oceania in 1836, he labored humbly and patiently on the island of Futuna despite isolation and hostility. On April 28, 1841, he was martyred for the faith; shortly afterward the island embraced Christianity. He is the protomartyr of Oceania.",
+    "commonRef": "From the common of one martyr",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of One Martyr (in Easter Season)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who for the spreading of your Church",
+              "crowned Saint Peter Chanel with martyrdom,",
+              "grant that, in these days of paschal joy,",
+              "we may so celebrate the mysteries of Christ's Death and Resurrection",
+              "as to bear worthy witness to newness of life.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of One Martyr (in Easter Season)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Whoever loses his life for my sake will find it in eternal life (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who for the spreading of your Church",
+              "crowned Saint Peter Chanel with martyrdom,",
+              "grant that, in these days of paschal joy,",
+              "we may so celebrate the mysteries of Christ's Death and Resurrection",
+              "as to bear worthy witness to newness of life.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of One Martyr (in Easter Season)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "The saints shall rejoice in everlasting light; their glory shines before the Lamb (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who for the spreading of your Church",
+              "crowned Saint Peter Chanel with martyrdom,",
+              "grant that, in these days of paschal joy,",
+              "we may so celebrate the mysteries of Christ's Death and Resurrection",
+              "as to bear worthy witness to newness of life.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apr_28_louis_de_montfort",
+    "month": 4,
+    "day": 28,
+    "isAppendix": false,
+    "dateLabel": "April 28",
+    "title": "SAINT LOUIS DE MONTFORT",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Multiple Optional Memorials fall on April 28 (Bl. Maria Felicia, St. Peter Chanel, St. Louis de Montfort). You are free to choose.",
+    "biography": "Born in Montfort-la-Cane, France, in 1673 and ordained in 1700, Louis-Marie Grignion de Montfort preached parish missions across western France and wrote 'True Devotion to Mary.' He founded the Company of Mary (Montfort Missionaries) and the Daughters of Wisdom, fostering deep devotion to Jesus through Mary. He died at Saint-Laurent-sur-Sèvre on April 28, 1716, and was canonized in 1947.",
+    "commonRef": "From the common of pastors or of holy men and women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Pastors or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who willed to direct the steps of the priest Saint Louis",
+              "along the way of salvation and of the love of Christ,",
+              "in the company of the Blessed Virgin,",
+              "grant us, by his example,",
+              "that, meditating on the mysteries of your love,",
+              "we may strive tirelessly for the building up of your Church.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Well done, good and faithful servant; enter into the joy of your Lord (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who willed to direct the steps of the priest Saint Louis",
+              "along the way of salvation and of the love of Christ,",
+              "in the company of the Blessed Virgin,",
+              "grant us, by his example,",
+              "that, meditating on the mysteries of your love,",
+              "we may strive tirelessly for the building up of your Church.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Blessed is that servant whom the Lord finds watchful when he comes (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who willed to direct the steps of the priest Saint Louis",
+              "along the way of salvation and of the love of Christ,",
+              "in the company of the Blessed Virgin,",
+              "grant us, by his example,",
+              "that, meditating on the mysteries of your love,",
+              "we may strive tirelessly for the building up of your Church.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_04_angel_maria_prat_companions",
+    "month": 5,
+    "day": 4,
+    "isAppendix": false,
+    "dateLabel": "May 4",
+    "title": "BLESSEDS ANGEL MARIA PRAT HOSTENCH, LUCAS PUJOL AND COMPANIONS",
+    "subtitle": "Priests and Martyrs",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Blessed Ángel María Prat Hostench (O. Carm., prior of Tàrrega), Blessed Lucas of Saint Joseph Tristany Pujol (O.C.D., martyred in Barcelona), and their companion Carmelite friars and nuns gave their lives during the religious persecution in Spain (1936–1939). Steadfast in prayer and forgiving their persecutors while invoking Christ and Our Lady of Mount Carmel, they united both branches of Carmel in martyrdom.",
+    "commonRef": "From the common of several martyrs",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Several Martyrs (in Easter Season)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty and merciful God,",
+              "who granted the priests Blesseds Angel Mary, Luke of Saint Joseph,",
+              "and their companions",
+              "the grace of reaching the summit of Mount Carmel through martyrdom,",
+              "grant, we pray, through their intercession,",
+              "that we may always live with wisdom and zeal,",
+              "bearing witness to the kingly majesty of Christ.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Several Martyrs."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Blessed are those who are persecuted for righteousness' sake, for theirs is the kingdom of heaven (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty and merciful God,",
+              "who granted the priests Blesseds Angel Mary, Luke of Saint Joseph,",
+              "and their companions",
+              "the grace of reaching the summit of Mount Carmel through martyrdom,",
+              "grant, we pray, through their intercession,",
+              "that we may always live with wisdom and zeal,",
+              "bearing witness to the kingly majesty of Christ.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Several Martyrs."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Precious in the eyes of the Lord is the death of his faithful ones (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty and merciful God,",
+              "who granted the priests Blesseds Angel Mary, Luke of Saint Joseph,",
+              "and their companions",
+              "the grace of reaching the summit of Mount Carmel through martyrdom,",
+              "grant, we pray, through their intercession,",
+              "that we may always live with wisdom and zeal,",
+              "bearing witness to the kingly majesty of Christ.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_22_rita_of_cascia",
+    "month": 5,
+    "day": 22,
+    "isAppendix": false,
+    "dateLabel": "May 22",
+    "title": "SAINT RITA OF CASCIA",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Shared date on the Carmelite calendar with Saint Joachina de Vedruna. In the event of more than one Optional Memorial, you are free to choose.",
+    "biography": "Born in Roccaporena near Cascia, Italy, in 1381, Margherita Lotti married at a young age and endured severe trials with patience and prayer, helping reconcile bitter family feuds after the death of her husband and sons. Later admitted to the Augustinian monastery of Saint Mary Magdalene in Cascia, she bore a thorn-like wound on her forehead uniting her with the Passion of Christ. She died on May 22, 1457, and was canonized in 1900.",
+    "commonRef": "From the common of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Women (Religious) or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Bestow on us, we pray, O Lord,",
+              "the wisdom and strength of the Cross,",
+              "with which you were pleased to endow Saint Rita,",
+              "so that, suffering in every tribulation with Christ,",
+              "we may participate ever more deeply in his Paschal Mystery.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Whoever wishes to come after me must deny himself, take up his cross, and follow me (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Bestow on us, we pray, O Lord,",
+              "the wisdom and strength of the Cross,",
+              "with which you were pleased to endow Saint Rita,",
+              "so that, suffering in every tribulation with Christ,",
+              "we may participate ever more deeply in his Paschal Mystery.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "She stretched out her hand to the poor and opened her arms to the needy (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Bestow on us, we pray, O Lord,",
+              "the wisdom and strength of the Cross,",
+              "with which you were pleased to endow Saint Rita,",
+              "so that, suffering in every tribulation with Christ,",
+              "we may participate ever more deeply in his Paschal Mystery.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_24_bede_the_venerable",
+    "month": 5,
+    "day": 24,
+    "isAppendix": false,
+    "dateLabel": "May 24",
+    "title": "SAINT BEDE THE VENERABLE",
+    "subtitle": "Priest and Doctor of the Church",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on May 24 in the Carmelite Calendar (May 25 is Saint Mary Magdalene de' Pazzi). Shared with Saint Gregory VII; you are free to choose.",
+    "biography": "Born in Northumbria, England, around 673 and entrusted at age seven to the Benedictine monastery of Wearmouth-Jarrow, Bede spent his life in prayer, teaching, Scripture commentary, and historical writing—most notably the 'Ecclesiastical History of the English People.' He died in 735 and was declared a Doctor of the Church by Pope Leo XIII in 1899.",
+    "commonRef": "From the common of doctors of the Church",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Doctors of the Church or weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who bring light to your Church",
+              "through the learning of the priest Saint Bede,",
+              "mercifully grant that your servants",
+              "may always be enlightened by his wisdom",
+              "and helped by his merits.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Doctors of the Church."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Those who are wise will shine like the brightness of the firmament, and those who lead many to justice like the stars forever (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who bring light to your Church",
+              "through the learning of the priest Saint Bede,",
+              "mercifully grant that your servants",
+              "may always be enlightened by his wisdom",
+              "and helped by his merits.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Doctors of the Church."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Great will be their reward in the kingdom of heaven who observe and teach God's commands (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who bring light to your Church",
+              "through the learning of the priest Saint Bede,",
+              "mercifully grant that your servants",
+              "may always be enlightened by his wisdom",
+              "and helped by his merits.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_24_gregory_vii",
+    "month": 5,
+    "day": 24,
+    "isAppendix": false,
+    "dateLabel": "May 24",
+    "title": "SAINT GREGORY VII",
+    "subtitle": "Pope",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on May 24 in the Carmelite Calendar (May 25 is Saint Mary Magdalene de' Pazzi). Shared with Saint Bede the Venerable; you are free to choose.",
+    "biography": "Born Hildebrand in Tuscany around 1020 and formed in Benedictine monasticism, he became a tireless reformer of the Church and was elected Pope Gregory VII in 1073. He defended the freedom of the Church and promoted spiritual renewal among the clergy. Driven into exile, he died at Salerno on May 25, 1085, saying: 'I have loved justice and hated iniquity; therefore I die in exile.'",
+    "commonRef": "From the common of pastors (for a pope)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Pastors (For a Pope) or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who made the bishop Saint Gregory VII",
+              "an outstanding champion of your Church's freedom,",
+              "grant that, through his intercession,",
+              "we may be freed from every bond of error",
+              "and firmly resist all that does us harm.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "I will appoint you as shepherd over my flock, and you shall feed my sheep in truth and justice (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who made the bishop Saint Gregory VII",
+              "an outstanding champion of your Church's freedom,",
+              "grant that, through his intercession,",
+              "we may be freed from every bond of error",
+              "and firmly resist all that does us harm.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Simon Peter, do you love me? Feed my lambs, feed my sheep (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who made the bishop Saint Gregory VII",
+              "an outstanding champion of your Church's freedom,",
+              "grant that, through his intercession,",
+              "we may be freed from every bond of error",
+              "and firmly resist all that does us harm.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may_29_paul_vi",
+    "month": 5,
+    "day": 29,
+    "isAppendix": false,
+    "dateLabel": "May 29",
+    "title": "SAINT PAUL VI",
+    "subtitle": "Pope",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Shared date on the Carmelite calendar with Blessed Elia of Saint Clement. In the event of more than one Optional Memorial, you are free to choose.",
+    "biography": "Born Giovanni Battista Montini in Concesio, Italy, in 1897, he served the Holy See and later as Archbishop of Milan before his election as Pope Paul VI in 1963. He guided the Second Vatican Council to its completion, oversaw the renewal of the liturgy, championed Catholic social teaching and ecumenical dialogue, and died on August 6, 1978. He was canonized on October 14, 2018.",
+    "commonRef": "From the common of pastors (for a pope)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Pastors (For a Pope) or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who entrusted the governance of your Church",
+              "to Pope Saint Paul VI,",
+              "and made him a wondrous witness of Christ's Gospel",
+              "and the builder of a civilization of love,",
+              "grant, we pray, that, enlightened by his teaching,",
+              "we may work together to expand your kingdom in the hearts of all.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "A faithful shepherd gives his life for his sheep and leads them in the way of peace (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who entrusted the governance of your Church",
+              "to Pope Saint Paul VI,",
+              "and made him a wondrous witness of Christ's Gospel",
+              "and the builder of a civilization of love,",
+              "grant, we pray, that, enlightened by his teaching,",
+              "we may work together to expand your kingdom in the hearts of all.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Blessed are you, Simon Peter: upon this rock I will build my Church (alleluia)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who entrusted the governance of your Church",
+              "to Pope Saint Paul VI,",
+              "and made him a wondrous witness of Christ's Gospel",
+              "and the builder of a civilization of love,",
+              "grant, we pray, that, enlightened by his teaching,",
+              "we may work together to expand your kingdom in the hearts of all.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jun_26_maria_giuseppina_catanea",
+    "month": 6,
+    "day": 26,
+    "isAppendix": false,
+    "dateLabel": "June 26",
+    "title": "BLESSED MARIA GIUSEPPINA CATANEA",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born Giuseppina Catanea in Naples in 1894, she entered the Discalced Carmelite community at Ponti Rossi in 1918, taking the name Maria Giuseppina of Jesus Crucified. Stricken with severe spinal paralysis, she offered her sufferings for priests and the Church until her sudden cure on June 26, 1922, through the intercession of Saint Francis Xavier. Later elected prioress, she counseled countless clergy and laypeople until her death on March 14, 1948, and was beatified in Naples in 2008.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God, lover of innocence and purity,",
+              "who filled the virgin Blessed Maria Giuseppina of Jesus Crucified",
+              "with ardent love for your Son crucified and risen,",
+              "grant through her intercession",
+              "that we may bear our daily crosses with faith",
+              "and seek your glory in humble service.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Wise virgins, prepare your lamps: behold, the Bridegroom is coming; go out to meet him (Common of Virgins)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God, lover of innocence and purity,",
+              "who filled the virgin Blessed Maria Giuseppina of Jesus Crucified",
+              "with ardent love for your Son crucified and risen,",
+              "grant through her intercession",
+              "that we may bear our daily crosses with faith",
+              "and seek your glory in humble service.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity (Common of Virgins)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Lord God, lover of innocence and purity,",
+              "who filled the virgin Blessed Maria Giuseppina of Jesus Crucified",
+              "with ardent love for your Son crucified and risen,",
+              "grant through her intercession",
+              "that we may bear our daily crosses with faith",
+              "and seek your glory in humble service.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_10_henry",
+    "month": 7,
+    "day": 10,
+    "isAppendix": false,
+    "dateLabel": "July 10",
+    "title": "SAINT HENRY",
+    "subtitle": "Holy Man",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on July 10 in the Carmelite Calendar (July 13 is Saint Teresa Fernández Solar).",
+    "biography": "Born in Bavaria in 973 and crowned Holy Roman Emperor in 1014, Saint Henry II governed with justice and deep Christian faith. Together with his wife, Saint Cunegunda, he endowed churches, founded the diocese of Bamberg, and promoted monastic reform throughout Europe. He died on July 13, 1024, and was canonized in 1146.",
+    "commonRef": "From the common of holy men and women",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Men and Women or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, whose abundant grace prepared Saint Henry",
+              "to be raised by you in a wonderful way",
+              "from the cares of earthly rule to heavenly realms,",
+              "grant, we pray, through his intercession,",
+              "that amid the uncertainties of this world",
+              "we may hasten towards you with minds made pure.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Well done, good and faithful servant; because you have been faithful in small matters, enter into the joy of your Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, whose abundant grace prepared Saint Henry",
+              "to be raised by you in a wonderful way",
+              "from the cares of earthly rule to heavenly realms,",
+              "grant, we pray, through his intercession,",
+              "that amid the uncertainties of this world",
+              "we may hasten towards you with minds made pure.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Blessed are those who hunger and thirst for holiness, for they shall be satisfied."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, whose abundant grace prepared Saint Henry",
+              "to be raised by you in a wonderful way",
+              "from the cares of earthly rule to heavenly realms,",
+              "grant, we pray, through his intercession,",
+              "that amid the uncertainties of this world",
+              "we may hasten towards you with minds made pure.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_12_louis_and_zelie_martin",
+    "month": 7,
+    "day": 12,
+    "isAppendix": false,
+    "dateLabel": "July 12",
+    "title": "SAINTS LOUIS MARTIN AND MARIE AZÉLIE GUÉRIN",
+    "subtitle": "Holy Man and Holy Woman (Married Couple)",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Louis Martin (1823–1894), a watchmaker, and Marie-Azélie ('Zélie') Guérin (1831–1877), a skilled lacemaker of Alençon, France, married on July 13, 1858. Raising nine children—five daughters who entered religious life, including Saint Thérèse of the Child Jesus—they sanctified daily family life through Eucharist, charity to the poor, and steadfast faith through bereavement and illness. They were canonized together in 2015.",
+    "commonRef": "From the common of holy men and women",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Men and Women or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who graciously called Saints Louis and Zélie Martin",
+              "to live out the vocation of Christian marriage and family life,",
+              "grant through their intercession",
+              "that, by following their example of love, prayer, and mutual support,",
+              "we may come to share in eternal joy.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Let your light shine before others, so that they may see your good works and glorify your heavenly Father."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who graciously called Saints Louis and Zélie Martin",
+              "to live out the vocation of Christian marriage and family life,",
+              "grant through their intercession",
+              "that, by following their example of love, prayer, and mutual support,",
+              "we may come to share in eternal joy.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "The souls of the just are in the hand of God, and they are at peace."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who graciously called Saints Louis and Zélie Martin",
+              "to live out the vocation of Christian marriage and family life,",
+              "grant through their intercession",
+              "that, by following their example of love, prayer, and mutual support,",
+              "we may come to share in eternal joy.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_18_apollinaris",
+    "month": 7,
+    "day": 18,
+    "isAppendix": false,
+    "dateLabel": "July 18",
+    "title": "SAINT APOLLINARIS",
+    "subtitle": "Bishop and Martyr",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on July 18 in the Carmelite Calendar (July 20 is the Feast of Saint Elijah). Shared with Saint Camillus de Lellis; you are free to choose.",
+    "biography": "Saint Apollinaris was the first bishop of Ravenna in northern Italy and suffered martyrdom while faithfully shepherding the flock entrusted to him by Christ. Widely venerated in both East and West from early Christian centuries, his basilica at Classe stands as a lasting witness to his apostolic preaching and martyrdom.",
+    "commonRef": "From the common of one martyr or of pastors",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of One Martyr or Common of Pastors."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Direct your faithful, Lord, we pray,",
+              "who are multiplied by the death of your martyrs,",
+              "to a constant following of the truth,",
+              "so that, through the intercession of Saint Apollinaris,",
+              "whom we celebrate today,",
+              "they may joyfully bear witness to your name.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of One Martyr."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Whoever loses his life for my sake will save it for eternal life."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Direct your faithful, Lord, we pray,",
+              "who are multiplied by the death of your martyrs,",
+              "to a constant following of the truth,",
+              "so that, through the intercession of Saint Apollinaris,",
+              "whom we celebrate today,",
+              "they may joyfully bear witness to your name.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of One Martyr."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "This saint fought to the death for the law of his God and did not fear the words of the wicked."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Direct your faithful, Lord, we pray,",
+              "who are multiplied by the death of your martyrs,",
+              "to a constant following of the truth,",
+              "so that, through the intercession of Saint Apollinaris,",
+              "whom we celebrate today,",
+              "they may joyfully bear witness to your name.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_18_camillus_de_lellis",
+    "month": 7,
+    "day": 18,
+    "isAppendix": false,
+    "dateLabel": "July 18",
+    "title": "SAINT CAMILLUS DE LELLIS",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Shared on July 18 with Saint Apollinaris. In the event of more than one Optional Memorial, you are free to choose.",
+    "biography": "Born in Bucchianico, Italy, in 1550, Camillus de Lellis lived a turbulent youth as a soldier until a conversion at age twenty-five led him to care for the incurably sick in Rome. Ordained a priest, he founded the Ministers of the Infirm (Camillians) to serve the sick with tender maternal care as if serving Christ himself. He died in Rome on July 14, 1614, and is patron of the sick, nurses, and hospitals.",
+    "commonRef": "From the common of holy men and women (for those who worked for the sick and underprivileged)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Men and Women (Works of Mercy) or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who raised up Saint Camillus",
+              "to a singular grace of charity for the sick,",
+              "pour out upon us, by his merits,",
+              "the spirit of your love,",
+              "so that, serving you in our brothers and sisters,",
+              "we may safely reach you at the hour of our death.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "As often as you did it for one of the least of my brothers and sisters, you did it for me, says the Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who raised up Saint Camillus",
+              "to a singular grace of charity for the sick,",
+              "pour out upon us, by his merits,",
+              "the spirit of your love,",
+              "so that, serving you in our brothers and sisters,",
+              "we may safely reach you at the hour of our death.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, you who are blessed by my Father: I was sick and you visited me."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who raised up Saint Camillus",
+              "to a singular grace of charity for the sick,",
+              "pour out upon us, by his merits,",
+              "the spirit of your love,",
+              "so that, serving you in our brothers and sisters,",
+              "we may safely reach you at the hour of our death.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_19_bridget",
+    "month": 7,
+    "day": 19,
+    "isAppendix": false,
+    "dateLabel": "July 19",
+    "title": "SAINT BRIDGET",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on July 19 in the Carmelite Calendar (July 23 is Our Lady, Mother of Divine Grace).",
+    "biography": "Born in Sweden in 1303, Bridget married Ulf Gudmarsson and raised eight children, including Saint Catherine of Sweden. After her husband's death she founded the Order of the Most Holy Savior (Bridgettines) at Vadstena and traveled to Rome, where she practiced works of mercy, received mystical revelations of Christ's Passion, and prayed for the renewal of the Church. She died in Rome on July 23, 1373, and is co-patron of Europe.",
+    "commonRef": "From the common of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Women (Religious) or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who guided Saint Bridget of Sweden",
+              "along different paths of life",
+              "and wondrously taught her the wisdom of the Cross",
+              "as she contemplated the Passion of your Son,",
+              "grant us, we pray, that, walking worthily in our vocation,",
+              "we may seek you in all things.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Whoever does the will of my heavenly Father is my brother and sister and mother."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who guided Saint Bridget of Sweden",
+              "along different paths of life",
+              "and wondrously taught her the wisdom of the Cross",
+              "as she contemplated the Passion of your Son,",
+              "grant us, we pray, that, walking worthily in our vocation,",
+              "we may seek you in all things.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "She has opened her heart to wisdom and sought the Lord through every season of life."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who guided Saint Bridget of Sweden",
+              "along different paths of life",
+              "and wondrously taught her the wisdom of the Cross",
+              "as she contemplated the Passion of your Son,",
+              "grant us, we pray, that, walking worthily in our vocation,",
+              "we may seek you in all things.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jul_24_charbel_makhluf",
+    "month": 7,
+    "day": 24,
+    "isAppendix": false,
+    "dateLabel": "July 24",
+    "title": "SAINT CHARBEL MAKHLUF",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Multiple Optional Memorials fall on July 24 (Bl. Maria Pilar Martínez García & Companions, Bl. Maria Mercedes Prat, St. Charbel Makhluf). You are free to choose.",
+    "biography": "Born Youssef Antoun Makhlouf in Bekaa Kafra, Lebanon, in 1828, he entered the Lebanese Maronite Order at Annaya and was ordained a priest in 1859. In 1875 he withdrew to a nearby hermitage, where he spent twenty-three years in extreme austerity, silence, and deep Eucharistic devotion. He died on December 24, 1898, and was canonized in 1977.",
+    "commonRef": "From the common of pastors or of holy men and women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Pastors or Common of Holy Men and Women (Religious)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who called the priest Saint Sharbel Makhluf",
+              "to the solitary combat of the desert",
+              "and imbued him with all manner of devotion,",
+              "grant us, we pray,",
+              "that, being made imitators of the Lord’s Passion,",
+              "we may merit to be co-heirs of his Kingdom.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors / Religious."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Whoever leaves everything for my sake will receive a hundredfold and inherit eternal life."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who called the priest Saint Sharbel Makhluf",
+              "to the solitary combat of the desert",
+              "and imbued him with all manner of devotion,",
+              "grant us, we pray,",
+              "that, being made imitators of the Lord’s Passion,",
+              "we may merit to be co-heirs of his Kingdom.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors / Religious."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Well done, good and faithful servant; enter into the joy of your Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who called the priest Saint Sharbel Makhluf",
+              "to the solitary combat of the desert",
+              "and imbued him with all manner of devotion,",
+              "grant us, we pray,",
+              "that, being made imitators of the Lord’s Passion,",
+              "we may merit to be co-heirs of his Kingdom.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aug_03_sixtus_ii_and_companions",
+    "month": 8,
+    "day": 3,
+    "isAppendix": false,
+    "dateLabel": "August 3",
+    "title": "SAINT SIXTUS II AND COMPANIONS",
+    "subtitle": "Pope and Martyrs",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on August 3 in the Carmelite Calendar (August 7 is Saint Albert of Trapani). Shared with Saint Cajetan; you are free to choose.",
+    "biography": "Elected Bishop of Rome in 257 during Emperor Valerian's persecution, Pope Saint Sixtus II was apprehended on August 6, 258, while celebrating the sacred mysteries in the catacomb of Praetextatus and was beheaded together with four of his deacons (Januarius, Vincent, Magnus, and Stephen), soon followed by Saint Lawrence.",
+    "commonRef": "From the common of several martyrs",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Several Martyrs or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "By the power of the Holy Spirit, we pray, almighty God,",
+              "make us docile in believing the faith",
+              "and courageous in confessing it,",
+              "just as you granted Saint Sixtus and his companions",
+              "that they might lay down their lives",
+              "for the sake of your word and in witness to Jesus.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Several Martyrs."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Even the hairs of your head are all counted; do not be afraid."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "By the power of the Holy Spirit, we pray, almighty God,",
+              "make us docile in believing the faith",
+              "and courageous in confessing it,",
+              "just as you granted Saint Sixtus and his companions",
+              "that they might lay down their lives",
+              "for the sake of your word and in witness to Jesus.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Several Martyrs."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Their souls are in heaven, for they followed in the footsteps of Christ."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "By the power of the Holy Spirit, we pray, almighty God,",
+              "make us docile in believing the faith",
+              "and courageous in confessing it,",
+              "just as you granted Saint Sixtus and his companions",
+              "that they might lay down their lives",
+              "for the sake of your word and in witness to Jesus.",
+              "",
+              "Who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aug_03_cajetan",
+    "month": 8,
+    "day": 3,
+    "isAppendix": false,
+    "dateLabel": "August 3",
+    "title": "SAINT CAJETAN",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on August 3 in the Carmelite Calendar (August 7 is Saint Albert of Trapani). Shared with Saint Sixtus II & Companions; you are free to choose.",
+    "biography": "Born in Vicenza, Italy, in 1480, Cajetan of Thiene studied law at Padua before being ordained a priest in 1516. Deeply dedicated to the renewal of clerical life and care for the poor and sick, in 1524 he co-founded the Congregation of Clerics Regular (Theatines) with complete trust in Divine Providence. He died in Naples on August 7, 1547.",
+    "commonRef": "From the common of pastors or of holy men and women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Pastors or Common of Holy Men and Women (Religious)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who endowed the priest Saint Cajetan",
+              "with the grace of imitating the apostolic way of life,",
+              "grant us, through his example and intercession,",
+              "to trust in you at all times",
+              "and to seek unceasingly your Kingdom.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Seek first the kingdom of God and his righteousness, and all these things will be given you besides."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who endowed the priest Saint Cajetan",
+              "with the grace of imitating the apostolic way of life,",
+              "grant us, through his example and intercession,",
+              "to trust in you at all times",
+              "and to seek unceasingly your Kingdom.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Well done, good and faithful servant; enter into the joy of your Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who endowed the priest Saint Cajetan",
+              "with the grace of imitating the apostolic way of life,",
+              "grant us, through his example and intercession,",
+              "to trust in you at all times",
+              "and to seek unceasingly your Kingdom.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aug_23_louis_of_france",
+    "month": 8,
+    "day": 23,
+    "isAppendix": false,
+    "dateLabel": "August 23",
+    "title": "SAINT LOUIS",
+    "subtitle": "Holy Man",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on August 23 in the Carmelite Calendar (August 25 is Saint Mariam of Jesus Crucified). Shared with Saint Joseph Calasanz and Saint Rose of Lima; you are free to choose.",
+    "biography": "Born in 1214, King Louis IX of France ruled with integrity, peace, and care for the poor, guided by his mother Blanche of Castile and Franciscan spiritual ideals. A devout lover of the Eucharist and protector of religious orders—welcoming Carmelites returning from Mount Carmel to France—he died near Tunis on August 25, 1270, and was canonized in 1297.",
+    "commonRef": "From the common of holy men and women",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Men and Women or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who brought Saint Louis",
+              "from the cares of earthly rule to the glory of a heavenly realm,",
+              "grant, we pray, through his intercession,",
+              "that, by fulfilling our duties on earth,",
+              "we may seek out your eternal Kingdom.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Well done, good and faithful servant; enter into the joy of your Lord."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who brought Saint Louis",
+              "from the cares of earthly rule to the glory of a heavenly realm,",
+              "grant, we pray, through his intercession,",
+              "that, by fulfilling our duties on earth,",
+              "we may seek out your eternal Kingdom.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Blessed are those who do justice and show mercy, for they shall inherit the kingdom."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who brought Saint Louis",
+              "from the cares of earthly rule to the glory of a heavenly realm,",
+              "grant, we pray, through his intercession,",
+              "that, by fulfilling our duties on earth,",
+              "we may seek out your eternal Kingdom.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aug_23_joseph_calasanz",
+    "month": 8,
+    "day": 23,
+    "isAppendix": false,
+    "dateLabel": "August 23",
+    "title": "SAINT JOSEPH CALASANZ",
+    "subtitle": "Priest",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on August 23 in the Carmelite Calendar (August 25 is Saint Mariam of Jesus Crucified). Shared with Saint Louis and Saint Rose of Lima; you are free to choose.",
+    "biography": "Born in Aragon, Spain, in 1556 and ordained a priest in 1583, Joseph Calasanz moved to Rome where he was deeply moved by poor street children lacking schooling. In 1597 he opened Europe's first free public school and founded the Piarists (Clerics Regular of the Pious Schools). Patient under severe trials, he died in Rome on August 25, 1648.",
+    "commonRef": "From the common of holy men and women (educators) or of pastors",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Men and Women (Educators) or Common of Pastors."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who adorned the priest Saint Joseph Calasanz",
+              "with such charity and patience",
+              "that he labored tirelessly to educate children",
+              "and endow them with every virtue,",
+              "grant, we pray, that we, who venerate him as a teacher of wisdom,",
+              "may constantly imitate him in word and work.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women (Educators)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Let the children come to me, says the Lord, for the kingdom of God belongs to such as these."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who adorned the priest Saint Joseph Calasanz",
+              "with such charity and patience",
+              "that he labored tirelessly to educate children",
+              "and endow them with every virtue,",
+              "grant, we pray, that we, who venerate him as a teacher of wisdom,",
+              "may constantly imitate him in word and work.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Men and Women (Educators)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Great will be their reward in the kingdom of heaven who live and teach the commandments of God."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who adorned the priest Saint Joseph Calasanz",
+              "with such charity and patience",
+              "that he labored tirelessly to educate children",
+              "and endow them with every virtue,",
+              "grant, we pray, that we, who venerate him as a teacher of wisdom,",
+              "may constantly imitate him in word and work.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aug_23_rose_of_lima",
+    "month": 8,
+    "day": 23,
+    "isAppendix": false,
+    "dateLabel": "August 23",
+    "title": "SAINT ROSE OF LIMA",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Multiple Optional Memorials fall on August 23 (St. Louis, St. Joseph Calasanz, St. Rose of Lima). You are free to choose.",
+    "biography": "Born Isabel Flores de Oliva in Lima, Peru, in 1586, she took Saint Catherine of Siena as her model and became a Dominican tertiary, living a life of prayer, penance, and loving service to the sick and indigenous poor in a small garden hut. She died on August 24, 1617, at age thirty-one, and in 1671 became the first canonized saint of the Americas.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, you set Saint Rose of Lima on fire with your love,",
+              "so that, secluded from the world",
+              "in the austerity of a life of penance,",
+              "she might give herself to you alone;",
+              "grant, we pray, that through her intercession,",
+              "we may tread the paths of life on earth",
+              "and drink freely of the torrent of your delights in heaven.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Wise virgins, prepare your lamps: behold, the Bridegroom is coming; go out to meet him (Common of Virgins)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, you set Saint Rose of Lima on fire with your love,",
+              "so that, secluded from the world",
+              "in the austerity of a life of penance,",
+              "she might give herself to you alone;",
+              "grant, we pray, that through her intercession,",
+              "we may tread the paths of life on earth",
+              "and drink freely of the torrent of your delights in heaven.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity (Common of Virgins)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, you set Saint Rose of Lima on fire with your love,",
+              "so that, secluded from the world",
+              "in the austerity of a life of penance,",
+              "she might give herself to you alone;",
+              "grant, we pray, that through her intercession,",
+              "we may tread the paths of life on earth",
+              "and drink freely of the torrent of your delights in heaven.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sep_18_robert_bellarmine",
+    "month": 9,
+    "day": 18,
+    "isAppendix": false,
+    "dateLabel": "September 18",
+    "title": "SAINT ROBERT BELLARMINE",
+    "subtitle": "Bishop and Doctor of the Church",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on September 18 in the Carmelite Calendar (September 17 is the Feast of Saint Albert of Jerusalem). Shared with Saint Hildegard; you are free to choose.",
+    "biography": "Born in Montepulciano, Italy, in 1542, Robert Bellarmine entered the Society of Jesus in 1560 and became one of the foremost theologians of the Counter-Reformation. Appointed Cardinal and Archbishop of Capua, he combined vast learning with pastoral charity and spiritual writings such as 'The Mind's Ascent to God.' He died in Rome on September 17, 1621, and was declared a Doctor of the Church in 1931.",
+    "commonRef": "From the common of pastors or of doctors of the Church",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Pastors or Common of Doctors of the Church."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who adorned the bishop Saint Robert Bellarmine",
+              "with wonderful learning and virtue",
+              "to vindicate the faith of your Church,",
+              "grant, through his intercession,",
+              "that in the integrity of that same faith",
+              "your people may always find joy.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Doctors / Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Those who are learned will shine like the brightness of heaven, and those who lead many to justice like the stars forever."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who adorned the bishop Saint Robert Bellarmine",
+              "with wonderful learning and virtue",
+              "to vindicate the faith of your Church,",
+              "grant, through his intercession,",
+              "that in the integrity of that same faith",
+              "your people may always find joy.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Doctors / Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "O Doctor of the Church, lover of God's law, pray for us to the Son of God."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who adorned the bishop Saint Robert Bellarmine",
+              "with wonderful learning and virtue",
+              "to vindicate the faith of your Church,",
+              "grant, through his intercession,",
+              "that in the integrity of that same faith",
+              "your people may always find joy.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sep_18_hildegard",
+    "month": 9,
+    "day": 18,
+    "isAppendix": false,
+    "dateLabel": "September 18",
+    "title": "SAINT HILDEGARD OF BINGEN",
+    "subtitle": "Virgin and Doctor of the Church",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on September 18 in the Carmelite Calendar (September 17 is the Feast of Saint Albert of Jerusalem). Shared with Saint Robert Bellarmine; you are free to choose.",
+    "biography": "Born in Bermersheim, Germany, in 1098, Hildegard entered Benedictine monastic life and founded the monasteries of Rupertsberg and Eibingen near Bingen. A visionary mystic, theologian, composer, and student of natural medicine, she wrote 'Scivias' and spoke boldly for Church reform. She died on September 17, 1179, and in 2012 Pope Benedict XVI canonized her and proclaimed her a Doctor of the Church.",
+    "commonRef": "From the common of virgins or of doctors of the Church",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or Common of Doctors of the Church."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who enlightened the virgin Saint Hildegard",
+              "with heavenly wisdom and prophetic light,",
+              "grant that, following her example and teaching,",
+              "we may discern your marvels in creation and Scripture",
+              "and glorify you in purity of heart.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins / Doctors of the Church."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Wisdom shines brightly and never fades; she is easily discerned by those who love her."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who enlightened the virgin Saint Hildegard",
+              "with heavenly wisdom and prophetic light,",
+              "grant that, following her example and teaching,",
+              "we may discern your marvels in creation and Scripture",
+              "and glorify you in purity of heart.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins / Doctors of the Church."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who enlightened the virgin Saint Hildegard",
+              "with heavenly wisdom and prophetic light,",
+              "grant that, following her example and teaching,",
+              "we may discern your marvels in creation and Scripture",
+              "and glorify you in purity of heart.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oct_30_maria_teresa_tauscher",
+    "month": 10,
+    "day": 30,
+    "isAppendix": false,
+    "dateLabel": "October 30",
+    "title": "BLESSED MARIA TERESA TAUSCHER",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born Anna Maria Tauscher van den Bosch in Sandow (modern Poland) in 1855 into a Lutheran pastor's family, she was received into the Catholic Church on October 30, 1888, after reading Saint Teresa of Ávila. Taking the name Maria Teresa of Saint Joseph, she founded the Carmelite Sisters of the Divine Heart of Jesus (DCJ) in 1891 to shelter neglected children and care for the elderly. She died on September 20, 1938, and was beatified in 2006.",
+    "commonRef": "From the common of virgins or of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty and merciful God,",
+              "you imbued Blessed Maria Teresa with a deep love",
+              "for the Sacred Heart of Jesus and a tireless zeal for souls;",
+              "grant, through her intercession,",
+              "that we may worthily share in Christ's mystery of redemption",
+              "and manifest his love to the world.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins / Holy Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Wise virgins, prepare your lamps: behold, the Bridegroom is coming; go out to meet him."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty and merciful God,",
+              "you imbued Blessed Maria Teresa with a deep love",
+              "for the Sacred Heart of Jesus and a tireless zeal for souls;",
+              "grant, through her intercession,",
+              "that we may worthily share in Christ's mystery of redemption",
+              "and manifest his love to the world.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins / Holy Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Almighty and merciful God,",
+              "you imbued Blessed Maria Teresa with a deep love",
+              "for the Sacred Heart of Jesus and a tireless zeal for souls;",
+              "grant, through her intercession,",
+              "that we may worthily share in Christ's mystery of redemption",
+              "and manifest his love to the world.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nov_05_francoise_damboise",
+    "month": 11,
+    "day": 5,
+    "isAppendix": false,
+    "dateLabel": "November 5",
+    "title": "BLESSED FRANÇOISE D'AMBOISE",
+    "subtitle": "Religious",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born in Thouars, France, in 1427, Françoise d'Amboise married Duke Peter II of Brittany and served the poor with humility and gentleness. Widowed in 1457, she collaborated with Blessed John Soreth to found the first monastery of Carmelite nuns in France at Bondon in 1463, entering the Order herself in 1468. She died in Nantes on November 4, 1485, and was beatified in 1863.",
+    "commonRef": "From the common of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Holy Women (Religious) or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "All-loving God,",
+              "you called Blessed Frances d’Amboise to seek your kingdom in this world",
+              "by serving Jesus Christ and his Blessed Mother.",
+              "With her prayers to give us courage,",
+              "help us to go forward with joyful hearts in the way of love.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "The kingdom of heaven is like a pearl of great price; whoever finds it sells all he has to buy it."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "All-loving God,",
+              "you called Blessed Frances d’Amboise to seek your kingdom in this world",
+              "by serving Jesus Christ and his Blessed Mother.",
+              "With her prayers to give us courage,",
+              "help us to go forward with joyful hearts in the way of love.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Many women have done admirable things, but you surpass them all."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "All-loving God,",
+              "you called Blessed Frances d’Amboise to seek your kingdom in this world",
+              "by serving Jesus Christ and his Blessed Mother.",
+              "With her prayers to give us courage,",
+              "help us to go forward with joyful hearts in the way of love.",
+              "",
+              "We ask this through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "one God, forever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nov_13_frances_xavier_cabrini",
+    "month": 11,
+    "day": 13,
+    "isAppendix": false,
+    "dateLabel": "November 13",
+    "title": "SAINT FRANCES XAVIER CABRINI",
+    "subtitle": "Virgin",
+    "rankCode": "M",
+    "rankLabel": "Obligatory Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born in Lombardy, Italy, in 1850, Maria Francesca Cabrini founded the Missionary Sisters of the Sacred Heart of Jesus in 1880. Sent to the United States by Pope Leo XIII in 1889, she established dozens of schools, hospitals, and orphanages for Italian immigrants and the poor across the Americas and Europe. She died in Chicago on December 22, 1917, and in 1946 became the first U.S. citizen to be canonized.",
+    "commonRef": "From the common of virgins or of holy women (religious)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Obligatory Memorial: Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or Common of Holy Women (Religious)."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father, who called Saint Frances Xavier Cabrini",
+              "from Italy to serve the immigrants of America,",
+              "by her example, teach us to have concern for the stranger,",
+              "the sick, and all those in need,",
+              "and by her prayers help us to see Christ",
+              "in all the men and women we meet.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Virgins / Holy Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "I was a stranger and you welcomed me; as often as you did it for the least of my brothers and sisters, you did it for me."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father, who called Saint Frances Xavier Cabrini",
+              "from Italy to serve the immigrants of America,",
+              "by her example, teach us to have concern for the stranger,",
+              "the sick, and all those in need,",
+              "and by her prayers help us to see Christ",
+              "in all the men and women we meet.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daytime_prayer",
+        "title": "Daytime Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms, antiphons, reading, and versicle from the current weekday of the Psalter, followed by the Prayer of Saint Frances Xavier Cabrini."
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; reading, responsory, and intercessions from the weekday or Common of Virgins / Holy Women."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "God our Father, who called Saint Frances Xavier Cabrini",
+              "from Italy to serve the immigrants of America,",
+              "by her example, teach us to have concern for the stranger,",
+              "the sick, and all those in need,",
+              "and by her prayers help us to see Christ",
+              "in all the men and women we meet.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nov_25_anne_of_jesus",
+    "month": 11,
+    "day": 25,
+    "isAppendix": false,
+    "dateLabel": "November 25",
+    "title": "BLESSED ANNE OF JESUS LOBERA TORRES",
+    "subtitle": "Virgin",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": null,
+    "biography": "Born Ana de Lobera y Torres in Medina del Campo, Spain, in 1545, she entered Saint Teresa's reformed Carmel at Ávila in 1570 and became one of the foundress's most trusted companions. She founded monasteries in Spain, France, and the Low Countries, preserved Saint Teresa's manuscripts, and received the dedication of Saint John of the Cross's 'Spiritual Canticle.' She died in Brussels on March 4, 1621, and was beatified by Pope Francis in 2024.",
+    "commonRef": "From the common of virgins",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; second reading and responsory from the Common of Virgins or current weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who gave Blessed Anne of Jesus",
+              "the grace of knowing the mystery of your Love,",
+              "revealed in Christ Jesus, your Son;",
+              "grant us, we pray, through her intercession,",
+              "that, loving you faithfully and above all things,",
+              "we may always be in communion with you and our brothers and sisters.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Wise virgins, prepare your lamps: behold, the Bridegroom is coming; go out to meet him."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who gave Blessed Anne of Jesus",
+              "the grace of knowing the mystery of your Love,",
+              "revealed in Christ Jesus, your Son;",
+              "grant us, we pray, through her intercession,",
+              "that, loving you faithfully and above all things,",
+              "we may always be in communion with you and our brothers and sisters.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "God, forever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter; remaining parts from the weekday or Common of Virgins."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Come, bride of Christ, receive the crown the Lord has prepared for you for all eternity."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who gave Blessed Anne of Jesus",
+              "the grace of knowing the mystery of your Love,",
+              "revealed in Christ Jesus, your Son;",
+              "grant us, we pray, through her intercession,",
+              "that, loving you faithfully and above all things,",
+              "we may always be in communion with you and our brothers and sisters.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you and the Holy Spirit,",
+              "God, forever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec_10_our_lady_of_loreto",
+    "month": 12,
+    "day": 10,
+    "isAppendix": false,
+    "dateLabel": "December 10",
+    "title": "OUR LADY OF LORETO",
+    "subtitle": "Blessed Virgin Mary",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Shared on December 10 with Saint Damasus I. In the event of more than one Optional Memorial, you are free to choose.",
+    "biography": "The Shrine of the Holy House of Loreto recalls the mystery of the Incarnation of the Eternal Word in the humble home of the Blessed Virgin Mary at Nazareth. Inscribed in the General Roman Calendar by Pope Francis in 2019, this Advent memorial contemplates Mary as Mother of the Savior and model of family holiness.",
+    "commonRef": "From the common of the Blessed Virgin Mary (in Advent)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter (Advent); second reading and responsory from the Common of the Blessed Virgin Mary or Advent weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who, fulfilling the promise made to our Fathers,",
+              "chose the Blessed Virgin Mary",
+              "to become the Mother of the Savior,",
+              "grant that we may follow her example,",
+              "for her humility was pleasing to you",
+              "and her obedience profitable to us.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current Advent weekday of the Psalter; remaining parts from the Advent weekday or Common of the Blessed Virgin Mary."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "Hail, Mary, full of grace, the Lord is with you; blessed are you among women."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who, fulfilling the promise made to our Fathers,",
+              "chose the Blessed Virgin Mary",
+              "to become the Mother of the Savior,",
+              "grant that we may follow her example,",
+              "for her humility was pleasing to you",
+              "and her obedience profitable to us.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current Advent weekday of the Psalter; remaining parts from the Advent weekday or Common of the Blessed Virgin Mary."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Blessed are you, O Virgin Mary, who believed that what was spoken to you by the Lord would be fulfilled."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "O God, who, fulfilling the promise made to our Fathers,",
+              "chose the Blessed Virgin Mary",
+              "to become the Mother of the Savior,",
+              "grant that we may follow her example,",
+              "for her humility was pleasing to you",
+              "and her obedience profitable to us.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dec_10_damasus_i",
+    "month": 12,
+    "day": 10,
+    "isAppendix": false,
+    "dateLabel": "December 10",
+    "title": "SAINT DAMASUS I",
+    "subtitle": "Pope",
+    "rankCode": "m",
+    "rankLabel": "Optional Memorial",
+    "transferRule": null,
+    "devotionalNotice": "Observed on December 10 in the Carmelite Calendar (December 11 is Saint Maria Maravillas). Shared with Our Lady of Loreto; you are free to choose.",
+    "biography": "Born around 305 and elected Bishop of Rome in 366, Pope Saint Damasus I defended Nicene orthodoxy, fostered the Latin liturgy, commissioned Saint Jerome to translate the Scriptures into the Latin Vulgate, and restored the tombs of the early martyrs in the Roman catacombs with poetic inscriptions. He died in Rome on December 11, 384.",
+    "commonRef": "From the common of pastors (for a pope)",
+    "crossReference": null,
+    "hours": [
+      {
+        "id": "office_of_readings",
+        "title": "Office of Readings",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current weekday of the Psalter (Advent); second reading and responsory from the Common of Pastors (For a Pope) or Advent weekday."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Grant, we pray, O Lord,",
+              "that we may constantly exalt the merits of your Martyrs,",
+              "whom Pope Saint Damasus so venerated and loved.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morning_prayer",
+        "title": "Morning Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current Advent weekday of the Psalter; remaining parts from the Advent weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF ZECHARIAH",
+            "label": "Ant.",
+            "text": "I will appoint you as shepherd over my flock, and you shall feed my sheep in truth."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Grant, we pray, O Lord,",
+              "that we may constantly exalt the merits of your Martyrs,",
+              "whom Pope Saint Damasus so venerated and loved.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evening_prayer",
+        "title": "Evening Prayer",
+        "blocks": [
+          {
+            "type": "rubric",
+            "text": "Psalms and antiphons from the current Advent weekday of the Psalter; remaining parts from the Advent weekday or Common of Pastors."
+          },
+          {
+            "type": "antiphon",
+            "section": "CANTICLE OF MARY",
+            "label": "Ant.",
+            "text": "Simon Peter, do you love me? Feed my lambs, feed my sheep."
+          },
+          {
+            "type": "prayer",
+            "label": "PRAYER",
+            "isAlternative": false,
+            "lines": [
+              "Grant, we pray, O Lord,",
+              "that we may constantly exalt the merits of your Martyrs,",
+              "whom Pope Saint Damasus so venerated and loved.",
+              "",
+              "Through our Lord Jesus Christ, your Son,",
+              "who lives and reigns with you in the unity of the Holy Spirit,",
+              "God, for ever and ever. Amen."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
