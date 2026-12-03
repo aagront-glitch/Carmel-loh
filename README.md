@@ -2,7 +2,7 @@
 
 **Daily Carmel Prayers** is an offline-first Android application built with Kotlin and Jetpack Compose for praying the **Discalced Carmelite Liturgy of the Hours**. It resolves proper Carmelite celebrations for any date, applies liturgical precedence and seasonal rules, and presents prayer texts in a calm, accessible reader.
 
-This project is brought to you by a volunteer member of the Secular Order of Dicalced Carmelites.
+This project is brought to you by a volunteer who is also a member of the Secular Order of Discalced Carmelites.
 
 ---
 
