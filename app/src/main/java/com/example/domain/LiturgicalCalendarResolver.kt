@@ -28,6 +28,7 @@ data class LiturgicalDayContext(
   val isSacredHeart: Boolean,
   val alleluiaRule: String,
   val commemorationRule: String?,
+  val universalCelebration: UniversalCelebration? = null,
 ) {
   val isLent: Boolean
     get() = season == LiturgicalSeason.LENT
@@ -125,6 +126,7 @@ data class CalendarDayCell(
   val dayNumber: Int?,
   val isToday: Boolean,
   val resolvedOffices: List<ResolvedOffice>,
+  val universalCelebration: UniversalCelebration? = null,
 )
 
 object LiturgicalCalendarResolver {
@@ -272,6 +274,7 @@ object LiturgicalCalendarResolver {
       isSacredHeart = isSacredHeart,
       alleluiaRule = alleluiaRule,
       commemorationRule = commemorationRule,
+      universalCelebration = GeneralCalendarCelebrations.forDate(date),
     )
   }
 
@@ -509,6 +512,7 @@ object LiturgicalCalendarResolver {
           dayNumber = day,
           isToday = date == today,
           resolvedOffices = resolvedByDay[day].orEmpty(),
+          universalCelebration = GeneralCalendarCelebrations.forDate(date),
         )
       )
     }

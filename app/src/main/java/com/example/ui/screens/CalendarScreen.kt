@@ -99,7 +99,7 @@ fun CalendarScreen(
       }
     } else {
       LazyColumn(
-        modifier = Modifier.widthIn(max = 640.dp).fillMaxSize(),
+        modifier = Modifier.widthIn(max = 640.dp).fillMaxSize().testTag("calendar_lazy_list"),
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
       ) {
@@ -196,6 +196,23 @@ private fun SelectedDateHeader(
             modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
           )
         }
+      }
+    }
+    val celebration = dayContext.universalCelebration
+    if (celebration != null) {
+      Surface(
+        color = MaterialTheme.colorScheme.tertiaryContainer,
+        shape = MaterialTheme.shapes.extraSmall,
+      ) {
+        Text(
+          text = "${celebration.rankLabel} • ${celebration.title}",
+          style = MaterialTheme.typography.labelMedium,
+          color = MaterialTheme.colorScheme.onTertiaryContainer,
+          modifier =
+            Modifier
+              .padding(horizontal = 8.dp, vertical = 4.dp)
+              .testTag("calendar_day_celebration_badge"),
+        )
       }
     }
     Text(
@@ -320,12 +337,19 @@ private fun CalendarDayCellView(
   }
 
   val semColors = LocalCarmelColors.current
+  val celebration = cell.universalCelebration
   val hasOffices = cell.resolvedOffices.isNotEmpty()
   val hasActiveOffices = cell.resolvedOffices.any { !it.isSuppressed }
+  val hasCarmelSolemnityOrFeast =
+    cell.resolvedOffices.any {
+      !it.isSuppressed &&
+        (it.office.rank == LiturgicalRank.SOLEMNITY || it.office.rank == LiturgicalRank.FEAST)
+    }
   val bgColor =
     when {
       isSelected -> MaterialTheme.colorScheme.primary
       hasActiveOffices -> MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f)
+      celebration != null -> MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.55f)
       hasOffices -> MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.7f)
       else -> Color.Transparent
     }
@@ -359,11 +383,15 @@ private fun CalendarDayCellView(
       style =
         MaterialTheme.typography.bodyMedium.copy(
           fontWeight =
-            if (isSelected || hasActiveOffices || cell.isToday) FontWeight.Bold else FontWeight.Normal
+            if (isSelected || hasActiveOffices || celebration != null || cell.isToday) {
+              FontWeight.Bold
+            } else {
+              FontWeight.Normal
+            }
         ),
       color = textColor,
     )
-    if (hasOffices) {
+    if (hasOffices || celebration != null) {
       Row(
         horizontalArrangement = Arrangement.spacedBy(3.dp),
         modifier = Modifier.padding(top = 2.dp),
@@ -393,6 +421,11 @@ private fun CalendarDayCellView(
           } else {
             Box(modifier = Modifier.size(6.dp).clip(CircleShape).background(dotColor))
           }
+        }
+        if (celebration != null && !hasCarmelSolemnityOrFeast) {
+          val dotColor =
+            if (isSelected) MaterialTheme.colorScheme.onPrimary else semColors.solemnityDot
+          Box(modifier = Modifier.size(6.dp).clip(CircleShape).background(dotColor))
         }
       }
     }

@@ -451,6 +451,18 @@ private fun OfficeHeaderSection(
           verticalArrangement = Arrangement.spacedBy(4.dp),
         ) {
           if (dayContext != null) {
+            val celebration = dayContext.universalCelebration
+            if (celebration != null) {
+              Text(
+                text = "${celebration.rankLabel.uppercase()} • ${celebration.title}",
+                style =
+                  MaterialTheme.typography.labelMedium.copy(
+                    fontSize = (13f * fontScale).sp,
+                    lineHeight = (18f * fontScale).sp,
+                  ),
+                color = MaterialTheme.colorScheme.onSurface,
+              )
+            }
             Text(
               text = "${dayContext.seasonLabel.uppercase()} • ${dayContext.alleluiaRule}",
               style =

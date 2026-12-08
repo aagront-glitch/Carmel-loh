@@ -75,12 +75,36 @@ fun HomeScreen(
     ) {
       item(key = "home_header") {
         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+          val celebration = uiState.todayDayContext.universalCelebration
+          val dateLine =
+            if (celebration != null) {
+              "${uiState.today.formattedFull().uppercase()} • ${celebration.rankLabel.uppercase()} • ${uiState.todayDayContext.seasonLabel.uppercase()}"
+            } else {
+              "${uiState.today.formattedFull().uppercase()} • ${uiState.todayDayContext.seasonLabel.uppercase()}"
+            }
           Text(
-            text =
-              "${uiState.today.formattedFull().uppercase()} • ${uiState.todayDayContext.seasonLabel.uppercase()}",
+            text = dateLine,
             style = MaterialTheme.typography.labelMedium,
             color = LocalCarmelColors.current.rubricText,
+            modifier = Modifier.testTag("home_date_label"),
           )
+          if (celebration != null) {
+            Surface(
+              color = MaterialTheme.colorScheme.tertiaryContainer,
+              shape = MaterialTheme.shapes.extraSmall,
+              modifier = Modifier.padding(top = 2.dp),
+            ) {
+              Text(
+                text = "${celebration.rankLabel} • ${celebration.title}",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onTertiaryContainer,
+                modifier =
+                  Modifier
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+                    .testTag("home_day_celebration_badge"),
+              )
+            }
+          }
           Text(
             text = stringResource(R.string.app_name),
             style = MaterialTheme.typography.displaySmall,

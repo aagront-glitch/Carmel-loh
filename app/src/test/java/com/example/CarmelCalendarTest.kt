@@ -1,6 +1,7 @@
 package com.example
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -9,6 +10,7 @@ import androidx.compose.ui.test.performScrollToKey
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.LiturgicalRepository
 import com.example.data.UserPreferencesRepository
+import com.example.domain.GeneralCalendarCelebrations
 import com.example.domain.LiturgicalCalendarResolver
 import com.example.domain.LiturgicalDate
 import com.example.domain.LiturgicalSeason
@@ -19,6 +21,7 @@ import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -52,10 +55,44 @@ class CarmelCalendarTest {
       }
     }
 
-    // Explicit user override: Nov 15 All Carmelite Souls is an Obligatory Memorial
-    val nov15 = offices.first { it.id == "nov_15_all_carmelite_souls" }
-    assertEquals(LiturgicalRank.MEMORIAL, nov15.rank)
-    assertEquals("Obligatory Memorial", nov15.rankLabel)
+    // Verify all Obligatory Memorials match the reference table
+    val expectedObligatoryIds = setOf(
+      "may_25_mary_magdalen_de_pazzi",
+      "jul_13_teresa_of_los_andes",
+      "jul_23_mother_of_divine_grace",
+      "aug_07_albert_of_trapani",
+      "aug_09_teresa_benedicta",
+      "aug_25_mary_of_jesus_crucified",
+      "sep_01_teresa_margaret_redi",
+      "nov_08_elizabeth_of_the_trinity",
+      "nov_13_frances_xavier_cabrini",
+      "nov_15_all_carmelite_souls",
+      "nov_19_raphael_kalinowski",
+      "dec_11_maria_maravillas_of_jesus",
+    )
+    val actualObligatory = offices.filter { !it.isAppendix && it.rank == LiturgicalRank.MEMORIAL }
+    assertEquals(expectedObligatoryIds, actualObligatory.map { it.id }.toSet())
+    assertTrue(actualObligatory.all { it.rankLabel == "Obligatory Memorial" })
+
+    // Verify corrected Optional Memorials match the reference table
+    val expectedOptionalIds = listOf(
+      "jun_07_anne_of_st_bartholomew",
+      "jun_14_elisha",
+      "jun_14_maria_candida",
+      "jul_17_teresa_of_st_augustine",
+      "sep_12_mary_of_jesus",
+      "nov_29_denis_and_redemptus",
+    )
+    for (optionalId in expectedOptionalIds) {
+      val office = offices.first { it.id == optionalId }
+      assertEquals(LiturgicalRank.OPTIONAL_MEMORIAL, office.rank)
+      assertEquals("Optional Memorial", office.rankLabel)
+    }
+    assertTrue(
+      offices
+        .filter { !it.isAppendix && it.rank == LiturgicalRank.OPTIONAL_MEMORIAL }
+        .all { it.rankLabel == "Optional Memorial" }
+    )
 
     // Pre-existing saints preserved untouched on their original dates
     assertEquals(1, offices.first { it.id == "jan_03_kuriakos_elias_chavara" }.month)
@@ -74,9 +111,6 @@ class CarmelCalendarTest {
 
     val apr28 = offices.filter { it.month == 4 && it.day == 28 }
     assertEquals(3, apr28.size)
-
-    val nov13 = offices.first { it.id == "nov_13_frances_xavier_cabrini" }
-    assertEquals(LiturgicalRank.MEMORIAL, nov13.rank)
 
     val aug26 = offices.first { it.month == 8 && it.day == 26 }
     assertEquals("oct_15_teresa_of_jesus", aug26.crossReference?.targetOfficeId)
@@ -270,5 +304,82 @@ class CarmelCalendarTest {
     composeRule.onNodeWithTag("calendar_month_grid").assertIsDisplayed()
     composeRule.onNodeWithTag("calendar_day_16").performClick()
     composeRule.onNodeWithTag("calendar_month_title").assertIsDisplayed()
+  }
+
+  @Test
+  fun universalis2026And2027_containsOnlyFeastsAndSolemnities() {
+    val celebrations2026 = GeneralCalendarCelebrations.allForYear(2026)
+    val celebrations2027 = GeneralCalendarCelebrations.allForYear(2027)
+
+    assertEquals(33, celebrations2026.size)
+    assertEquals(37, celebrations2027.size)
+    assertTrue(
+      (celebrations2026 + celebrations2027).all {
+        it.rank == LiturgicalRank.SOLEMNITY || it.rank == LiturgicalRank.FEAST
+      }
+    )
+
+    // Spot-check 2026 & 2027 Feasts and Solemnities
+    val dec08_2026 = LiturgicalCalendarResolver.describeDay(LiturgicalDate(2026, 12, 8)).universalCelebration
+    assertEquals(LiturgicalRank.SOLEMNITY, dec08_2026?.rank)
+    assertEquals("Solemnity", dec08_2026?.rankLabel)
+    assertEquals("The Immaculate Conception of the Blessed Virgin Mary", dec08_2026?.title)
+
+    val aug06_2026 = LiturgicalCalendarResolver.describeDay(LiturgicalDate(2026, 8, 6)).universalCelebration
+    assertEquals(LiturgicalRank.FEAST, aug06_2026?.rank)
+    assertEquals("Feast", aug06_2026?.rankLabel)
+
+    val apr05_2027 = LiturgicalCalendarResolver.describeDay(LiturgicalDate(2027, 4, 5)).universalCelebration
+    assertEquals(LiturgicalRank.SOLEMNITY, apr05_2027?.rank)
+    assertEquals("The Annunciation of the Lord", apr05_2027?.title)
+
+    val may31_2027 = LiturgicalCalendarResolver.describeDay(LiturgicalDate(2027, 5, 31)).universalCelebration
+    assertEquals(LiturgicalRank.FEAST, may31_2027?.rank)
+    assertEquals("The Visitation of the Blessed Virgin Mary", may31_2027?.title)
+
+    // Non-Feast/Solemnity dates and other years are excluded
+    assertNull(GeneralCalendarCelebrations.forDate(LiturgicalDate(2025, 12, 8)))
+    assertNull(GeneralCalendarCelebrations.forDate(LiturgicalDate(2028, 12, 8)))
+    assertNull(GeneralCalendarCelebrations.forDate(LiturgicalDate(2026, 11, 2)))
+    assertNull(GeneralCalendarCelebrations.forDate(LiturgicalDate(2026, 12, 7)))
+  }
+
+  @Test
+  fun ui_openingOnUniversalisSolemnityOrFeast_labelsDisplayedDate() {
+    val context = ApplicationProvider.getApplicationContext<android.content.Context>()
+    val viewModel =
+      CarmelViewModel(
+        liturgicalRepository = LiturgicalRepository(context),
+        preferencesRepository = UserPreferencesRepository(context),
+        initialToday = LiturgicalDate(2026, 12, 8),
+      )
+
+    composeRule.setContent {
+      DailyCarmelPrayersTheme {
+        DailyCarmelPrayersApp(viewModel = viewModel)
+      }
+    }
+
+    composeRule.waitUntil(timeoutMillis = 5_000) {
+      !viewModel.uiState.value.isLoading
+    }
+
+    composeRule
+      .onNodeWithTag("home_date_label")
+      .assertIsDisplayed()
+      .assertTextContains("SOLEMNITY", substring = true)
+    composeRule
+      .onNodeWithTag("home_day_celebration_badge")
+      .assertIsDisplayed()
+      .assertTextEquals("Solemnity • The Immaculate Conception of the Blessed Virgin Mary")
+
+    composeRule.onNodeWithTag("home_lazy_list").performScrollToKey("choose_particular_day")
+    composeRule.onNodeWithTag("open_calendar_button").assertIsDisplayed().performClick()
+    composeRule.onNodeWithTag("calendar_day_8").performClick()
+    composeRule.onNodeWithTag("calendar_lazy_list").performScrollToKey("selected_header")
+    composeRule
+      .onNodeWithTag("calendar_day_celebration_badge")
+      .assertIsDisplayed()
+      .assertTextEquals("Solemnity • The Immaculate Conception of the Blessed Virgin Mary")
   }
 }
