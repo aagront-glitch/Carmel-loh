@@ -224,7 +224,7 @@ fun ReaderScreen(
     ) {
       LazyColumn(
         state = listState,
-        modifier = Modifier.widthIn(max = 640.dp).fillMaxSize(),
+        modifier = Modifier.widthIn(max = 640.dp).fillMaxSize().testTag("reader_lazy_list"),
         contentPadding = PaddingValues(horizontal = 20.dp, vertical = 18.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp),
       ) {

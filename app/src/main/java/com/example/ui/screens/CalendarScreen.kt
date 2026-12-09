@@ -8,6 +8,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -432,13 +434,14 @@ private fun CalendarDayCellView(
   }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun CalendarLegendRow() {
   val semColors = LocalCarmelColors.current
-  Row(
+  FlowRow(
     modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
     horizontalArrangement = Arrangement.spacedBy(12.dp),
-    verticalAlignment = Alignment.CenterVertically,
+    verticalArrangement = Arrangement.spacedBy(4.dp),
   ) {
     LegendItem(color = semColors.solemnityDot, label = stringResource(R.string.calendar_legend_solemnity))
     LegendItem(color = semColors.memorialDot, label = stringResource(R.string.calendar_legend_memorial))
