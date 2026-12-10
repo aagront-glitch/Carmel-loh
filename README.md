@@ -4,7 +4,7 @@
 
 This project is brought to you by a volunteer who is also a member of the Secular Order of Discalced Carmelites.
 
-This software is available in testing via Google Play Store. To sign up as a test user, use this link: https://play.google.com/apps/internaltest/4699903187150205802
+This software is available in testing via Google Play Store. To sign up as a test user via Google Play, use this link: https://play.google.com/store/apps/details?id=com.aistudio.dailycarmelprayers.carmel
 
 ---
 
