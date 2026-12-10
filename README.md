@@ -4,6 +4,8 @@
 
 This project is brought to you by a volunteer who is also a member of the Secular Order of Discalced Carmelites.
 
+This software is available in testing via Google Play Store. To sign up as a test user, use this link: https://play.google.com/apps/internaltest/4699903187150205802
+
 ---
 
 ## Features
